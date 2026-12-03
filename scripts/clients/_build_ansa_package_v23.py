@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate ANSA McAL Factorial IT Implementation Package v2.3 PDF."""
+"""Generate ANSA McAL Factorial IT Implementation Package v2.4 PDF (TQ0-relative calendar)."""
 
 from pathlib import Path
 
@@ -18,8 +18,14 @@ from reportlab.platypus import (
     TableStyle,
 )
 
-OUT = Path(r"c:\Users\victo\Downloads") / (
-    "ANSA McAL Group — Factorial IT Implementation Package v2.3.pdf"
+_REPO = Path(__file__).resolve().parents[2]
+OUT = _REPO / "references" / "factorial" / "ansa" / "ANSA_Factorial_IT_Package_v2.4.pdf"
+
+# TQ0 = calendar quarter in which order form is signed and programme kick-off occurs.
+TQ_NOTE = (
+    "<b>Calendar baseline:</b> <i>TQ0</i> = kick-off quarter (order form signature). "
+    "<i>TQ+1</i>, <i>TQ+2</i> … = following calendar quarters. "
+    "No fixed calendar dates — commercial and delivery timing follow this model once ANSA signs."
 )
 
 INK = colors.HexColor("#111111")
@@ -250,7 +256,7 @@ def build():
     usable = A4[0] - 36 * mm
 
     # Cover / header
-    story.append(P("September 2026 · v2.3", s["date"]))
+    story.append(P("November 2026 · v2.4", s["date"]))
     story.append(P("ANSA McAL Group", s["title"]))
     story.append(P("IT Asset Lifecycle — Factorial IT Implementation", s["subtitle"]))
     story.append(
@@ -267,23 +273,24 @@ def build():
     )
     story.append(
         P(
-            "Commercial: POC ~500 employees / ~1,000 devices · Ramp to ~10,000 by Jun 2027 · "
-            "Kick-off: October 2026 · First invoice: January 2027",
+            "Commercial: POC ~500 employees / ~1,000 devices · Ramp to ~10,000 by end of TQ+2 · "
+            "Kick-off = TQ0 (signature quarter) · First platform invoice = start of TQ+1",
             s["meta"],
         )
     )
     story.append(
         P(
-            "POC mandatory (macOS · Windows · iOS · Android BYOD + company-owned) before January 2027 go-live",
+            "POC mandatory (macOS · Windows · iOS · Android BYOD + company-owned) before production go-live at TQ+1",
             s["meta"],
         )
     )
     story.append(
         P(
-            "Professional Services: USD 5,000 fixed — billed once at kick-off (October 2026)",
+            "Professional Services: USD 5,000 fixed — billed once at kick-off (TQ0)",
             s["meta"],
         )
     )
+    story.append(P(TQ_NOTE, s["note"]))
 
     # 1 PURPOSE
     story.append(P("1. PURPOSE", s["h1"]))
@@ -352,7 +359,7 @@ def build():
         [
             P("Duration", s["cell_b"]),
             P(
-                "October 2026 kick-off through hypercare exit (POC → Go-live → gradual rollouts → BAU)",
+                "From TQ0 (kick-off) through hypercare exit (POC → Go-live → gradual rollouts → BAU)",
                 s["cell"],
             ),
         ],
@@ -602,7 +609,7 @@ def build():
         [
             P("AD-07", s["cell_b"]),
             P(
-                "POC on macOS / Windows / iOS / Android BYOD is a hard gate before January 2027 go-live.",
+                "POC on macOS / Windows / iOS / Android BYOD is a hard gate before TQ+1 production go-live.",
                 s["cell"],
             ),
             P(
@@ -702,13 +709,13 @@ def build():
         ],
         [
             P("0 — Planning", s["cell_b"]),
-            P("Early Oct 2026", s["cell"]),
+            P("TQ0 (early)", s["cell"]),
             P("Charter, Steering, RAID, comms; lock Android BYOD boundary", s["cell"]),
             P("Charter signed", s["cell"]),
         ],
         [
             P("1 — Discovery", s["cell_b"]),
-            P("Oct 2026", s["cell"]),
+            P("TQ0", s["cell"]),
             P(
                 "Nine workshops (condensed calendar); signed inputs; OS estate split (corp vs BYOD Android)",
                 s["cell"],
@@ -717,7 +724,7 @@ def build():
         ],
         [
             P("2 — Design + Configure", s["cell_b"]),
-            P("Oct–Nov 2026", s["cell"]),
+            P("TQ0", s["cell"]),
             P(
                 "Solution blueprint; RBAC, catalogue, workflows, MDM paths including Android Work Profile",
                 s["cell"],
@@ -726,7 +733,7 @@ def build():
         ],
         [
             P("3 — SF Integration + POC", s["cell_b"]),
-            P("Nov–Dec 2026", s["cell"]),
+            P("TQ0 → TQ+1", s["cell"]),
             P(
                 "Employee sync + JML events in staging; prove enrolment, JML, evidence on all four OS paths",
                 s["cell"],
@@ -735,13 +742,13 @@ def build():
         ],
         [
             P("Gate", s["cell_b"]),
-            P("Dec 2026", s["cell"]),
+            P("End TQ0 / early TQ+1", s["cell"]),
             P("Steering POC sign-off", s["cell"]),
             P("Mandatory before go-live", s["cell"]),
         ],
         [
             P("4 — Official Go-live", s["cell_b"]),
-            P("Jan 2027", s["cell"]),
+            P("TQ+1 (start)", s["cell"]),
             P(
                 "Production cutover for POC cohort (~500 employees / ~1,000 devices)",
                 s["cell"],
@@ -750,13 +757,13 @@ def build():
         ],
         [
             P("5 — Gradual Rollouts", s["cell_b"]),
-            P("Jan–Jun 2027", s["cell"]),
+            P("TQ+1 → TQ+2", s["cell"]),
             P("Add cohorts by geography until ~10,000 devices", s["cell"]),
             P("Scale target reached", s["cell"]),
         ],
         [
             P("6 — Hypercare & BAU", s["cell_b"]),
-            P("From Jun 2027", s["cell"]),
+            P("From TQ+2 exit", s["cell"]),
             P(
                 "Stabilise; runbook handover; SysAid asset module retirement per cohort",
                 s["cell"],
@@ -825,82 +832,78 @@ def build():
     story.append(table(ws, [12 * mm, 48 * mm, usable - 60 * mm]))
 
     # 6 Calendar
-    story.append(P("6. CALENDAR ROADMAP (BY QUARTER)", s["h1"]))
+    story.append(P("6. CALENDAR ROADMAP (RELATIVE QUARTERS)", s["h1"]))
+    story.append(P(TQ_NOTE, s["body"]))
     story.append(
         P(
-            "Figure 3 — Delivery vs. commercial calendar. No platform subscription until January 2027. "
-            "Professional Services billed once at kick-off (USD 5,000). POC sign-off gates go-live.",
+            "Figure 3 — Delivery vs. commercial calendar. Platform subscription is USD 0 during "
+            "<b>TQ0</b>. Professional Services billed once at kick-off (USD 5,000). Steering POC "
+            "sign-off gates go-live at the start of <b>TQ+1</b>.",
             s["note"],
         )
     )
     story.append(
         P(
-            "<b>Platform complimentary (Oct–Dec 2026)</b> · <b>PS USD 5,000 once (Oct 2026)</b> · "
-            "<b>Subscription billing starts (Jan 2027)</b>",
+            "<b>Platform complimentary (TQ0)</b> · <b>PS USD 5,000 once (kick-off in TQ0)</b> · "
+            "<b>Subscription billing starts (TQ+1)</b>",
             s["body_left"],
         )
     )
     cal = [
         [
             P("Quarter", s["cell_w"]),
-            P("Month", s["cell_w"]),
+            P("Commercial", s["cell_w"]),
             P("Delivery / commercial focus", s["cell_w"]),
         ],
         [
-            P("Q4 2026 · COMPLIMENTARY", s["cell_b"]),
-            P("October ★", s["cell"]),
+            P("TQ0 · COMPLIMENTARY ★", s["cell_b"]),
+            P("Platform USD 0", s["cell"]),
             P(
-                "Kick-off · Planning + Discovery · <b>PS invoice USD 5,000 (full amount)</b>",
+                "Kick-off · Planning + Discovery · Configure + SF integration · POC in progress · "
+                "<b>PS invoice USD 5,000 (full amount at kick-off)</b>",
                 s["cell"],
             ),
         ],
         [
-            P("", s["cell"]),
-            P("November", s["cell"]),
-            P("Configure + SF integration · POC validation", s["cell"]),
-        ],
-        [
-            P("", s["cell"]),
-            P("December", s["cell"]),
+            P("TQ0 exit (gate)", s["cell_b"]),
+            P("Platform USD 0", s["cell"]),
             P("POC review · Steering sign-off · Go-live readiness", s["cell"]),
         ],
         [
-            P("Q1 2027 · BILLABLE", s["cell_b"]),
-            P("January ★", s["cell"]),
-            P("First platform invoice · Official go-live · POC cohort live", s["cell"]),
+            P("TQ+1 · BILLABLE ★", s["cell_b"]),
+            P("First platform invoice", s["cell"]),
+            P(
+                "Official go-live · POC cohort live · Rollout A — Trinidad",
+                s["cell"],
+            ),
         ],
         [
-            P("", s["cell"]),
-            P("February", s["cell"]),
-            P("Rollout A — Trinidad", s["cell"]),
-        ],
-        [
-            P("", s["cell"]),
-            P("March", s["cell"]),
+            P("TQ+1 (cont.)", s["cell_b"]),
+            P("Billable", s["cell"]),
             P("Rollout B — Barbados / Guyana", s["cell"]),
         ],
         [
-            P("Q2 2027 · BILLABLE", s["cell_b"]),
-            P("April–May", s["cell"]),
-            P("Rollouts C–D", s["cell"]),
+            P("TQ+2", s["cell_b"]),
+            P("Billable", s["cell"]),
+            P("Rollouts C–D · progress toward ~10,000 devices", s["cell"]),
         ],
         [
-            P("", s["cell"]),
-            P("June", s["cell"]),
+            P("TQ+2 exit", s["cell_b"]),
+            P("Billable", s["cell"]),
             P("~10,000 devices target · Hypercare start", s["cell"]),
         ],
         [
-            P("Q3 2027+ · BILLABLE", s["cell_b"]),
-            P("July+", s["cell"]),
+            P("TQ+3+", s["cell_b"]),
+            P("Billable", s["cell"]),
             P("BAU steady state · SysAid asset retired per cohort · Quarterly true-up", s["cell"]),
         ],
     ]
-    story.append(table(cal, [48 * mm, 28 * mm, usable - 76 * mm]))
+    story.append(table(cal, [40 * mm, 32 * mm, usable - 72 * mm]))
 
     story.append(P("6.1 Rollout sequence", s["h2"]))
     story.append(
         P(
-            "Figure 4 — No big-bang. POC Steering sign-off is required before January 2027 go-live. "
+            "Figure 4 — No big-bang. POC Steering sign-off is required before TQ+1 go-live. "
             "Each arrow is a Go / No-Go gate.",
             s["note"],
         )
@@ -909,15 +912,15 @@ def build():
         flow_box(
             [
                 [
-                    "<b>POC</b><br/>~500 emp · ~1k devices<br/>Oct–Dec 2026<br/>All 4 OS paths",
+                    "<b>POC</b><br/>~500 emp · ~1k devices<br/>TQ0<br/>All 4 OS paths",
                     "→",
-                    "<b>Go-live</b><br/>Jan 2027<br/>POC cohort",
+                    "<b>Go-live</b><br/>TQ+1 start<br/>POC cohort",
                     "→",
-                    "<b>Rollout A</b><br/>Trinidad<br/>Jan–Feb 2027",
+                    "<b>Rollout A</b><br/>Trinidad<br/>TQ+1",
                     "→",
-                    "<b>Rollout B</b><br/>Barbados + Guyana<br/>Feb–Mar 2027",
+                    "<b>Rollout B</b><br/>Barbados + Guyana<br/>TQ+1",
                     "→",
-                    "<b>C–D</b><br/>Remaining<br/>Apr–Jun 2027<br/>→ 10k devices",
+                    "<b>C–D</b><br/>Remaining<br/>TQ+2<br/>→ 10k devices",
                 ]
             ],
             [34 * mm, 6 * mm, 24 * mm, 6 * mm, 28 * mm, 6 * mm, 34 * mm, 6 * mm, usable - 144 * mm],
@@ -985,7 +988,7 @@ def build():
     )
     story.append(
         P(
-            "• Steering monthly; Working Group weekly. POC sign-off is a hard gate before January 2027 go-live.",
+            "• Steering monthly; Working Group weekly. POC sign-off is a hard gate before TQ+1 go-live.",
             s["bullet"],
         )
     )
@@ -1164,16 +1167,17 @@ def build():
         P(
             "All commercial figures in this section are in United States dollars (USD). Platform list "
             "price: USD 10 per managed device / month. POC assumption: ~1,000 managed devices, ramping "
-            "to ~10,000 by June 2027. Implementation (Professional Services) for this programme: "
+            "to ~10,000 by end of <b>TQ+2</b>. Implementation (Professional Services) for this programme: "
             "<b>USD 5,000 fixed</b> (Phases 0–3 POC scope), billed <b>once at kick-off</b>.",
             s["body"],
         )
     )
     story.append(
         P(
-            "Kick-off in October 2026. Platform complimentary Oct–Dec 2026 (no subscription charge). "
-            "Implementation paid in <b>one instalment of USD 5,000 in October 2026</b>. First platform "
-            "invoice January 2027 at USD 6 per managed device per month, with quarterly true-up as devices ramp.",
+            "Kick-off in <b>TQ0</b> (signature quarter). Platform complimentary throughout "
+            "<b>TQ0</b> (no subscription charge). Implementation paid in <b>one instalment of USD 5,000 at kick-off</b>. "
+            "First platform invoice at the start of <b>TQ+1</b> at USD 6 per managed device per month, "
+            "with quarterly true-up as devices ramp.",
             s["body"],
         )
     )
@@ -1186,26 +1190,26 @@ def build():
             P("USD 5,000", s["cell_b"]),
         ],
         [
-            P("Payment plan (October 2026 kick-off)", s["cell"]),
+            P("Payment plan (kick-off in TQ0)", s["cell"]),
             P("1 × USD 5,000 (full amount at once)", s["cell_b"]),
         ],
     ]
     story.append(table(fee, [usable * 0.7, usable * 0.3]))
 
     story.append(
-        P("Figure 5 — Commercial timeline (USD · October start)", s["fig"])
+        P("Figure 5 — Commercial timeline (USD · relative to TQ0)", s["fig"])
     )
     story.append(
         flow_box(
             [
                 [
-                    "<b>Oct</b><br/>Kick-off<br/>Platform USD 0<br/><b>PS USD 5,000</b>",
+                    "<b>TQ0</b><br/>Kick-off<br/>Platform USD 0<br/><b>PS USD 5,000</b>",
                     "→",
-                    "<b>Nov</b><br/>Configure + POC<br/>Platform USD 0<br/>PS —",
+                    "<b>TQ0</b><br/>Configure + POC<br/>Platform USD 0<br/>PS —",
                     "→",
-                    "<b>Dec</b><br/>POC sign-off<br/>Platform USD 0<br/>PS —",
+                    "<b>TQ0 exit</b><br/>POC sign-off<br/>Platform USD 0<br/>PS —",
                     "→",
-                    "<b>Jan ★</b><br/>First platform invoice<br/>USD 6 × enrolled devices<br/>ex. USD 6,000 @ 1k",
+                    "<b>TQ+1 ★</b><br/>First platform invoice<br/>USD 6 × enrolled devices<br/>ex. USD 6,000 @ 1k",
                 ]
             ],
             [40 * mm, 8 * mm, 40 * mm, 8 * mm, 36 * mm, 8 * mm, usable - 140 * mm],
@@ -1225,37 +1229,37 @@ def build():
             P("Device assumption", s["cell"]),
             P("—", s["cell"]),
             P(
-                "POC ~1,000 devices; ramp to ~10,000 by Jun 2027 (quarterly true-up)",
+                "POC ~1,000 devices; ramp to ~10,000 by end TQ+2 (quarterly true-up)",
                 s["cell"],
             ),
         ],
         [
-            P("Kick-off target", s["cell"]),
+            P("Kick-off", s["cell"]),
             P("—", s["cell"]),
-            P("October 2026 (order form signed on or before 31 Oct 2026)", s["cell"]),
+            P("Order form / MSA signature — defines TQ0 (date not fixed in this package)", s["cell"]),
         ],
         [
             P("Complimentary platform", s["cell"]),
             P("—", s["cell"]),
-            P("1 Oct – 31 Dec 2026 (3 months). No platform subscription.", s["cell"]),
+            P("Full calendar quarter TQ0. No platform subscription.", s["cell"]),
         ],
         [
             P("First billable platform month", s["cell"]),
             P("—", s["cell"]),
             P(
-                "January 2027 → USD 6 × enrolled devices (e.g. ~USD 6,000 at 1,000 devices; true-up as ramp progresses)",
+                "Start of TQ+1 → USD 6 × enrolled devices (e.g. ~USD 6,000 at 1,000 devices; true-up as ramp progresses)",
                 s["cell"],
             ),
         ],
         [
             P("Minimum subscription term", s["cell"]),
             P("—", s["cell"]),
-            P("12 billable months (Jan 2027 – Dec 2027)", s["cell"]),
+            P("12 consecutive billable platform months from first invoice", s["cell"]),
         ],
         [
             P("Professional Services", s["cell"]),
             P("—", s["cell"]),
-            P("<b>USD 5,000 once at kick-off (October 2026)</b>", s["cell"]),
+            P("<b>USD 5,000 once at kick-off (TQ0)</b>", s["cell"]),
         ],
         [
             P("Year 2+ renewal", s["cell"]),
@@ -1268,53 +1272,47 @@ def build():
     story.append(P("What ANSA pays when", s["h2"]))
     cash = [
         [
-            P("Month", s["cell_w"]),
+            P("Period", s["cell_w"]),
             P("Platform (ramp)", s["cell_w"]),
             P("Professional Services", s["cell_w"]),
-            P("Cash out (that month)", s["cell_w"]),
+            P("Cash out (illustrative)", s["cell_w"]),
         ],
         [
-            P("Oct 2026", s["cell"]),
+            P("TQ0 (kick-off quarter)", s["cell"]),
             P("USD 0", s["cell"]),
             P("USD 5,000 (full)", s["cell_b"]),
-            P("USD 5,000", s["cell_b"]),
+            P("USD 5,000 at kick-off", s["cell_b"]),
         ],
         [
-            P("Nov 2026", s["cell"]),
+            P("TQ0 (remainder)", s["cell"]),
             P("USD 0", s["cell"]),
             P("—", s["cell"]),
             P("USD 0", s["cell"]),
         ],
         [
-            P("Dec 2026", s["cell"]),
-            P("USD 0", s["cell"]),
+            P("TQ+1 (first billable quarter)", s["cell"]),
+            P("~USD 6,000/mo (ex. 1,000 devices @ USD 6)", s["cell"]),
             P("—", s["cell"]),
-            P("USD 0", s["cell"]),
+            P("~USD 6,000+ (monthly + ramp)", s["cell"]),
         ],
         [
-            P("Jan 2027", s["cell"]),
-            P("~USD 6,000 (ex. 1,000 devices @ USD 6)", s["cell"]),
-            P("—", s["cell"]),
-            P("~USD 6,000", s["cell"]),
-        ],
-        [
-            P("Feb–Jun 2027", s["cell"]),
+            P("TQ+1 → TQ+2", s["cell"]),
             P("USD 6 × enrolled devices (ramp to 10k)", s["cell"]),
             P("—", s["cell"]),
-            P("Per true-up schedule", s["cell"]),
+            P("Per quarterly true-up", s["cell"]),
         ],
         [
-            P("Jul 2027+", s["cell"]),
+            P("TQ+3+", s["cell"]),
             P("USD 6 × enrolled devices", s["cell"]),
             P("—", s["cell"]),
             P("Quarterly true-up", s["cell"]),
         ],
     ]
-    story.append(table(cash, [28 * mm, 58 * mm, 42 * mm, usable - 128 * mm]))
+    story.append(table(cash, [36 * mm, 50 * mm, 40 * mm, usable - 126 * mm]))
     story.append(
         P(
-            "During Oct–Dec the client has zero platform subscription — only the single implementation "
-            "payment (USD 5,000 in October). From January 2027, platform billing applies at USD 6 per "
+            "During <b>TQ0</b> the client has zero platform subscription — only the single implementation "
+            "payment (USD 5,000 at kick-off). From <b>TQ+1</b>, platform billing applies at USD 6 per "
             "enrolled device, with quarterly true-up as the ramp progresses.",
             s["body"],
         )
@@ -1324,12 +1322,12 @@ def build():
     y1 = [
         [P("Line", s["cell_w"]), P("Amount", s["cell_w"])],
         [
-            P("Platform Oct–Dec 2026 (complimentary)", s["cell"]),
+            P("Platform TQ0 (complimentary)", s["cell"]),
             P("USD 0", s["cell"]),
         ],
         [
-            P("Platform Jan–Dec 2027 @ USD 6 (ramp to 10k)", s["cell"]),
-            P("~USD 549,000 (indicative ramp)", s["cell"]),
+            P("Platform first 12 billable months @ USD 6 (ramp to 10k)", s["cell"]),
+            P("~USD 549,000 (indicative — depends on TQ0)", s["cell"]),
         ],
         [
             P("Implementation (USD 5,000 once at kick-off)", s["cell"]),
@@ -1345,33 +1343,33 @@ def build():
     story.append(P("Commercial conditions", s["h2"]))
     story.append(
         P(
-            "1. Order form / MSA signed on or before 31 October 2026.",
+            "1. Order form / MSA signature sets <b>TQ0</b> (no fixed calendar deadline in this package).",
             s["bullet"],
         )
     )
     story.append(
         P(
-            "2. Minimum term of 12 billable months from January 2027.",
+            "2. Minimum term of 12 consecutive billable platform months from first invoice (start of TQ+1).",
             s["bullet"],
         )
     )
     story.append(
         P(
-            "3. POC device floor: ~1,000; ramp target ~10,000 by Jun 2027; quarterly true-up to actual enrolled devices.",
+            "3. POC device floor: ~1,000; ramp target ~10,000 by end of TQ+2; quarterly true-up to actual enrolled devices.",
             s["bullet"],
         )
     )
     story.append(
         P(
-            "4. Oct–Dec complimentary period applies to platform subscription only. The Professional "
-            "Services fee (USD 5,000) is due once at kick-off in October 2026.",
+            "4. TQ0 complimentary period applies to platform subscription only. The Professional "
+            "Services fee (USD 5,000) is due once at kick-off in TQ0.",
             s["bullet"],
         )
     )
     story.append(
         P(
-            "5. If the engagement is cancelled before Dec 2026 POC sign-off, the Professional Services "
-            "fee remains due for work already delivered; unused complimentary months are not convertible to cash.",
+            "5. If the engagement is cancelled before Steering POC sign-off, the Professional Services "
+            "fee remains due for work already delivered; unused complimentary platform time is not convertible to cash.",
             s["bullet"],
         )
     )
@@ -1383,7 +1381,7 @@ def build():
         canvas.drawCentredString(
             A4[0] / 2,
             12 * mm,
-            f"ANSA McAL Group · Factorial IT Implementation Package v2.3 · Page {doc.page}",
+            f"ANSA McAL Group · Factorial IT Implementation Package v2.4 · Page {doc.page}",
         )
         canvas.restoreState()
 
@@ -1394,7 +1392,7 @@ def build():
         rightMargin=18 * mm,
         topMargin=14 * mm,
         bottomMargin=18 * mm,
-        title="ANSA McAL Group — Factorial IT Implementation Package v2.3",
+        title="ANSA McAL Group — Factorial IT Implementation Package v2.4",
         author="Factorial",
     )
     doc.build(story, onFirstPage=add_page_number, onLaterPages=add_page_number)

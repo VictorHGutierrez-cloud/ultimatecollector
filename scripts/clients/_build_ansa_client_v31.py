@@ -18,11 +18,11 @@ from reportlab.platypus import (
     TableStyle,
 )
 
+_REPO = Path(__file__).resolve().parents[2]
 OUTS = [
     Path(r"c:\Users\victo\Desktop") / "ANSA_Client_Package_v3.1.pdf",
     Path(r"c:\Users\victo\Downloads") / "ANSA_Client_Package_v3.1.pdf",
-    Path(r"c:\Users\victo\Documents\Projetos Random\Ultimate_Collector_Limpo")
-    / "ANSA_Client_Package_v3.1.pdf",
+    _REPO / "references" / "factorial" / "ansa" / "ANSA_Client_Package_v3.1.pdf",
 ]
 
 INK = colors.HexColor("#111111")

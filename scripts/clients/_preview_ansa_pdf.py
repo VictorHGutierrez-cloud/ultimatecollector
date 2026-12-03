@@ -11,7 +11,7 @@ for f in os.listdir(folder):
 print("v22", v22)
 
 doc = fitz.open(v22)
-out = Path(r"c:\Users\victo\Documents\Projetos Random\Ultimate_Collector_Limpo\_ansa_preview")
+out = Path(__file__).resolve().parents[2] / "build" / "previews" / "ansa"
 out.mkdir(exist_ok=True)
 
 for i, page in enumerate(doc):

@@ -52,6 +52,40 @@ Thumbs.db
 .cache/
 .pytest_cache/
 
+# Briefing React UI
+web/node_modules/
+web/dist/
+
+# ANSA client site — repo próprio: github.com/VictorHGutierrez-cloud/ansa
+clients/ansa-mcal/apresentacao/
+
 # NOTA (sandbox Ultimate Collector):
-# Credenciais de demo/sandbox SÃO versionadas de propósito neste repo.
-# Não aplique este padrão a chaves de produção.
+# Credenciais de demo/sandbox (API keys em clients/*/secrets/) SÃO versionadas
+# de propósito neste repo para trabalho interno de demos.
+# Não aplique este padrão a chaves de PRODUÇÃO.
+#
+# Nunca versionar sessão de browser / password de UI / dumps de login:
+**/ui_storage_state.json
+**/run_log/ui_storage_state.json
+**/run_log/ui_*login*.html
+**/run_log/ui_*login*.png
+**/*secrets.env
+!**/*.secrets.env.example
+!**/*/secrets.env.example
+**/secrets/ui_creds.env
+**/ui_storage_state.json
+
+# Ruído de probes UI em run_log (mantém JSON *_latest / inventory)
+**/run_log/ui_*.png
+**/run_log/ui_*.html
+**/run_log/gql_*.json
+**/run_log/avatar_*.json
+**/run_log/photo_fail_*.json
+**/run_log/avd*.png
+**/run_log/avd_*.png
+**/run_log/login_*.png
+**/run_log/goals_ui_*.png
+scripts/clients/**/run_log/
+
+# Previews locais (regeneráveis)
+build/previews/

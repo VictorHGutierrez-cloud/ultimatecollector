@@ -35,7 +35,13 @@ needles = [
     "see workbook",
 ]
 
-out = Path(r"c:\Users\victo\Documents\Projetos Random\Ultimate_Collector_Limpo\_ansa_preview\hits.txt")
+out = (
+    Path(__file__).resolve().parents[2]
+    / "build"
+    / "previews"
+    / "ansa"
+    / "hits.txt"
+)
 lines = []
 for i, page in enumerate(doc):
     for n in needles:

@@ -6,7 +6,7 @@ import fitz
 folder = r"c:\Users\victo\Downloads"
 src = os.path.join(folder, "ANSA_McAL_Factorial_IT_Implementation_Package_Client_v3.pdf")
 doc = fitz.open(src)
-out = Path(r"c:\Users\victo\Documents\Projetos Random\Ultimate_Collector_Limpo\_ansa_preview")
+out = Path(__file__).resolve().parents[2] / "build" / "previews" / "ansa"
 out.mkdir(exist_ok=True)
 
 extract = out / "client_v3_extract.txt"
