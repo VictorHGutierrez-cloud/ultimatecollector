@@ -1,0 +1,666 @@
+Legal entity name
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_name}}
+
+Legal entity tax number
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_tax_number}}
+
+Legal entity address line 1
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_address_1}}
+
+Legal entity address line 2
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_address_2}}
+
+Legal entity address city
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_address_city}}
+
+Legal entity address ZIP code
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_address_zip}}
+
+Legal entity state
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_address_state}}
+
+Legal entity address country
+Company / Legal Entity	
+All
+Public access
+{{legal_entity_address_country}}
+
+Legal entity SIRET code
+Company / Legal Entity	
+France
+Public access
+{{legal_entity_siret}}
+
+Workplace city
+Company / Workplaces	
+All
+Public access
+{{workplace_city}}
+
+Workplace name
+Company / Workplaces	
+All
+Public access
+{{workplace_name}}
+
+Workplace address
+Company / Workplaces	
+All
+Public access
+{{workplace_address}}
+
+Workplace address additional info
+Company / Workplaces	
+All
+Public access
+{{workplace_address_additional_info}}
+
+Workplace ZIP code
+Company / Workplaces	
+All
+Public access
+{{workplace_zip}}
+
+Workplace state
+Company / Workplaces	
+All
+Public access
+{{workplace_state}}
+
+Workplace country
+Company / Workplaces	
+All
+Public access
+{{workplace_country}}
+
+Working days in hours
+Employee / Agreements	
+All
+Full access
+{{working_day_type_hours}}
+
+Working days per week
+Employee / Agreements	
+All
+Full access
+{{working_days_number}}
+
+Working day type unit
+Employee / Agreements	
+All
+Full access
+{{working_day_type_unit}}
+
+Salary type
+Employee / Agreements	
+All
+Full access
+{{salary_type}}
+
+Salary amount
+Employee / Agreements	
+All
+Full access
+{{salary_amount}}
+
+Salary amount formatted
+Employee / Agreements	
+All
+Full access
+{{salary_amount_formatted}}
+
+Has payroll (true or false)
+Employee / Agreements	
+All
+Full access
+{{has_payroll}}
+
+Job title
+Employee / Agreements	
+All
+Full access
+{{job_title}}
+
+Job role description
+Employee / Agreements	
+All
+Public access
+{{job_role_description}}
+
+Role name
+Employee / Agreements	
+All
+Full access
+{{job_role_name}}
+
+Job level description
+Employee / Agreements	
+All
+Full access
+{{job_level_description}}
+
+Contract start date
+Employee / Agreements	
+All
+Full access
+{{contract_start}}
+
+Contract end date
+Employee / Agreements	
+All
+Full access
+{{contract_end}}
+
+Termination date
+Employee / Agreements	
+All
+Full access
+{{termination_date}}
+
+Contract effective date
+Employee / Agreements	
+All
+Full access
+{{contract_effective_date}}
+
+Probationary period end date
+Employee / Agreements	
+All
+Full access
+{{trial_end_date}}
+
+Agreement type
+Employee / Agreements	
+All
+Full access
+{{contract_type}}
+
+Working day type
+Employee / Agreements	
+All
+Full access
+{{working_day_type}}
+
+Job description
+Employee / Agreements	
+Spain
+Full access
+{{es_job_description}}
+
+Education level
+Employee / Agreements	
+Spain
+Full access
+{{es_education_level}}
+
+Professional category
+Employee / Agreements	
+Spain
+Full access
+{{es_professional_category}}
+
+Contribution group
+Employee / Agreements	
+Spain
+Full access
+{{es_cotization_group}}
+
+Has a remote work agreement
+Employee / Agreements	
+Spain
+Full access
+{{es_teleworking}}
+
+Contract observations
+Employee / Agreements	
+Spain
+Full access
+{{es_contract_observations}}
+
+Echelon
+Employee / Agreements	
+France
+Full access
+{{fr_echelon}}
+
+Niveau
+Employee / Agreements	
+France
+Full access
+{{fr_niveau}}
+
+Jours par an
+Employee / Agreements	
+France
+Full access
+{{fr_jours_par_an}}
+
+Coefficient
+Employee / Agreements	
+France
+Full access
+{{fr_coefficient}}
+
+Professional category
+Employee / Agreements	
+France
+Full access
+{{fr_professional_category}}
+
+Name
+Employee / Personal	
+All
+Public access
+{{first_name}}
+
+Last name
+Employee / Personal	
+All
+Public access
+{{last_name}}
+
+Preferred Name
+Employee / Personal	
+All
+Full access
+{{preferred_name}}
+
+Birthday
+Employee / Personal	
+All
+Full access
+{{birthday}}
+
+Birthday year
+Employee / Personal	
+All
+Full access
+{{birthday_year}}
+
+Birthday month
+Employee / Personal	
+All
+Full access
+{{birthday_month}}
+
+Birthday day
+Employee / Personal	
+All
+Full access
+{{birthday_day}}
+
+Birthplace
+Employee / Personal	
+France
+Full access
+{{birthplace}}
+
+Gender
+Employee / Personal	
+All
+Full access
+{{gender}}
+
+Nationality
+Employee / Personal	
+All
+Full access
+{{nationality}}
+
+Phone number
+Employee / Personal	
+All
+Full access
+{{phone}}
+
+Payment Frequency
+Employee / Personal	
+All
+Full access
+{{payment_frequency}}
+
+ID Document Type
+Employee / Personal	
+All
+Full access
+{{id_document_type}}
+
+ID Number
+Employee / Personal	
+All
+Full access
+{{id_number}}
+
+ID Expiration Date
+Employee / Personal	
+All
+Full access
+{{id_expiration_date}}
+
+Employee company identifier
+Employee / Personal	
+All
+Full access
+{{employee_company_identifier}}
+
+Social Security Number
+Employee / Personal	
+Spain
++2
+Full access
+{{social_security_number}}
+
+Address line 1
+Employee / Personal	
+All
+Full access
+{{address_1}}
+
+Address line 2
+Employee / Personal	
+All
+Full access
+{{address_2}}
+
+City
+Employee / Personal	
+All
+Full access
+{{city}}
+
+ZIP code
+Employee / Personal	
+All
+Full access
+{{zip}}
+
+State
+Employee / Personal	
+All
+Full access
+{{state}}
+
+Country
+Employee / Personal	
+All
+Full access
+{{country}}
+
+Emergency contact name
+Employee / Personal	
+All
+Full access
+{{emergency_name}}
+
+Emergency contact number
+Employee / Personal	
+All
+Full access
+{{emergency_phone}}
+
+Bank number
+Employee / Personal	
+All
+Full access
+{{bank_number}}
+
+SWIFT/BIC
+Employee / Personal	
+All
+Full access
+{{swift_bic}}
+
+Type of IRPF (%)
+Employee / Personal	
+All
+Full access
+{{irpf}}
+
+Email
+Employee / Profile	
+All
+Full access
+{{email}}
+
+Manager
+Employee / Profile	
+All
+Public access
+{{manager}}
+
+Office
+Employee / Profile	
+All
+Public access
+{{office}}
+
+Time off policy
+Employee / Profile	
+All
+Full access
+{{timeoff_policy}}
+
+Time off approver
+Employee / Profile	
+All
+Full access
+{{timeoff_supervisor}}
+
+Employee's teams
+Employee / Profile	
+All
+Public access
+{{employee_teams}}
+
+Medical ID expiration date
+Employee / Profile	
+All
+Full access
+{{employees_medical_id_expiration_date}}
+
+T-Shirt size
+Employee / Profile	
+All
+Full access
+{{employees_tshirt_size}}
+
+Shoe size
+Employee / Profile	
+All
+Full access
+{{employees_shoe_size}}
+
+Fit preferences
+Employee / Profile	
+All
+Full access
+{{employees_fit_preferences}}
+
+Today's full date (mm/dd/yyyy)
+General	
+All
+Public access
+{{date_full}}
+
+Today's day (dd)
+General	
+All
+Public access
+{{date_day}}
+
+Today's month (mm)
+General	
+All
+Public access
+{{date_month}}
+
+Today's month (example: January)
+General	
+All
+Public access
+{{date_month_text}}
+
+Previous month (mm)
+General	
+All
+Public access
+{{date_previous_month}}
+
+Previous month (example: January)
+General	
+All
+Public access
+{{date_previous_month_text}}
+
+Next month (mm)
+General	
+All
+Public access
+{{date_next_month}}
+
+Next month (example: January)
+General	
+All
+Public access
+{{date_next_month_text}}
+
+Today's year (yyyy)
+General	
+All
+Public access
+{{date_year}}
+
+Course name
+Training	
+All
+Public access
+{{course_name}}
+
+Course start date
+Training	
+All
+Public access
+{{course_start_date}}
+
+Course end date
+Training	
+All
+Public access
+{{course_end_date}}
+
+Course duration
+Training	
+All
+Public access
+{{course_duration}}
+
+Course hours completed by the participant
+Training	
+All
+Public access
+{{course_completed_hours}}
+
+Course modality
+Training	
+All
+Public access
+{{course_modality}}
+
+Course objectives
+Training	
+All
+Public access
+{{course_objectives}}
+
+Course description
+Training	
+All
+Public access
+{{course_description}}
+
+Course certificate description
+Training	
+All
+Public access
+{{course_certificate_description}}
+
+Certificate ID
+Training	
+All
+Public access
+{{certificate_id}}
+
+FUNDAE - Course modality
+Training	
+Spain
+Public access
+{{course_fundae_modality}}
+
+FUNDAE - In-person modality
+Training	
+Spain
+Public access
+{{course_fundae_modality_presencial}}
+
+FUNDAE - E-learning modality
+Training	
+Spain
+Public access
+{{course_fundae_modality_teleformacion}}
+
+FUNDAE - Blended modality
+Training	
+Spain
+Public access
+{{course_fundae_modality_mixta}}
+
+FUNDAE - Profile
+Training	
+Spain
+Public access
+{{course_fundae_perfil}}
+
+FUNDAE - Course code
+Training	
+Spain
+Public access
+{{course_fundae_codigo_curso}}
+
+FUNDAE - Group code
+Training	
+Spain
+Public access
+{{course_fundae_codigo_grupo}}
+
+FUNDAE - File (Expediente)
+Training	
+Spain
+Public access
+{{course_fundae_expediente}}
+
+Fundae managing entity tax number
+Training	
+Spain
+Public access
+{{course_fundae_managing_entity_tax_number}}

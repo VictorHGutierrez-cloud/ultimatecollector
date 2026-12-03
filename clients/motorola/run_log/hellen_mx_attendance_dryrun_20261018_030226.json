@@ -1,0 +1,180 @@
+{
+  "started_at": "2026-10-18T03:02:26",
+  "mode": "dry-run",
+  "hellen_id": "7629134",
+  "existing_count": 270,
+  "planned": [
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-09",
+      "clock_in": "2026-09-09T08:00:00-06:00",
+      "clock_out": "2026-09-09T20:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:oscar_prev_edge] Oscar: 4h OT qua 9 (caiu na quinzena anterior no relato)",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "oscar_prev_edge",
+        "total_hours": 12.0,
+        "ot_hours": 4
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-10",
+      "clock_in": "2026-09-10T08:00:00-06:00",
+      "clock_out": "2026-09-10T20:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:oscar_thu] Oscar: 4h OT qui 10",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "oscar_thu",
+        "total_hours": 12.0,
+        "ot_hours": 4
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-11",
+      "clock_in": "2026-09-11T08:00:00-06:00",
+      "clock_out": "2026-09-11T19:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:oscar_fri_split] Oscar: 3h OT sex 11 — 1h doble + 2h triple se a semana já tinha 8h dobles",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "oscar_fri_split",
+        "total_hours": 11.0,
+        "ot_hours": 3
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-12",
+      "clock_in": "2026-09-12T08:00:00-06:00",
+      "clock_out": "2026-09-13T04:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:marlene_sat] Marlene: 12h extras sáb 12 (semana 10-13)",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "marlene_sat",
+        "total_hours": 20.0,
+        "ot_hours": 12
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-13",
+      "clock_in": "2026-09-13T08:00:00-06:00",
+      "clock_out": "2026-09-13T16:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:prima_domingo_1] Domingo trabalhado — prima dominical 25% (1º domingo)",
+      "_meta": {
+        "kind": "sunday",
+        "tag": "prima_domingo_1",
+        "total_hours": 8.0,
+        "ot_hours": null
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-14",
+      "clock_in": "2026-09-14T08:00:00-06:00",
+      "clock_out": "2026-09-14T21:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:anallancy_mon] Extras 5h (caminho dobles sem >9 na semana)",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "anallancy_mon",
+        "total_hours": 13.0,
+        "ot_hours": 5
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-15",
+      "clock_in": "2026-09-15T08:00:00-06:00",
+      "clock_out": "2026-09-15T20:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:anallancy_tue] Extras 4h (total semana até aqui 9h dobles)",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "anallancy_tue",
+        "total_hours": 12.0,
+        "ot_hours": 4
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-16",
+      "clock_in": "2026-09-16T08:00:00-06:00",
+      "clock_out": "2026-09-16T20:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:festivo_12h] 16 Sep festivo oficial MX — 12h laboradas (Esequiel)",
+      "_meta": {
+        "kind": "holiday",
+        "tag": "festivo_12h",
+        "total_hours": 12.0,
+        "ot_hours": null
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-18",
+      "clock_in": "2026-09-18T08:00:00-06:00",
+      "clock_out": "2026-09-19T04:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:marlene_thu_w2] Marlene: 12h extras (semana 14-20)",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "marlene_thu_w2",
+        "total_hours": 20.0,
+        "ot_hours": 12
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-19",
+      "clock_in": "2026-09-19T08:00:00-06:00",
+      "clock_out": "2026-09-20T04:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:marlene_fri_w2] Marlene: 12h extras (semana 14-20)",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "marlene_fri_w2",
+        "total_hours": 20.0,
+        "ot_hours": 12
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-20",
+      "clock_in": "2026-09-20T08:00:00-06:00",
+      "clock_out": "2026-09-20T20:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:victoria_domingo_12h] Victoria: 12h domingo — 9 dobles + 3 triples na semana",
+      "_meta": {
+        "kind": "sunday",
+        "tag": "victoria_domingo_12h",
+        "total_hours": 12.0,
+        "ot_hours": null
+      }
+    },
+    {
+      "employee_id": "7629134",
+      "date": "2026-09-25",
+      "clock_in": "2026-09-25T08:00:00-06:00",
+      "clock_out": "2026-09-26T04:00:00-06:00",
+      "workable": true,
+      "observations": "[MX-TEST:marlene_fri_w3] Marlene: 12h extras (semana 21-25)",
+      "_meta": {
+        "kind": "weekday_ot",
+        "tag": "marlene_fri_w3",
+        "total_hours": 20.0,
+        "ot_hours": 12
+      }
+    }
+  ],
+  "deleted": [],
+  "created": [],
+  "failed_delete": [],
+  "failed_create": []
+}

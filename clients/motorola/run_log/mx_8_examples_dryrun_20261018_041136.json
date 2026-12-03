@@ -1,0 +1,174 @@
+{
+  "started_at": "2026-10-18T04:11:36",
+  "mode": "dry-run",
+  "cast": [
+    {
+      "factorial_id": "7629137",
+      "code": "13020981",
+      "name": "Victoria Yulissa De la Cruz Vazquez",
+      "tag": "victoria",
+      "days": 22,
+      "total_hours": 180.0,
+      "plan_preview": {
+        "2026-09-20": {
+          "hours": 12.0,
+          "kind": "sunday_ot"
+        }
+      }
+    },
+    {
+      "factorial_id": "7629139",
+      "code": "13022755",
+      "name": "Anallancy Olivos Quiroz",
+      "tag": "anallancy",
+      "days": 21,
+      "total_hours": 186.0,
+      "plan_preview": {
+        "2026-09-10": {
+          "hours": 12.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-11": {
+          "hours": 10.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-14": {
+          "hours": 13.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-15": {
+          "hours": 12.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-22": {
+          "hours": 9.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-23": {
+          "hours": 9.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-24": {
+          "hours": 9.0,
+          "kind": "weekday_base_ot"
+        }
+      }
+    },
+    {
+      "factorial_id": "7629141",
+      "code": "13024765",
+      "name": "Marlene Reyes Ramirez",
+      "tag": "marlene",
+      "days": 23,
+      "total_hours": 228.0,
+      "plan_preview": {
+        "2026-09-11": {
+          "hours": 20.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-12": {
+          "hours": 12.0,
+          "kind": "saturday_ot"
+        },
+        "2026-09-18": {
+          "hours": 20.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-19": {
+          "hours": 12.0,
+          "kind": "saturday_ot"
+        },
+        "2026-09-25": {
+          "hours": 20.0,
+          "kind": "weekday_base_ot"
+        }
+      }
+    },
+    {
+      "factorial_id": "7629142",
+      "code": "13019424",
+      "name": "Oscar Rutiaga Uribe",
+      "tag": "oscar",
+      "days": 21,
+      "total_hours": 179.0,
+      "plan_preview": {
+        "2026-09-08": {
+          "hours": 12.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-09": {
+          "hours": 12.0,
+          "kind": "weekday_base_ot"
+        },
+        "2026-09-11": {
+          "hours": 11.0,
+          "kind": "weekday_base_ot"
+        }
+      }
+    },
+    {
+      "factorial_id": "7629144",
+      "code": "13004783",
+      "name": "Luis Miguel Llamas Bugarin",
+      "tag": "luis",
+      "days": 23,
+      "total_hours": 184.0,
+      "plan_preview": {
+        "2026-09-13": {
+          "hours": 8.0,
+          "kind": "sunday_prima"
+        },
+        "2026-09-20": {
+          "hours": 8.0,
+          "kind": "sunday_prima"
+        }
+      }
+    },
+    {
+      "factorial_id": "7629146",
+      "code": "13030723",
+      "name": "Armando Lopez Borrego",
+      "tag": "armando",
+      "days": 22,
+      "total_hours": 176.0,
+      "plan_preview": {
+        "2026-09-13": {
+          "hours": 8.0,
+          "kind": "sunday_prima"
+        }
+      }
+    },
+    {
+      "factorial_id": "7629148",
+      "code": "13021892",
+      "name": "Esequiel Isai Molina Castillo",
+      "tag": "esequiel",
+      "days": 22,
+      "total_hours": 180.0,
+      "plan_preview": {
+        "2026-09-16": {
+          "hours": 12.0,
+          "kind": "holiday"
+        }
+      }
+    },
+    {
+      "factorial_id": "7629150",
+      "code": "13028172",
+      "name": "Rosa Jenifer Cruz Padilla",
+      "tag": "rosa",
+      "days": 22,
+      "total_hours": 176.0,
+      "plan_preview": {
+        "2026-09-16": {
+          "hours": 8.0,
+          "kind": "holiday"
+        }
+      }
+    }
+  ],
+  "renames": [],
+  "deleted": [],
+  "created": [],
+  "failed": []
+}

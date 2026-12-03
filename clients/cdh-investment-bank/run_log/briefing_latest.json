@@ -1,0 +1,18 @@
+{
+  "client_id": "cdh-investment-bank",
+  "company_id": 203284,
+  "display_name": "CDH Investment Bank",
+  "language": "en",
+  "country": "Malawi",
+  "location": "CDH House — Lilongwe Head Office",
+  "protagonist": "Nqabile Medi",
+  "appraiser": "Chisomo Banda",
+  "teams": ["Executive", "Human Capital Development", "Finance"],
+  "announcements": false,
+  "photos": false,
+  "documents": false,
+  "depth": "cascading_goals",
+  "measure_type": "percentage",
+  "frequency": "quarterly",
+  "year": 2026
+}

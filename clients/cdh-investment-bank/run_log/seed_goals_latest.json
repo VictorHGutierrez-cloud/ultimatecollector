@@ -1,0 +1,491 @@
+{
+  "generated_at": "2026-10-04T19:59:39.673470+00:00",
+  "mode": "apply",
+  "permission_probe_status": 200,
+  "permission_probe_errors": [
+    {
+      "message": "Forbidden access",
+      "type": "forbidden"
+    }
+  ],
+  "forbidden_with_api_key": true,
+  "planned": [
+    {
+      "key": "bank_financial",
+      "variables": {
+        "title": "[Bank / Financial] Sustain effective financial performance 2026",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Parent for bank financial scorecard (NPL, cost, ROA/ROE, cost reduction). Roll-up from Finance and HCD admin cost actions.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "bank_deposits",
+      "variables": {
+        "title": "[Bank / Financial] Grow deposits 2026",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Parent for deposit mobilisation. Finance owns the employee KPI.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "bank_stakeholder",
+      "variables": {
+        "title": "[Bank / Customer] Stakeholder satisfaction 2026",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Parent for CSI / NPI / HCD stakeholder satisfaction.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "bank_ops",
+      "variables": {
+        "title": "[Bank / Internal] Operational excellence, compliance and risk 2026",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Parent for regulatory, audit, insurance, retention.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "bank_culture",
+      "variables": {
+        "title": "[Bank / Learning] High-performance culture and values 2026",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Parent for appraisals, welfare, leadership development, BSC cascade.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "hcd_stakeholder",
+      "variables": {
+        "title": "[HCD / Customer] HCD stakeholder satisfaction at 90%",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Team HCD parent. Measure: HCD stakeholder satisfaction index at 90%.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "hcd_retention",
+      "variables": {
+        "title": "[HCD / Internal] Staff retention at 90%",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Team HCD parent. Measure: staff retention >= 90% each quarter.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "hcd_welfare",
+      "variables": {
+        "title": "[HCD / Learning] Staff welfare programme",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Team HCD parent. Survey + wellness activities each quarter.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "hcd_cascade_bsc",
+      "variables": {
+        "title": "[HCD / Learning] Cascade BSC scorecards across business units",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Team HCD parent. Linked Q1 scorecards completed.",
+        "assigneeId": null,
+        "parentId": null,
+        "targets": null
+      }
+    },
+    {
+      "key": "nqabile_cost",
+      "variables": {
+        "title": "[Individual / Financial] Reduce admin cost by 10%",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "From Nqabile Medi Excel. Percentage cost reduction in admin delivery.",
+        "assigneeId": 7016345,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 10.0
+          },
+          {
+            "position": 2,
+            "targetValue": 10.0
+          },
+          {
+            "position": 3,
+            "targetValue": 10.0
+          },
+          {
+            "position": 4,
+            "targetValue": 10.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "nqabile_facilities",
+      "variables": {
+        "title": "[Individual / Customer] Facilities milestones (LBC / CCBC / CDH House)",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Completion % of LBC move, CCBC renovation, CDH House refurbishments.",
+        "assigneeId": 7016345,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 25.0
+          },
+          {
+            "position": 2,
+            "targetValue": 50.0
+          },
+          {
+            "position": 3,
+            "targetValue": 75.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "nqabile_compliance",
+      "variables": {
+        "title": "[Individual / Internal] Regulatory, insurance and audit readiness 100%",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "100% compliance renewals, insurance cover, satisfactory audit ratings.",
+        "assigneeId": 7016345,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 100.0
+          },
+          {
+            "position": 2,
+            "targetValue": 100.0
+          },
+          {
+            "position": 3,
+            "targetValue": 100.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "nqabile_suppliers",
+      "variables": {
+        "title": "[Individual / Internal] Supplier prequalification list renewal",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Approved prequalification of suppliers list — target complete by Q4.",
+        "assigneeId": 7016345,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 25.0
+          },
+          {
+            "position": 2,
+            "targetValue": 50.0
+          },
+          {
+            "position": 3,
+            "targetValue": 75.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "nqabile_appraisals",
+      "variables": {
+        "title": "[Individual / Learning] Appraisals on time (self + reportees) 100%",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Performance targets developed and appraisals submitted by due date.",
+        "assigneeId": 7016345,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 100.0
+          },
+          {
+            "position": 2,
+            "targetValue": 100.0
+          },
+          {
+            "position": 3,
+            "targetValue": 100.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "nqabile_leadership",
+      "variables": {
+        "title": "[Individual / Learning] Leadership training and job evaluation support",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Q2 job evaluation support + Q3 Advanced Leadership programme completion %.",
+        "assigneeId": 7016345,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 0.0
+          },
+          {
+            "position": 2,
+            "targetValue": 50.0
+          },
+          {
+            "position": 3,
+            "targetValue": 100.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "kondwani_deposits",
+      "variables": {
+        "title": "[Individual / Financial] Deposit and NPAT contribution (Finance)",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "CFO KPI: deposit mobilisation and NPAT progress vs annual plan (%).",
+        "assigneeId": 7016304,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 20.0
+          },
+          {
+            "position": 2,
+            "targetValue": 45.0
+          },
+          {
+            "position": 3,
+            "targetValue": 70.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "yamikani_welfare",
+      "variables": {
+        "title": "[Individual / Learning] Deliver staff welfare activities",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "HR Officer: run programmed wellness activities each quarter.",
+        "assigneeId": 7016393,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 100.0
+          },
+          {
+            "position": 2,
+            "targetValue": 100.0
+          },
+          {
+            "position": 3,
+            "targetValue": 100.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "yamikani_appraisal_admin",
+      "variables": {
+        "title": "[Individual / Learning] Appraisal admin support 100%",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Support scorecard collection and on-time submission for HCD reportees.",
+        "assigneeId": 7016393,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 100.0
+          },
+          {
+            "position": 2,
+            "targetValue": 100.0
+          },
+          {
+            "position": 3,
+            "targetValue": 100.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "yamikani_compliance",
+      "variables": {
+        "title": "[Individual / Internal] Compliance checklist support 100%",
+        "startOn": "2026-01-01",
+        "endOn": "2026-12-31",
+        "description": "Support admin compliance checklist for licences and renewals.",
+        "assigneeId": 7016393,
+        "parentId": null,
+        "targets": [
+          {
+            "position": 1,
+            "targetValue": 100.0
+          },
+          {
+            "position": 2,
+            "targetValue": 100.0
+          },
+          {
+            "position": 3,
+            "targetValue": 100.0
+          },
+          {
+            "position": 4,
+            "targetValue": 100.0
+          }
+        ]
+      }
+    }
+  ],
+  "created": [],
+  "errors": [
+    {
+      "key": "bank_financial",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "bank_deposits",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "bank_stakeholder",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "bank_ops",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "bank_culture",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "hcd_stakeholder",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "hcd_retention",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "hcd_welfare",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "hcd_cascade_bsc",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "nqabile_cost",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "nqabile_facilities",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "nqabile_compliance",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "nqabile_suppliers",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "nqabile_appraisals",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "nqabile_leadership",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "kondwani_deposits",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "yamikani_welfare",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "yamikani_appraisal_admin",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    },
+    {
+      "key": "yamikani_compliance",
+      "error": "Skipped — API key Forbidden on createGoalsMetric. Need UI session."
+    }
+  ]
+}

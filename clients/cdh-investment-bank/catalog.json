@@ -1,0 +1,602 @@
+{
+  "company_id": "203284",
+  "api_version": "2026-07-01",
+  "prefix": "CDH",
+  "year": 2026,
+  "display_name": "CDH Investment Bank Ltd",
+  "scope": "cascading_goals",
+  "source_scorecard": "N MEDI HCD Q1 BSC Excel",
+  "location": {
+    "name": "CDH House — Lilongwe Head Office",
+    "country": "mw",
+    "country_fallback": "us",
+    "timezone": "Africa/Johannesburg",
+    "city": "Lilongwe",
+    "state": "Central Region",
+    "postal_code": "00000",
+    "address_line_one": "CDH House, Lilongwe",
+    "phone_number": "+2651770000",
+    "main": true
+  },
+  "teams": [
+    {
+      "key": "executive",
+      "name": "CDH Executive Leadership",
+      "lead": "Thandiwe Phiri"
+    },
+    {
+      "key": "hcd",
+      "name": "CDH Human Capital Development",
+      "lead": "Chisomo Banda"
+    },
+    {
+      "key": "finance",
+      "name": "CDH Finance & Treasury",
+      "lead": "Kondwani Chirwa"
+    }
+  ],
+  "cast": [
+    {
+      "full_name": "Thandiwe Phiri",
+      "first_name": "Thandiwe",
+      "last_name": "Phiri",
+      "email": "thandiwe.phiri@cdh-demo.mw",
+      "gender": "female",
+      "group": "leadership",
+      "team_key": "executive",
+      "role_title": "CDH Managing Director",
+      "rename_from": "Alice Anderson",
+      "notes": "Do NOT rename Hellen Howard / Agnes Dire (reserved for SNG Grant Thornton CEO)"
+    },
+    {
+      "full_name": "Chisomo Banda",
+      "first_name": "Chisomo",
+      "last_name": "Banda",
+      "email": "chisomo.banda@cdh-demo.mw",
+      "gender": "female",
+      "group": "leadership",
+      "team_key": "hcd",
+      "role_title": "CDH Chief Human Capital Development Officer",
+      "rename_from": "Charles Carter",
+      "notes": "Appraiser on Nqabile Medi scorecard"
+    },
+    {
+      "full_name": "Kondwani Chirwa",
+      "first_name": "Kondwani",
+      "last_name": "Chirwa",
+      "email": "kondwani.chirwa@cdh-demo.mw",
+      "gender": "male",
+      "group": "leadership",
+      "team_key": "finance",
+      "role_title": "CDH Chief Finance Officer",
+      "rename_from": "Daisy Dawson"
+    },
+    {
+      "full_name": "Nqabile Medi",
+      "first_name": "Nqabile",
+      "last_name": "Medi",
+      "email": "nqabile.medi@cdh-demo.mw",
+      "gender": "female",
+      "group": "manager",
+      "team_key": "hcd",
+      "role_title": "CDH Administration Manager",
+      "employee_no": "CDHIB048",
+      "rename_from": "Laura Lewis",
+      "star_scorecard": true,
+      "notes": "Primary demo persona — Full BSC from client Excel"
+    },
+    {
+      "full_name": "Yamikani Phiri",
+      "first_name": "Yamikani",
+      "last_name": "Phiri",
+      "email": "yamikani.phiri@cdh-demo.mw",
+      "gender": "male",
+      "group": "staff",
+      "team_key": "hcd",
+      "role_title": "CDH HR Officer",
+      "rename_from": "James Jones"
+    }
+  ],
+  "manager_map": {
+    "Thandiwe Phiri": null,
+    "Chisomo Banda": "Thandiwe Phiri",
+    "Kondwani Chirwa": "Thandiwe Phiri",
+    "Nqabile Medi": "Chisomo Banda",
+    "Yamikani Phiri": "Nqabile Medi"
+  },
+  "goal_settings": {
+    "measure_type_leaf": "percentage",
+    "measure_type_parent": "based_on_sub_goals",
+    "frequency": "quarterly",
+    "starts_on": "2026-01-01",
+    "ends_on": "2026-12-31",
+    "cascade_assign_order": ["whole_company", "team", "employees"]
+  },
+  "cascading_goals": [
+    {
+      "key": "bank_financial",
+      "title": "[Bank / Financial] Sustain effective financial performance 2026",
+      "description": "Parent for bank financial scorecard (NPL, cost, ROA/ROE, cost reduction). Roll-up from Finance and HCD admin cost actions.",
+      "assign_to": "whole_company",
+      "assignee": null,
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": null,
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "bank_deposits",
+      "title": "[Bank / Financial] Grow deposits 2026",
+      "description": "Parent for deposit mobilisation. Finance owns the employee KPI.",
+      "assign_to": "whole_company",
+      "assignee": null,
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": null,
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "bank_stakeholder",
+      "title": "[Bank / Customer] Stakeholder satisfaction 2026",
+      "description": "Parent for CSI / NPI / HCD stakeholder satisfaction.",
+      "assign_to": "whole_company",
+      "assignee": null,
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": null,
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "bank_ops",
+      "title": "[Bank / Internal] Operational excellence, compliance and risk 2026",
+      "description": "Parent for regulatory, audit, insurance, retention.",
+      "assign_to": "whole_company",
+      "assignee": null,
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": null,
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "bank_culture",
+      "title": "[Bank / Learning] High-performance culture and values 2026",
+      "description": "Parent for appraisals, welfare, leadership development, BSC cascade.",
+      "assign_to": "whole_company",
+      "assignee": null,
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": null,
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "hcd_stakeholder",
+      "title": "[HCD / Customer] HCD stakeholder satisfaction at 90%",
+      "description": "Team HCD parent. Measure: HCD stakeholder satisfaction index at 90%.",
+      "assign_to": "team",
+      "assignee": "CDH Human Capital Development",
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": "bank_stakeholder",
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "hcd_retention",
+      "title": "[HCD / Internal] Staff retention at 90%",
+      "description": "Team HCD parent. Measure: staff retention >= 90% each quarter.",
+      "assign_to": "team",
+      "assignee": "CDH Human Capital Development",
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": "bank_ops",
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "hcd_welfare",
+      "title": "[HCD / Learning] Staff welfare programme",
+      "description": "Team HCD parent. Survey + wellness activities each quarter.",
+      "assign_to": "team",
+      "assignee": "CDH Human Capital Development",
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": "bank_culture",
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "hcd_cascade_bsc",
+      "title": "[HCD / Learning] Cascade BSC scorecards across business units",
+      "description": "Team HCD parent. Linked Q1 scorecards completed.",
+      "assign_to": "team",
+      "assignee": "CDH Human Capital Development",
+      "measure_type": "based_on_sub_goals",
+      "frequency": "quarterly",
+      "parent_key": "bank_culture",
+      "targets": { "q1": null, "q2": null, "q3": null, "q4": null }
+    },
+    {
+      "key": "nqabile_cost",
+      "title": "[Individual / Financial] Reduce admin cost by 10%",
+      "description": "From Nqabile Medi Excel. Percentage cost reduction in admin delivery.",
+      "assign_to": "employees",
+      "assignee": "Nqabile Medi",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "bank_financial",
+      "targets": { "q1": 10, "q2": 10, "q3": 10, "q4": 10 }
+    },
+    {
+      "key": "nqabile_facilities",
+      "title": "[Individual / Customer] Facilities milestones (LBC / CCBC / CDH House)",
+      "description": "Completion % of LBC move, CCBC renovation, CDH House refurbishments.",
+      "assign_to": "employees",
+      "assignee": "Nqabile Medi",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "hcd_stakeholder",
+      "targets": { "q1": 25, "q2": 50, "q3": 75, "q4": 100 }
+    },
+    {
+      "key": "nqabile_compliance",
+      "title": "[Individual / Internal] Regulatory, insurance and audit readiness 100%",
+      "description": "100% compliance renewals, insurance cover, satisfactory audit ratings.",
+      "assign_to": "employees",
+      "assignee": "Nqabile Medi",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "bank_ops",
+      "targets": { "q1": 100, "q2": 100, "q3": 100, "q4": 100 }
+    },
+    {
+      "key": "nqabile_suppliers",
+      "title": "[Individual / Internal] Supplier prequalification list renewal",
+      "description": "Approved prequalification of suppliers list — target complete by Q4.",
+      "assign_to": "employees",
+      "assignee": "Nqabile Medi",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "bank_ops",
+      "targets": { "q1": 25, "q2": 50, "q3": 75, "q4": 100 }
+    },
+    {
+      "key": "nqabile_appraisals",
+      "title": "[Individual / Learning] Appraisals on time (self + reportees) 100%",
+      "description": "Performance targets developed and appraisals submitted by due date.",
+      "assign_to": "employees",
+      "assignee": "Nqabile Medi",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "hcd_welfare",
+      "targets": { "q1": 100, "q2": 100, "q3": 100, "q4": 100 }
+    },
+    {
+      "key": "nqabile_leadership",
+      "title": "[Individual / Learning] Leadership training and job evaluation support",
+      "description": "Q2 job evaluation support + Q3 Advanced Leadership programme completion %.",
+      "assign_to": "employees",
+      "assignee": "Nqabile Medi",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "hcd_cascade_bsc",
+      "targets": { "q1": 0, "q2": 50, "q3": 100, "q4": 100 }
+    },
+    {
+      "key": "kondwani_deposits",
+      "title": "[Individual / Financial] Deposit and NPAT contribution (Finance)",
+      "description": "CFO KPI: deposit mobilisation and NPAT progress vs annual plan (%).",
+      "assign_to": "employees",
+      "assignee": "Kondwani Chirwa",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "bank_deposits",
+      "targets": { "q1": 20, "q2": 45, "q3": 70, "q4": 100 }
+    },
+    {
+      "key": "yamikani_welfare",
+      "title": "[Individual / Learning] Deliver staff welfare activities",
+      "description": "HR Officer: run programmed wellness activities each quarter.",
+      "assign_to": "employees",
+      "assignee": "Yamikani Phiri",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "nqabile_appraisals",
+      "targets": { "q1": 100, "q2": 100, "q3": 100, "q4": 100 }
+    },
+    {
+      "key": "yamikani_appraisal_admin",
+      "title": "[Individual / Learning] Appraisal admin support 100%",
+      "description": "Support scorecard collection and on-time submission for HCD reportees.",
+      "assign_to": "employees",
+      "assignee": "Yamikani Phiri",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "nqabile_appraisals",
+      "targets": { "q1": 100, "q2": 100, "q3": 100, "q4": 100 }
+    },
+    {
+      "key": "yamikani_compliance",
+      "title": "[Individual / Internal] Compliance checklist support 100%",
+      "description": "Support admin compliance checklist for licences and renewals.",
+      "assign_to": "employees",
+      "assignee": "Yamikani Phiri",
+      "measure_type": "percentage",
+      "frequency": "quarterly",
+      "parent_key": "nqabile_compliance",
+      "targets": { "q1": 100, "q2": 100, "q3": 100, "q4": 100 }
+    }
+  ],
+  "rating_scale": [
+    {
+      "code": "1",
+      "label": "Needs improvement",
+      "definition": "Materially below target; corrective plan required"
+    },
+    {
+      "code": "2",
+      "label": "Partially met",
+      "definition": "Some progress; gaps remain vs scorecard measure"
+    },
+    {
+      "code": "3",
+      "label": "Met expectations",
+      "definition": "Delivered the agreed FY2025 measure"
+    },
+    {
+      "code": "4",
+      "label": "Exceeded",
+      "definition": "Clearly ahead of the agreed measure"
+    },
+    {
+      "code": "5",
+      "label": "Exceptional",
+      "definition": "Outstanding contribution vs the measure"
+    }
+  ],
+  "core_values": [
+    { "name": "Integrity", "weight_pct": 2.0 },
+    { "name": "Respect & Trust", "weight_pct": 2.0 },
+    { "name": "Teamwork", "weight_pct": 2.0 },
+    { "name": "Equity", "weight_pct": 2.0 },
+    { "name": "Innovation", "weight_pct": 2.0 }
+  ],
+  "avd_fy2025": {
+    "key": "fy2025_hcd_closeout",
+    "name": "AVD 180 | HCD Scorecard closeout | FY 2025",
+    "description": "Retrospective 180° Performance Review for Nqabile Medi (Administration Manager, HCD). One weighted section per Full BSC indicator from the HCD scorecard (23 KPI measures + 5 core values = 100%). Self + Manager. Draft until validated — not Goal Setting for Dec 2026.",
+    "ends_at": "2026-12-31T00:00:00Z",
+    "reviewer_strategies": ["self", "manager"],
+    "target_employee": "Nqabile Medi",
+    "author_employee": "Thandiwe Phiri",
+    "agreements_enabled": true,
+    "employee_score_enabled": true,
+    "employee_potential_score_enabled": false,
+    "competencies_assessments_enabled": false,
+    "start": false,
+    "self_weight_pct_note": 20,
+    "manager_weight_pct_note": 80,
+    "indicators": [
+      {
+        "key": "npl",
+        "perspective": "Financial",
+        "title": "NPL at 2% quarterly",
+        "weight_pct": 3.5,
+        "kind": "kpi",
+        "target_hint": "2% NPL"
+      },
+      {
+        "key": "cir",
+        "perspective": "Financial",
+        "title": "Cost to income ratio of 33.5% quarterly",
+        "weight_pct": 3.5,
+        "kind": "kpi",
+        "target_hint": "33.5% CIR"
+      },
+      {
+        "key": "roa",
+        "perspective": "Financial",
+        "title": "ROA at 6% quarterly",
+        "weight_pct": 3.5,
+        "kind": "kpi",
+        "target_hint": "6% ROA"
+      },
+      {
+        "key": "roe",
+        "perspective": "Financial",
+        "title": "ROE at 60.6% quarterly",
+        "weight_pct": 3.5,
+        "kind": "kpi",
+        "target_hint": "60.6% ROE"
+      },
+      {
+        "key": "cost_cut",
+        "perspective": "Financial",
+        "title": "Reduce cost by 10% — quarterly",
+        "weight_pct": 6.0,
+        "kind": "kpi",
+        "target_hint": "10% cost reduction"
+      },
+      {
+        "key": "npat",
+        "perspective": "Financial",
+        "title": "Q4: NPAT of K35.7 billion",
+        "weight_pct": 5.0,
+        "kind": "kpi",
+        "target_hint": "K35.7bn NPAT"
+      },
+      {
+        "key": "deposits",
+        "perspective": "Financial",
+        "title": "Mobilise K100m worth of deposits — Q4",
+        "weight_pct": 5.0,
+        "kind": "kpi",
+        "target_hint": "K100m deposits"
+      },
+      {
+        "key": "csi",
+        "perspective": "Customer",
+        "title": "Q3: Customer satisfaction index (CSI) at 90%",
+        "weight_pct": 2.5,
+        "kind": "kpi",
+        "target_hint": "CSI 90%"
+      },
+      {
+        "key": "npi",
+        "perspective": "Customer",
+        "title": "Q3: Customer net promoter index (NPI) at 90%",
+        "weight_pct": 2.5,
+        "kind": "kpi",
+        "target_hint": "NPI 90%"
+      },
+      {
+        "key": "hc_ssi",
+        "perspective": "Customer",
+        "title": "Q2: Human Capital stakeholder satisfaction index at 90%",
+        "weight_pct": 2.5,
+        "kind": "kpi",
+        "target_hint": "HC SSI 90%"
+      },
+      {
+        "key": "lbc_move",
+        "perspective": "Customer",
+        "title": "Q4: Move LBC to a new location — City Assembly approval",
+        "weight_pct": 2.5,
+        "kind": "kpi",
+        "target_hint": "LBC relocation approved"
+      },
+      {
+        "key": "ccbc",
+        "perspective": "Customer",
+        "title": "Completion CCBC minor renovation works — Q4",
+        "weight_pct": 2.5,
+        "kind": "kpi",
+        "target_hint": "CCBC works complete"
+      },
+      {
+        "key": "cdh_house",
+        "perspective": "Customer",
+        "title": "Completion CDH House refurbishments and external repairs — Q4",
+        "weight_pct": 2.5,
+        "kind": "kpi",
+        "target_hint": "CDH House works complete"
+      },
+      {
+        "key": "compliance",
+        "perspective": "Internal business processes",
+        "title": "100% compliance with directives / regulatory requirements (RBM, COSOMA, City licences, Fire certificate) — quarterly",
+        "weight_pct": 4.0,
+        "kind": "kpi",
+        "target_hint": "100% compliance"
+      },
+      {
+        "key": "suppliers",
+        "perspective": "Internal business processes",
+        "title": "Renewal of approved prequalification of suppliers list — Q4",
+        "weight_pct": 6.0,
+        "kind": "kpi",
+        "target_hint": "Supplier list renewed"
+      },
+      {
+        "key": "audit",
+        "perspective": "Internal business processes",
+        "title": "100% Satisfactory audit ratings — quarterly",
+        "weight_pct": 5.0,
+        "kind": "kpi",
+        "target_hint": "Satisfactory audit"
+      },
+      {
+        "key": "insurance",
+        "perspective": "Internal business processes",
+        "title": "100% insurance cover on bank assets — quarterly",
+        "weight_pct": 5.0,
+        "kind": "kpi",
+        "target_hint": "100% insurance cover"
+      },
+      {
+        "key": "retention",
+        "perspective": "Internal business processes",
+        "title": "Staff retention at 90% — quarterly",
+        "weight_pct": 3.0,
+        "kind": "kpi",
+        "target_hint": "90% retention"
+      },
+      {
+        "key": "digital",
+        "perspective": "Internal business processes",
+        "title": "Q3: Assist in developing a digital strategy blueprint",
+        "weight_pct": 2.0,
+        "kind": "kpi",
+        "target_hint": "Digital blueprint assisted"
+      },
+      {
+        "key": "appraisals",
+        "perspective": "Learning & Growth",
+        "title": "Self and direct reportees performance targets developed and appraisals submitted by due date — quarterly",
+        "weight_pct": 5.0,
+        "kind": "kpi",
+        "target_hint": "Appraisals on time"
+      },
+      {
+        "key": "welfare",
+        "perspective": "Learning & Growth",
+        "title": "Enhance staff welfare — survey + wellness activities as per programme — quarterly",
+        "weight_pct": 7.0,
+        "kind": "kpi",
+        "target_hint": "Welfare programme delivered"
+      },
+      {
+        "key": "leadership",
+        "perspective": "Learning & Growth",
+        "title": "Attend leadership training (Advanced Leadership & Management Development Program) — Q3",
+        "weight_pct": 3.0,
+        "kind": "kpi",
+        "target_hint": "Leadership training attended"
+      },
+      {
+        "key": "job_eval",
+        "perspective": "Learning & Growth",
+        "title": "Q2: Assist in job evaluation exercise to align structure with bank model",
+        "weight_pct": 5.0,
+        "kind": "kpi",
+        "target_hint": "Job evaluation supported"
+      },
+      {
+        "key": "value_integrity",
+        "perspective": "Core values",
+        "title": "Integrity",
+        "weight_pct": 2.0,
+        "kind": "value",
+        "target_hint": "Observable Integrity behaviours"
+      },
+      {
+        "key": "value_respect",
+        "perspective": "Core values",
+        "title": "Respect & Trust",
+        "weight_pct": 2.0,
+        "kind": "value",
+        "target_hint": "Observable Respect & Trust behaviours"
+      },
+      {
+        "key": "value_teamwork",
+        "perspective": "Core values",
+        "title": "Teamwork",
+        "weight_pct": 2.0,
+        "kind": "value",
+        "target_hint": "Observable Teamwork behaviours"
+      },
+      {
+        "key": "value_equity",
+        "perspective": "Core values",
+        "title": "Equity",
+        "weight_pct": 2.0,
+        "kind": "value",
+        "target_hint": "Observable Equity behaviours"
+      },
+      {
+        "key": "value_innovation",
+        "perspective": "Core values",
+        "title": "Innovation",
+        "weight_pct": 2.0,
+        "kind": "value",
+        "target_hint": "Observable Innovation behaviours"
+      }
+    ]
+  }
+}

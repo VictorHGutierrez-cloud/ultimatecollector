@@ -1,0 +1,396 @@
+﻿SMA & Factorial - HRIS Review - 2026/09/25 17:59 CEST - Transcript
+Attendees
+Adellee Fraser, Audley Wynter, Dawn Grace, Dillon Doyle, Factorial Assistant (Modjo), Leon Ribeiro Alves, Maria Myers-Hamilton
+Transcript
+Leon Ribeiro Alves: Hey, Don.
+Dillon Doyle: Good morning.
+Leon Ribeiro Alves: Morning sir.
+Dillon Doyle: How you doing?
+Leon Ribeiro Alves: I'm doing great myself. What about you?
+Dillon Doyle: Go again.
+Leon Ribeiro Alves: Yeah, just saying I'm doing great myself. What about you? How's it going?
+Dillon Doyle: I'm good, man. I'm good. I'm good. Giving thanks, you know.
+Leon Ribeiro Alves: Yeah. Uh, we have the waiting for the whole team to join, I guess. Uh I have on the invite um a Fraser a Winter yourself MD uh ass office and…
+Dillon Doyle: Okay. Okay.
+Leon Ribeiro Alves: then Maria.
+Dillon Doyle: No problem.
+Leon Ribeiro Alves: Yeah, I'm not sure how much did you catch up before of this with Maria. I spoke with her on on LinkedIn.
+Dillon Doyle: Well, she had indicated that you had a conversation and…
+Dillon Doyle: she'd have shown us uh a a a thumbnail or a flyer that um kind of gives us synopsis of of
+Leon Ribeiro Alves: Okay, they're catching up.
+Leon Ribeiro Alves: We're catching up all here.
+Leon Ribeiro Alves: Hi, Maria. Hi, Oddly. Good morning. How are you guys doing?
+Maria Myers-Hamilton: Hi. Good.
+Maria Myers-Hamilton: We're doing good.
+Maria Myers-Hamilton: Thank you. Good morning.
+Audley Wynter: Good morning. Good morning.
+Leon Ribeiro Alves: morning. So,…
+Leon Ribeiro Alves: I was just I was just catching up here with Dylan Maria. I'm not sure how how much everyone is aware or is within context.
+Maria Myers-Hamilton: Oh. Uh,…
+Maria Myers-Hamilton: no. Just do the full overview. Full do the go over it again. I know that you met with Juliet and…
+Maria Myers-Hamilton: I think was Don was there too as well.
+Leon Ribeiro Alves: Yes. Uh,…
+Leon Ribeiro Alves: and I believe you guys spoke with Omar, right?
+Maria Myers-Hamilton: 
+Maria Myers-Hamilton: Yes, I did. So now we have a new set of persons looking at it with different lenses. So I wanted um oddly winter is my risk manager but he's also you know very closely aligned with matters around the persons in the office in terms of uh you know welfare and…
+Leon Ribeiro Alves: Okay.
+Maria Myers-Hamilton: fairness. So I invited him to the meeting. Dylan is is really our IR specialist. So again, we want to be very transparent and hopefully align with, you know, something that's not going to be too intrusive for the individual. And again, I brought everybody on the table. And Adelene is now the HR consultant. She has a she's a years of experience in in HR as well as a background in psychology. Right, Adelene? Okay, she's she Okay,…
+Adellee Fraser: Yes. Sorry. Sorry about that, Mario. I was trying to unmute. Yes. Yes, I do.
+Maria Myers-Hamilton: good. So,…
+Maria Myers-Hamilton: there's one other person who's missing. Dylan, is Danny going to join or we're just going to go ahead?
+Dillon Doyle: I think he's supposed to drive.
+Dillon Doyle: I could send him a message just to see. Um, yeah, give me a second.
+Maria Myers-Hamilton: Yes. All right.
+Maria Myers-Hamilton: And then we proceed…
+Leon Ribeiro Alves: Okay. Okay.
+Maria Myers-Hamilton: because uh and and the backdrop is that you know the government of Jamaica has blessed the whole aspect of flex time. Um so whether you could you know flexible hours…
+Leon Ribeiro Alves: What is that?
+Maria Myers-Hamilton: how you do 40 hours you know it can vary you you can have a shorten work week of maybe you know you work intensely for 3 days out of the week or you can have a stagger where you come in early and you and you leave late or you can have another mixture of uh some days in and some days out and you work remotely. However, there are two caveats. One, we are essential services…
+Leon Ribeiro Alves: Okay.
+Maria Myers-Hamilton: because we're the regulator for radio frequency in Jamaica and we only have 50 persons and it may sound like it's a very small entity although persons don't understand it is a very small entity. So there is no in some cases there is no backup per se for persons when they're out of office completely. That's one. Two, uh there is some processes that are not automated and…
+Maria Myers-Hamilton: may pose a challenge you know in terms of somebody being able to work remotely.
+Leon Ribeiro Alves: H how?
+Leon Ribeiro Alves: What do you mean with that? Maria, I don't
+Maria Myers-Hamilton: Okay. So, I want to welcome Dawn. Dawn, good morning. I know you've got a got a she got a Dawn was on the call previously with Juliet. So, yes. So, when I say this, the the desk is paperbased, meaning they have to either be physically present to check on files to, you know, to look at records physically that are in place. Not everything has been digitized. So the process is not automated.
+00:05:00
+Leon Ribeiro Alves: Okay.
+Maria Myers-Hamilton: So the challenge is how do we balance those scenarios and ensure that the entity at all time is covered and the death is covered in cases like that. And two, if somebody is working remotely, uh again, accountability is something that we have to track to ensure that they are really, you know, doing what I suppose we're doing and a system in which either you're working remotely you can log on and and you know document all the things that you're you're doing at your supervisor or your or your direct reports understand…
+Maria Myers-Hamilton: what is the task for the day. So it's it's going to be up and down. So if a director is out but he his his subordinates are in or team members are in they know exactly what to do when to do and how to reach him or her in that sense uh dark there is nothing I mean you know people could say well you can use teams.
+Leon Ribeiro Alves: Okay. How is that…
+Leon Ribeiro Alves: how is that taking care right now? Like if I'm working for home from home, how does it look right now? Let's go.
+Maria Myers-Hamilton: But I mean, I could log into Teams and drive my car out and and nobody would know that I'm not really working. I mean, there is no real way. So, I don't really want to trap people that way. But what I'm saying, if the work is getting done, that there is no issue. If you're you're putting in the work and you're working smarter and…
+Maria Myers-Hamilton: and you're effective and and getting your objectives done and when we can reach when we need to reach you for a matter, we can reach you. I'm good. I don't need to track anybody, you know, on a day-to-day basis.
+Leon Ribeiro Alves: But but…
+Leon Ribeiro Alves: what but then is it a is it an issue of like um the program base that tracks…
+Leon Ribeiro Alves: what people are doing and seeing or is like more of a culture thing overall? I mean…
+Maria Myers-Hamilton: Uh, I don't understand that question.
+Maria Myers-Hamilton: Go again. Try one more time with me.
+Leon Ribeiro Alves: because you're telling me um I don't want to be you know keeping scrutiny all the time of what people are doing uh if people uh can work smarter and…
+Leon Ribeiro Alves: faster but ultimately um how do we achieve that is it a matter of having a way to know what people are doing at all given time or
+Leon Ribeiro Alves: or is a matter of creating I don't know a a a different work culture I don't know like trying to to understand what is the actual issue here Maria
+Maria Myers-Hamilton: So the issue is that the government of Jamaica has issued an edict to say that uh you know we must We should practice flex time in the workplace and uh the the situation is that there is a lot of wasted time in traffic because of our road systems. There's a lot of wasted um hours on the road or or or when they we get into office. you know the I guess they're looking at all aspects in in terms of the benefits of working remotely although that cost is transferred now to the individual who's working from home.
+Maria Myers-Hamilton: So all we're saying is that we we want to find a way a systematic way of ensuring that if we adopt a flexi time policy where persons work remotely or have a staggered hours associated with their with their do their um this we have the ability to track their performance so to speak in a very systematic clean way. And that's what I got from the factorial uh demo when I when I when I first saw it. So, help me…
+Maria Myers-Hamilton: if I'm if I'm incorrect.
+Leon Ribeiro Alves: No, no,…
+Leon Ribeiro Alves: you're fully correct. Uh uh I'm I'm trying to be consultative here in the approach just so we we pitch the right thing,…
+Maria Myers-Hamilton: Okay. Okay.
+00:10:00
+Leon Ribeiro Alves: right? like an actual u solving an actual business problem, you know, not just showing you features, but just so we can um put everyone into context before I dive deeper into this. Uh for the ones that didn't attend the presentation, for the ones that did as well, Factorio is an only one workforce management platform.
+Leon Ribeiro Alves: What that means is that we uh automate the full employee life cycle since when the employees being hired. So the employee of records, the signature, we automate all the internal bureaucracy management, job letter requests, uh changes in role if someone is getting promoted, the paperwork that they're going to need to sign, the overall contracts and agreements, they all will be uh managed within the platform. your o overall company policies. So what are the rules? Uh who gets to do what, who's allowed to do what and see what and then we pair this up uh with different verticals, different modules, right? So one related to talent development, one related to the operations, which is your compensation cycle, right? Hours work, hours not work, time off, uh payroll output, and we also have finance and IT products.
+Leon Ribeiro Alves: So, so the the idea here um together within the session that we have like extra uh 15 20 minutes is to come out with like an MVP uh an understanding…
+Maria Myers-Hamilton: Make sure
+Leon Ribeiro Alves: what will be the things to solve first you know um so for what I see um we have a productivity issue so to speak that is being compelled by um a broader compliance change legisl ation change uh and we want to be able to create the SOPs the proper method uh that remote work doesn't affect us productivity wise and we can keep track of clean data that sums up correct me if I'm mistaken
+Maria Myers-Hamilton: So team chime in here now in I mean I've done all the f*** you.
+Audley Wynter: Um MD the the only um thing probably um I would say…
+Audley Wynter: though I don't think the flexi is legislatively um by the government per se but an initiative.
+Leon Ribeiro Alves: Okay. Okay.
+Leon Ribeiro Alves: It's more like a push, not like a mandatory thing. It's more like a nice to have.
+Audley Wynter: right.
+Leon Ribeiro Alves: Okay. So then thinking about overall uh HR, finance, IT, the business management processes, right? So, um, right now, sorry guys, I'm going to sneeze. Sorry for that, guys. Um, on a on a day-to-day HR ops, uh, standpoint, uh, employee of records, files, documents. Uh, let's say that you guys would hire me today. Uh, how would that work? Where do I sign? Where do you guys keep the files? Uh, where is my contract sitting right now? Walk me through, guys.
+Dawn Grace: Well, we have an orientation um program and…
+Dawn Grace: that would run for about 3 weeks um the onboarding of the employee. So um well prior to onboarding they would have signed their contract.
+Leon Ribeiro Alves: Orange HR you mean right?
+Dawn Grace: Yes. Yes.
+Leon Ribeiro Alves: Okay. Okay. So the the the employee records the HIS function is through Orange HR. Um okay. So then right now I got I get onboarded there. I sign the stuff uh through Orange HR, I'm assuming, right? I get to sign the documents.
+Dawn Grace: Right. Right. So, yes.
+Leon Ribeiro Alves: Uh and now I'm an employee. Do I request my time off there? Do I clock in for there?
+Dawn Grace: Right. Well, you there is an access card that you would receive that allows you entry in and out of the building. Um there is the the we do not monitor that um per se…
+Dawn Grace: because manually the security logs you in and out as well. So though you swipe in and out that is not um HR does not have access to that at this time unless we request for it.
+Leon Ribeiro Alves: Okay. So…
+Dawn Grace: So that sits in it.
+Leon Ribeiro Alves: then Okay. So then uh to compute hours for payroll, you're not computing hours. just a fixed salary for payroll purposes,…
+Dawn Grace: That's correct.
+Leon Ribeiro Alves: right? Okay. Okay. Uh…
+Dawn Grace: That's currently.
+Leon Ribeiro Alves: but you the the control of ours is just the access the security access to the beauty is the way that you know people are coming to the beauty.
+Leon Ribeiro Alves: Uh but that's basically the only purpose of it.
+00:15:00
+Dawn Grace: Yes. For overtime. For overtime, however, there is a log book um that person's manually logged into.
+Leon Ribeiro Alves: Which is an Excel spreadsheet.
+Dawn Grace: No, actually it's a it's a physical book.
+Leon Ribeiro Alves: Oh. Oh. So pen and paper. And then do you get to digitize that like for payroll purposes?
+Leon Ribeiro Alves: Then how do you account that? and then add it to how do you process the payroll again guys? I forgot though.
+Dawn Grace: uh it's it's it's physically checked when when the person claims for the for over time…
+Dawn Grace: but the the payroll is processed through a a government system my HR plus and…
+Leon Ribeiro Alves: Okay. HR plus.
+Dawn Grace: my HR plus so um the person responsible for payroll would enter the overtime information into that system.
+Leon Ribeiro Alves: Okay. Okay.
+Leon Ribeiro Alves: So then um then some hours or is that a big waste? How how long does it take to do that?
+Dawn Grace: Um well, we do not have a large number of persons who I I can't speak to the exact amount of hours that that would take to take.
+Leon Ribeiro Alves: Okay. Okay.
+Dawn Grace: It's not a large number of persons that would um register for overtime.
+Leon Ribeiro Alves: It is a manual work to be done but it's not like an extensive manual work to be done.
+Dawn Grace: That's correct.
+Leon Ribeiro Alves: Um but we still have a limitation on uh the visibility for the home uh work for home hours right for…
+Leon Ribeiro Alves: what I get. So if I'm working from home how do I account for those hours? Do I at all? Okay. Okay.
+Dawn Grace: Not at this time.
+Leon Ribeiro Alves: feel like that's probably the first thing to solve,…
+Dawn Grace: So it's it's more right.
+Leon Ribeiro Alves: right? Okay,…
+Dawn Grace: It's more um based on the task completing completion of your task.
+Leon Ribeiro Alves: let's think about the the task completion what you guys are calling. Do you guys work based on projects? Do you guys have this align or how does it look like? Do you walk me through the the actual workflow here?
+Dawn Grace: Perfect. Well,…
+Leon Ribeiro Alves: Let's say that I'm one of the the operators. I receive a task. Uh what would that be that will be related to a specific project? Do I receive that as an email or how how actually works in real life? Yeah.
+Dawn Grace: it's based on it's based on your on on your job. So um for an engineer to do different from like a HR officer um for for for um for say somebody in HR it would be based on the time taken to um for a contract to be issued um or turnover job letter request for job letter and the time you know so there are some targets
+Dawn Grace: that are there. So if you for example a job letter would be no more than 48 hours a request a job letter.
+Leon Ribeiro Alves: All of that.
+Dawn Grace: So right so completing that you know within the time but there is not a tracking method for that other than the email that the person would send and your response to say your letter is ready you can you may collect Okay.
+Leon Ribeiro Alves: And since you mentioned what would be the the time frame here for oh sorry not the time frame um the actual process for a job letter. So like I I'll make a request. How do I make the request? How do you guys receive it? How do we process?
+Dawn Grace: It is made through um an email to um where where you'd want the letter to and the address of the the institution,…
+Leon Ribeiro Alves: Okay. And then and then I send an email and then you send me back. Is that it?
+Leon Ribeiro Alves: Just like engine.
+Dawn Grace: right? An email, right? you get a response. It say um noted for action and then um you'll receive an an email to to collect your letter. Most time this is a physical or if you would like it to be emailed to you, you'll get um an email response from HR to say your letter is ready for collection.
+Leon Ribeiro Alves: Okay. Do you guys for compliance purposes do you have to keep track of that like historical data wise like of admitted job letters or…
+Leon Ribeiro Alves: you don't need to do that. Okay.
+Dawn Grace: Uh we we actually do…
+Dawn Grace: but it's again it's just my map by way of checking the um the the emails to say we had done x amount of job letters for the month.
+Leon Ribeiro Alves: So, if the whatever government instance knocks at the door and asks for uh all the job letters from Leon…
+Leon Ribeiro Alves: because he's doing XYZ um mitigation, I you would just have to check the email inbox basically the person's file at orange HR or…
+Dawn Grace: Right. Or or…
+Dawn Grace: the person's side.
+00:20:00
+Leon Ribeiro Alves: physical file. Okay. Okay. Okay, guys.
+Leon Ribeiro Alves: 
+Audley Wynter: and also done and…
+Audley Wynter: also done for for for all of that those activities there are KPIs um instituted within the organization to track um all those um activities. This
+Dawn Grace: All right.
+Leon Ribeiro Alves: Okay. Nice. Nice. So, we're going to um I think Don gave a a good example, right? Like uh HR has 48 hours to complete uh um job letters. So, so that's a KPI for HR, right? Um and and um okay guys um other questions for the compensation management uh that you mentioned that you do with HR plus is is the contract the files is that integrated with orange HR currently.
+Dawn Grace: No, it's a standalone um government.
+Leon Ribeiro Alves: So, so like you um so how does it look really? because um if I change the contract and…
+Leon Ribeiro Alves: let's say that okay um someone
+Leon Ribeiro Alves: got promoted, right? That that's going to generate an impact on payroll or someone got a bonus or something. Uh…
+Dawn Grace: Yes, we don't use orange HR.
+Leon Ribeiro Alves: how does it look for you guys to update? You have to update on orange and then on HR plus have to update both basically.
+Dawn Grace: It's straight the the system that we use for payroll is my HR plus.
+Leon Ribeiro Alves: Okay. So then there's no compensation data in Orange HR like there's no salary contract agreement data whatsoever there. It's just uh for them to sign the paperwork when they when they start and…
+Dawn Grace: No. Um,…
+Leon Ribeiro Alves: that's basically it to request time off.
+Dawn Grace: we're talking about two different things. The request for time off that is a HR function.
+Leon Ribeiro Alves: That's orange, right?
+Dawn Grace: Um the the orange I'm we we don't use orange HR here at No,…
+Leon Ribeiro Alves: Oh, why why did I assume that? I think I understood that for the for the hiring and the onboarding.
+Dawn Grace: we don't.
+Leon Ribeiro Alves: So, the hiring onboarding, what is the system that you mentioned that you use?
+Dawn Grace: No, we don't use a system for that. It's it's meaning it is some it's it's it's basically manual. It's not it's not a IT system.
+Leon Ribeiro Alves: Okay. Okay. Okay. Okay.
+Dawn Grace: No. No.
+Leon Ribeiro Alves: Okay. Okay. Okay. So my my mistake here guys, my my bad listening. I understood that you guys were doing the hiring and the onboarding with Orange HR. Um Okay. So then uh employee of records,…
+Leon Ribeiro Alves: the files uh the agreements uh when they start when they get hired uh does this keep store in a physical cabinet or that's digitized like in a SharePoint?
+Dawn Grace: It's not physical.
+Leon Ribeiro Alves: Okay. Okay. Um then the time off requests is that another physical form or is that digitized?
+Dawn Grace: Yes. Yes, it is.
+Leon Ribeiro Alves: Another physical form. So but a separate one and…
+Leon Ribeiro Alves: then I put and you guys keep track same way right like in my physical file. Oh, whenever I accounting for uh time off uh is you guys or finance job to make the the time off deduction.
+Dawn Grace: Yes. Yes.
+Dawn Grace: Uh HR would provide um payroll with the information.
+Leon Ribeiro Alves: Do you and then you add to HR plus yourself basically.
+Dawn Grace: Uh no actually the we're not using the leave management section of the my HR plus at this time.
+Leon Ribeiro Alves: Okay. Okay. Okay. That's an extra that's an extra iteration there. So, like how does that actually look, guys? Now I'm confused. Uh then then you get the physical paper forms.
+Leon Ribeiro Alves: Um, and you're gonna, let's say that three people last time off for that month. That's going to impact bottom line. How do you report that to payroll? Mhm.
+Dawn Grace: Oh okay. Okay. Um so depending on the request for example for sick leave there's an allocation sick leave or casual days there's an allocation um based on your employment contract you're allotted certain amount of days so it's not necessary to provide so you'll be p those are paid days so it's not necessary to provide payroll with any information it's it's it's really a recording
+Leon Ribeiro Alves: Yes. Okay. Okay.
+Dawn Grace: HR uh for um vacation it is similar if you exceed those days or if you request um pay um unpaid time off that's pay um absence without pay then that's the only time that HR would have to send to payroll through a memo
+00:25:00
+Dawn Grace: to um advise that a person should not be paid for particular number of days.
+Leon Ribeiro Alves: Okay. Then historical record of D the files then the me and the minimal send. Um Don uh question to you…
+Dawn Grace: Yes. Well,…
+Leon Ribeiro Alves: where where is your biggest bottleneck today? Where are you spending the most of your time? like what you're doing the most.
+Dawn Grace: biggest bottleneck at this time.
+Leon Ribeiro Alves: Like where do your hours think about your dayto-day on a week basis where do you spend the most time?
+Dawn Grace: Just basically employee requests for various things. um be a deduction, increasing a deduction,…
+Leon Ribeiro Alves: Okay. Okay.
+Dawn Grace: job letter request, um renewal of contracts, documents to to be sent to to payroll for processing for um like um graduated payments and so on. So it's a lot of um yeah employee related things to do with you know satisfying employee requests. Yes.
+Leon Ribeiro Alves: And then uh so we have a a status qual right now that is basically paperbased right uh for most of our processes and we also have um um strategic understanding uh Maria correct me if I'm mistaken here uh that we should all try to create a better environment uh so that uh we can grant uh the flexible hours the work from home possibility uh without having
+Leon Ribeiro Alves: an impact on productivity and we are uh concerned that the current processes the current structure don't allow that um and we mentioned a lot about KPIs um and the performance-based activity right um question for my HR folks and the whole team do we run performance reviews right now whatsoever is that a thing going on…
+Dawn Grace: Yes. Yes,…
+Leon Ribeiro Alves: how does it
+Dawn Grace: we do. Well, it's a a form, a physical form. Um, so the the the targets are set by the supervisor and the employee at the beginning of the financial year. And um there is not so much of a monitoring throughout the year but um well there will be monitoring but it is not necessarily um captured in a particular document to track that but at the end of the year um the the the um employee and the supervisor would review the targets and would determine their scores based on what would have been achieved and what
+Dawn Grace: Not achieve during the year.
+Leon Ribeiro Alves: Okay guys, we have just an extra minute here book, but I can go further. So, can you guys stay with me for extra 30?
+Dillon Doyle: Not fine by me.
+Leon Ribeiro Alves: Okay. Okay, team. So uh moving forward um okay so performance reviews annually based and you mentioned um Don you mentioned that you do track informally um some sort of feedback or you know um I don't know 101 action on a more constant basis is that uh institutionalized is that all managers are doing something do they have like a control on um feedback loop or…
+Leon Ribeiro Alves: anything story is just informal whatever manager do do to their teams whatever they think is the best. Okay.
+Dawn Grace: Yes, more like that.
+Leon Ribeiro Alves: Do as as public instance, do you guys have certification for something like do your engineers need training specific certifi certification or not really like…
+Dawn Grace: Yes. Yes. Yes, I do. Definitely they do.
+Leon Ribeiro Alves: how does it look like? Do you guys provide that? Do you guys keep track of it?
+Dawn Grace: Okay. So, on during recruitment, they're required to have a particular set of training um bachelors in um computers or engineering. And then because we operate in a specialized area, they are given training um specific to the areas that they operate in. Um and that training generally is to some particular institutions and that would be recorded on their files and…
+00:30:00
+Dawn Grace: the certification will place on their files as well.
+Leon Ribeiro Alves: Okay. Okay.
+Leon Ribeiro Alves: Well, guys, multiple workflows for us to to discuss then. Um I think uh one thing that I'll ask, we're going to need obviously um another call after this for sure. Uh but one thing that I'll ask for you guys is the much the more content uh that you can provide for us the better will be the sales experience like the commercial impact that you guys will have.
+Leon Ribeiro Alves: Um so if you after this call and we'll discuss that at the end but if after this call you can provide uh with summaries of policies rules uh example of the time off policy how actually look and all of that good stuff we can reproduce on the sandbox environment and you guys can try it out you know during the stage um the the commercial stage okay um there is a bunch to be covered okay um for you guys. I I know Maria uh we we went back and forth on LinkedIn. Uh for you guys, is that institutionalized? You mentioned that the government um uh sort of uh preapprove this project. How does it look for you guys to purchase really? Do we have to go and show to a board or do we have to unlock with any executive task or what is the process here guys?
+Dillon Doyle: Um, before I do that,…
+Dillon Doyle: Leon, do you have time for me to ask a couple of questions? I'm saying before we go to that, I'm asking, do you have time for me to field a couple questions?
+Leon Ribeiro Alves: Sorry, say that again.
+Leon Ribeiro Alves: Yeah. Yeah. Yeah. For sure. Absolutely. Yes.
+Dillon Doyle: Okay. All right. Um there are similarities between Orange HR and Factorial, right? What would you say are the main differences between…
+Dillon Doyle: if you can speak to that?
+Leon Ribeiro Alves: Oh, so sorry.
+Leon Ribeiro Alves: It's um it is quite a lot. Uh Factorio Factorio is a new gen system um a platform focused on innovation mainly on the business management broader business management as aspect…
+Dillon Doyle: As I said, the main ones
+Leon Ribeiro Alves: where Orange HR is uh primarily a payroll tool. um um sub pairing with HR function. The main distinction right now in 2026 to be quite honest is not even just the software infrastructure but actually the AI component. Um we are a a $2.5 billion dollar company based out of Spain with you know global presence more than 17,000 clients and super wellunded with a lot of money in the bank you know so we invested heavily throughout the last few years in transforming the product and we can truly say now in 2026 that we are AI native meaning um the overall infrastructure of the software that we built in the past 10 years is all um overlaid now uh
+Leon Ribeiro Alves: for an agent that can make calls for your hiring process, do your scheduling for you automatically, generate any kind of report with the information that you put, answer what is the policy, generate the data, and execute tasks while you guys are sleeping, you know. So like Orange HR is a great local player. it's hard to compete against them with, you know, um, small budget enterprises or sometimes government instances like yourselves that have, uh, restrictions, um, for the purchasing,…
+Leon Ribeiro Alves: but really you're comparing like a Corolla to a Ferrari here.
+Dillon Doyle: Okay. Um,…
+Dillon Doyle: is is your the technology that you're using it says AI builtin? AI built-in, right? So,…
+Leon Ribeiro Alves: Yes. We did on top of open AI.
+Dillon Doyle: you have your own proprietary AI tool um, platform as opposed to incorporating some of the other known AI tools.
+Leon Ribeiro Alves: We have uh we did on top of open AI.
+Dillon Doyle: Go again. Okay. All right.
+Leon Ribeiro Alves: Our prop it's our proprietary uh agent. It's built on top of the model from open AI basically. Yes.
+Dillon Doyle: So, so it is built on top of the chat GPT model. Okay.
+Dillon Doyle: Um what about the um have there been any issues as relates with data management,…
+Dillon Doyle: data privacy or any breaches of that sort? And also are you familiar with are you familiar with um Jamaica's data protection legislation?
+00:35:00
+Leon Ribeiro Alves: Yes, Dylan.
+Leon Ribeiro Alves: Um, great question. Um, I was just having a discussion about this in the call that I had before this one. uh the the biggest differentiator uh for having um a company like us being the AI infrastructure um for a company uh for any company really is the the context that we can provide right so uh when you're going through and this is the reality right now right like most of the people are using chat or claude or gemini or some sort of AI on a daily basis like most of us are right Um, and we are inputting company data, companywide data into those those um applications that have direct contact to the internet and we're not being very attentive to to the security breaches that that could infer, right? Uh, this is the the layer the extra layer that we are going to convey, right?
+Leon Ribeiro Alves: it's going to hallucinate way less than any open AI uh or clawed model out there in the internet because it's going to be strictly based in the settings and the program that we put in the software and then it's going to be compliant um with um the GDPR the data legislation the data protection acts that we have already in vigor in the world right now right uh for specificalities of the Caribbean in Jamaica in Trinidad and Tobago, in Barbados, we work with local consultants uh to make sure that during the deploy we apply to all uh laws. So in in in the Caribbean, we have our key partner which is Davin um Maria Matt with Umar. Uh he was the sales rep with me uh when we with Matt in Kingston. Um and we also work with CSHRP, the business community.
+Leon Ribeiro Alves: Not sure if you guys know Rick um but they are Rick and Donald are consultants that also help us during the deployment to make sure that we are compliant. They are following all the laws especially when we are working with the government you know No,…
+Dillon Doyle: Okay. You mentioned the G GDPR and I know that is specific to um European the European Union. Um, but does Spain has any um regulation of its own that you need to adhere to? And is there any part of the GDPR? And if Spain has regulations that would be out of sync with Caribbean legislation, in this particular case, Jamaica legislation that you are aware of,
+Leon Ribeiro Alves: not that we detected. So far I've been working on the channel for the past two years. Haven't found it yet, sir. But you know um could happen. Uh that that's why we work through partners when opening new markets, right? Like instead of doing direct sales and just doing marketing for ourselves and…
+Leon Ribeiro Alves: hiring salespeople, we do um the growth through the channel because that's the the gap that those local consultants can close that we cannot from headquarters really.
+Dillon Doyle: Understood. All right.
+Dillon Doyle: So, you mentioned some person that you said that Maria would have spoken with and…
+Dillon Doyle: other persons. Are any of those persons based in Jamaica or they're for the Caribbean or other in other Caribbean countries?
+Leon Ribeiro Alves: Yeah. Yeah.
+Leon Ribeiro Alves: Yeah. Yeah. We have uh Rick and Donald from CSHRP. They are they they organize a business community for HR protections uh executives u in in HR and finance um called CSHRP and they are based in Kingston. uh I can put you guys in contact with them…
+Leon Ribeiro Alves: 
+Dillon Doyle: Okay. Okay.
+Leon Ribeiro Alves: but usually we do this when we're later in stage like when we're doing already the implementation plan and then we call those guys to help us with any uh you know compliance aspect change management if we need to do or you know
+Dillon Doyle: right. I just wanted to get a sense in terms of how you you are on the ground in terms of your presence. And probably my final question um particularly the GDPR regulations would have raised um a number of concerns pertaining to the ethical use of AI tools um in any sphere but specific to the when it is tasked
+Dillon Doyle: with managing people or helping the management of people that the technology can be biased um particularly towards or…
+00:40:00
+Dillon Doyle: against so I'd say um people of color based on what would have gone in the development of the source code and so forth and I know that was a particular challenge um in about 2023. So um any of those concerns that you were aware of and have anything have your organization you know having been aware of any such ethical considerations done anything to treat with those issues.
+Leon Ribeiro Alves: Mhm. No,…
+Leon Ribeiro Alves: absolutely. Uh a topic in the industry. Um and and there is several ways that we take to make sure that we distance ourselves for this sort of positioning, right? And also for the value proposition itself, right? is the the agent uh being racially biased. It's also inferring that the agent is making the decision, right? The agent is choosing who gets hired or sending the resumes. What what we're going to do is we're not going to make the agent uh take the decisions rather than empowering yours. Right? That's ference number one in the value proposition here. We believe in technology in the service of a better workspace not of a workspace made by robots fully right. Um so that's one thing. The second thing meaning the agent doesn't take the decision the final decision is always humanbased.
+Leon Ribeiro Alves: The second thing is the those tools like chat GPT or cloud uh they are exposed to the web right. Um so so then they take the the practices they learned uh from the person interacting with and the web itself and we know what is out there in the web what are the implications of this right we're going to protect the agentic capabilities of your system. But whether uh your personal agent has access to internet, the features itself don't. What it means is the agent within the ATS, it doesn't have access to the internet. It just has access to your company data. So it's not going to be trained on the internet uh to be racist, you know, I mean. Um so those are two ways that we certif cert certificate that we're still empowering the people here. One, the agent doesn't make decisions. to the agents within the features don't connect to the internet.
+Leon Ribeiro Alves: only the personal agent for the person using connects to the internet which is the agent that the person is going to use to work daily on a daily basis right to generate PDFs or um uh generate follow-ups things as such right
+Dillon Doyle: Well, I wasn't speaking specifically about,…
+Dillon Doyle: as a matter of fact, I wasn't speaking about racism at all because in this case, you know, factorial would not would be dealing with people or persons work at this particular organization and not necessarily people of different ethnicities so to speak. I mean subject to the extent that you have person of different ethnicity working at the authority.
+Dillon Doyle: What I was speaking to more is in terms of in terms of the tracking that it would do, how it is that it would report um on that based on the source code of the um the technology that would be doing the leg work to inform whatever reports are generated to be observed or…
+Dillon Doyle: taken into consideration by management. Right. So I'm saying in terms of the ethical consideration that we're speaking to wasn't so much about racism for the basis that you know it would be work used in an organization and…
+Leon Ribeiro Alves: No, now you lost me.
+Leon Ribeiro Alves: Dylan, can you can can you please rephrase that one?
+Dillon Doyle: not an organization that is so diverse in in terms of it ethical um in terms of the different persons who are working there in terms of their ethical um background. Right?
+Dillon Doyle: What I was speaking to is specific to the type of work or…
+Dillon Doyle: monitoring that factorial would be doing and how it is it would do that to generate the reports that would now inform management in terms of making decisions.
+Leon Ribeiro Alves: Oh, okay.
+Leon Ribeiro Alves: Yeah. Yeah. Yeah. That that's the the the the model will be trained within the inputs that you add to it. So um let me close here just to make it sure that it's visual. So you see it here that this is the software that the module the agent is built on top of it. The the modules that you're going to add here are going to be the modules that the module the agent will be trained on. And then the interactions of it uh that any person will have with each uh with the agent is…
+Dillon Doyle: Okay.
+Leon Ribeiro Alves: what will make the agent smarter and smarter as we go through time. Now on the training of the agent like the policy itself I can share all of this with you data security wise the broken down of um the IT measurements that we take um on training this module this uh this LLM um and and again this is u a model that is built on top of Azure uh it's not chatpt but it's built on top of open AI uh code so we know um from a market proven that is the safest that we can offer right now right um so you guys will be able to review it's ISO compliant it's all the data
+00:45:00
+Leon Ribeiro Alves: security uh relevant data. Um and then on a daily basis as you guys will interact with the model, the model will will learn your company basically.
+Dillon Doyle: That was my final question there in terms of…
+Dillon Doyle: if the model over time um is it going to be performing better as it gets more information.
+Leon Ribeiro Alves: It will Yeah.
+Dillon Doyle: Um okay but linked to that is there a guarantee in terms of where it starts that it starts at a particular base but even though it is going to improve there is no um deficit right in terms of…
+Leon Ribeiro Alves: Minimum this you can you can await already have uh from get go multiple expectations right.
+Dillon Doyle: where it starts in terms of lagging behind or leaving anything that is important
+Dillon Doyle: Um, okay.
+Leon Ribeiro Alves: So the first step, so let me go through this real quick and then um share some ballpark numbers and then we book a proper in-depth demo. Right? So so let me just show you the guys the the overall logic the rationale in the interface and try to understand how we'll operate um in the future times right the times of work automation. Um so here on my left hand side well first things first welcome to factorial this that you're seeing is the main dashboard is the main login page as soon as you log in for the software but the most important thing from now on um as times are progressing right will be the agent right here to your uh right hand side so you see here um how you will interact with it but before we go for this um the main dashboard is your uh intranet for the company is we kind
+Leon Ribeiro Alves: works like a little social media. So we already from the scratch start to create a sense of engagement especially for the online folks right when I'm clocking in and this is a software that they will be able to clock in through it. I'll suggest that we start uh thinking about doing that onsite but just for the for now we can do just for the people working remote uh when they clock in they able to select that they working from home. So this information gets filtered in the time sheets right. So you can see in the time sheet that this person in that day was working from home. They can also clock in versus a certain project. So if we need to allocate hours for the engineers per se, uh if they need allocate hours towards a certain task,
+Leon Ribeiro Alves: So we can make track of profitability uh finance implications for those jobs. We can do that as well. Now what we're going to do is in the main dashboard we're going to have the little social media interaction of the company posts communities managers get to see team status who's in office who's clocking on a live basis. And then like I said this is the in interactive part right. So your internal job opportunities you can leave your links you can put the company policy or you know whatever you want to hear in the phone app is like social media. Then what we're going to do is we're going to divide information within uh the three uh the the three sorry the four different verticals that you're seeing here. The company data this is your core functionality. This is where we're going to start adding the company policies.
+Leon Ribeiro Alves: When we start implementing the platform, we add the different company legal policies, travel, people, benefits, expenses. And this is how we feed in the AI. By the way, we're making the AI know your company. This can be just a PDF format. And you can add here the system can start creating the workflows automatically. And then we're going to add to the organization the employees, right? So this is your employee of records, the thing that you have in a file cabinet. We're going to digitize all that. The or chart gets created automatically. adjust who responds to who level of seniority and going to the basics. The roles and functions will also be distributed in a little tree format. So you can see just like a little or chart of the functions and then seeing who's managing who and then the different uh layers definitions for each each function.
+Leon Ribeiro Alves: So this system is incompensating in the same uh database the finance information, the talent information and the asset information with the compliance information of every employee, right? So if I go to an IT manager function, I can see all the finance data, right? depending on the level of seniority, what is the salary brackets, what is the compliance environment, the working conditions for this particular function, the talent aspect, the competencies and expectencies, the KPIs, the assets associated, so on and so forth. So here we're also going to manage the company documents. So we're going to input the files and start to create the ticketing system. So this is how from now on folks will request uh a job letter. They will come to the agent and automate this.
+00:50:00
+Leon Ribeiro Alves: But just for you guys to see it, I can open tickets and I'll ask open a job letter ticket for me. And that's how me as an employee will execute this action here. Basically in the document page, we automate all the paperwork workflows that you have. We're going to add as templates to the platform whatever PDF, whatever docs that you guys have. And then once you're distributing files, you just select one of those document templates. Let's pretend I don't have it in the demo. Let's pretend that this is a this is a um a job letter. Let's just think it is, right? This is a contract format for Spain. It could be whatever piece of paper here. Then I'll select and then the system will automatically fill out the data that we need. So we're going to select oh in the job letter we need this data put in form from the employee profile. We need them to fill out this data whatever it is and then we can send to the person. Right?
+Leon Ribeiro Alves: This will work with whatever uh paperwork workflow that you guys will have. Agent executes the request, you guys can notify and can submit, right? And then in the other verticals, we're going to organize the different uh buckets of company information, operational data, hours work, shifts, projects, the compensation information. This system prepares your payroll for you. So all the different changes in contract, all the inputs, this won't be much relevant for you guys because apparently you don't waste a lot of time on here.
+Leon Ribeiro Alves: Um but then we'll also create the environment for you to start establishing proper KPIs uh performance review environments establish goals and keep track of those um and then evaluate competencies on uh uh an SOP cycle on a performance review cycle and then generate deep analytics like the nine box grid here that is automatically generated just based on our performance review cycles. We also we'll do the engagement segment and keep register of that. So every time that your managers are doing those informal management cycles, they will be able to do with uh the the recording here that we have connect this to their calendar and then start asking the agent questions uh because the agent will be um reviewing those one-on- ones with them.
+Leon Ribeiro Alves: if they do it for video or if they do it live, it can uh uh make a transcript live. And ultimately the idea here and especially for you guys as a government agent um is that we'll start centralizing all the financial compliance environment and issues um that we have. So if we do bonification, if we have uh penalties, if we have whatever it is, we're going to be able to see the financial impact, the labor cost. We're talking about contributors money, right? So, we want to be neat with that. Um, the system will allow you to project growth, do salary reviews, benchmark, uh, with the different positions, so on and so forth. Now, once we add all of this and then we do this, this sounds like a lot because I'm doing basically showing you everything 30 seconds, but we're going to guide you through this, right? This is our our expertise.
+Leon Ribeiro Alves: This is what we actually selling the knowhow right um then we're going to go with you guys help you to set up create the workflows to resemble uh your environment and then once we do the agent will be able to support most of this stuff. So, I don't know. I want to do a 360 feedback survey, guys. While the the AI here is doing the thing, questions, thoughts, ideas, feelings,…
+Leon Ribeiro Alves: sentiments. What do you mean with that?
+Dillon Doyle: One final question for me.
+Dillon Doyle: Um Leon, who owns the data? So the data that from the company that will be uploaded to factorial,…
+Dillon Doyle: who owns it? Who has control? Okay. And…
+Leon Ribeiro Alves: always you guys we're an operator.
+Leon Ribeiro Alves: So there is a technical um um a technical explanation. Our data processing uh agreement will also be shared with you. So we have a processor for our data. Uh but you guys keep the proprietary always. We can explore the data somehow. That's the commercial term that they use. We're not the owners of your data. Never. So,…
+Dillon Doyle: if if the arrangement comes to an end, how is the data that would have been uploaded is treated? What happens to it?
+00:55:00
+Leon Ribeiro Alves: so if we you guys decided to to um you know break the contract, we'll be sad. We'll try to sustain. But if you guys still insist on going away, basically it will be depending on uh the contract, the commercial agreement. Um, if you have like a a yearly contract, we'll do uh a fix with the true up and review on under the the the agreements for a yearly contract. Or if you have a month-to-month contract, we'll review on the month-to-month agreement.
+Leon Ribeiro Alves: the the data protection um u access that we cannot um touch you guys data after you uh complete uh um complete the churn uh in a period of 6 months.
+Leon Ribeiro Alves: Uh in the meantime we'll sustain we'll help you guys to migrate the data out of the system. So to turn it off basically we do help you guys to do that if needed.
+Dillon Doyle: Okay. All right.
+Dillon Doyle: Thank you very much, Le. Those are the questions that I have.
+Leon Ribeiro Alves: team, Maria, Ollie, Don, all the rest of the guys. Questions, thoughts,…
+Leon Ribeiro Alves: ideas, feelings.
+Audley Wynter: but to follow up on that question that um Dylan asked though,…
+Audley Wynter: are you saying that the um factor will not keep no copy or no copies of the data at allce once the contract excuse Okay.
+Leon Ribeiro Alves: No, we keep it. We We No, we do keep it. We just cannot access. We just cannot touch it unless you guys tell us to do it.
+Adellee Fraser: So it's a kind of a gentleman's agreement. Okay.
+Leon Ribeiro Alves: No, no, no. It's a legal thing. We can learn lose lots of millions of dollars if we touch it. There's a lot of fines, especially with government agencies when we're working with those.
+Audley Wynter: And is that in the cloud or…
+Leon Ribeiro Alves: Yes, we are a cloud-based system.
+Audley Wynter: the data center?
+Leon Ribeiro Alves: We're No, we're are a cloud-based system. We're on Azure.
+Audley Wynter: Okay. for thanks.
+Maria Myers-Hamilton: So uh what would we want to do team? Would you want to do a pilot with a few? So like how how would you approach this now Leon? Let's say we would want to you know do a like a test run of factorial.
+Leon Ribeiro Alves: Okay, now it's I I'll say that you guys right after this call you spend 30 minutes together uh write on a Google doc uh the policies that you guys want to see in the in the platform like time off rules uh job letters uh uh requisition forms uh the tasks that people engineers have or…
+Maria Myers-Hamilton: How would how would you do that? How does that look?
+Leon Ribeiro Alves: performance review models whatever you guys want to see more in depth uh put that
+Leon Ribeiro Alves: together and send to us. And then in the next Friday, same time, if that works for everyone, we do just a product display.
+Leon Ribeiro Alves: We're not going to keep doing this business conversation that I did. Uh so we're just going to go straight to product and I'm going to call the sales engineer to do a a more in-depth demo of the platform using the stuff that you guys will send to us before this call. So then you look more, you know, to you how actually be in real life.
+Maria Myers-Hamilton: So let me just understand…
+Maria Myers-Hamilton: 
+Maria Myers-Hamilton: what you're saying. So all the forms that Don mentioned the for example the application for leave or requests for uh time off for those forms uh a sample contract for argument sake or even sample letters that we issue to banks. You don't want to see copies of those plus maybe the HR policy loaded.
+Leon Ribeiro Alves: Yes, that would be lovely…
+Leon Ribeiro Alves: if you can send that.
+Leon Ribeiro Alves: I I just don't want to make you guys waste a lot of time on this, right? Just make it easy for you guys, okay? Uh like if you guys can easily send that to us. The more that you can send, obviously, the more customized the experience next week will be.
+Maria Myers-Hamilton: All right. So Dawn and Adelene, I'm going to ask you to work alongside with Oudley since Odley is there and and possibly pinpoint the documents that we have talked about on this call and see if we can just just load the samples like a sample of the performance appraisal that Don mentioned, the form requesting leave leave application and anything else and and know the HR
+Maria Myers-Hamilton: her policy is in draft right now.
+Maria Myers-Hamilton: Um, Adelene, I guess I need a call with both you and Don to see where we're at with that after this. So, we will we'll put something together, Leon, and uh send it off to you.
+01:00:00
+Leon Ribeiro Alves: Okay, guys.
+Maria Myers-Hamilton: And again, you know, somebody want to sing something. Somebody was speaking. Ah, all right. So, we will we will get back to you in short order. Okay. And thank you.
+Leon Ribeiro Alves: Okay. Yeah.
+Maria Myers-Hamilton: Thank you very much for again taking the time to do the second round with us.
+Leon Ribeiro Alves: No, I appreciate it.
+Maria Myers-Hamilton: We just want to be sure.
+Leon Ribeiro Alves: Was it helpful? Guys, if…
+Maria Myers-Hamilton: Yeah. Yes.
+Leon Ribeiro Alves: if anyone has any more questions like um feel free to ask.
+Leon Ribeiro Alves: Um, also in the follow-up email, I'm going to write to you guys just to to check up and then you can answer me there with the the documentation.
+Leon Ribeiro Alves: I'm putting um the full hour next week. Um, we met at 11:00 a.m. for you guys, by you guys. I'm going to do the same next week, 11:00 a.m. by you if that works. Yeah.
+Maria Myers-Hamilton: Right. All right.
+Maria Myers-Hamilton: We'll confirm that over over early next week. We'll confirm that with you. And what we'd want to know is that like the model the cost model for Yeah. We want an idea of that as well.
+Leon Ribeiro Alves: in um how many people you guys mentioned that you have 50 people, 60 people,…
+Maria Myers-Hamilton: Don't tell me the exact number please. Is don't tell me call you know 54.
+Audley Wynter: I think it's I think it's around 55. Um that's an estimate around 55.
+Leon Ribeiro Alves: right? We're talking about a monthly fee of $600, $700. A little bit less, a little bit more that ballpark.
+Maria Myers-Hamilton: Okay. All right.
+Dawn Grace: Click on it. Okay. Sorry about that. Um I had a little issue.
+Leon Ribeiro Alves: Um, okay.
+Dawn Grace: We have we have 48 persons currently on.
+Maria Myers-Hamilton: Okay. Okay.
+Leon Ribeiro Alves: Yeah. The the Okay.
+Dawn Grace: Right. But but the compliment is actually 60. So it can it could you know but you wouldn't increase to more than 60.
+Leon Ribeiro Alves: We we on a on a ball ballpark level that that's still pretty much uh where we at. And the two things that will impact the budget is uh how fast you guys can move like uh as any hyperrowth company we our sales motion uh rewards u uh fast decisions basically.
+Leon Ribeiro Alves: Um and we have um the flexibility on the billing. Um if we're doing month-to-month agreements, we can start ch charging um up to 90 days in advance, you know, so we can flexibilize that um also throughout the commercial process.
+Maria Myers-Hamilton: Right. But before we get to that point uh we have to understand the the whole on boarding process.
+Maria Myers-Hamilton: How would persons now be trained? Uh what…
+Maria Myers-Hamilton: what is the process with that? Uh ensure that the again as you mentioned in the beginning the culture of of of accountability and you know tracking is is kind of you know embedded and understood.
+Leon Ribeiro Alves: Yeah. So,…
+Leon Ribeiro Alves: so um there's lags tiers of service that you can request. You can get the more basic uh tool adoption service which will be basically the setting up of the platform.
+Leon Ribeiro Alves: will help you guys to set up to train the main admins uh the people that will be using the most uh helping uh at some level with TR to tool adoption that will be like leg one we all with all the different uh onboarding implementations that you guys choose regardless you will have an account manager okay so we do uh we have preventive methodology meaning our account managers reach out to you even if you don't complain about anything
+Leon Ribeiro Alves: Um that said we have a second leg of um of implementation if you invest a little bit more money Davin our uh uh partner in the region also um uh gives us a project manager uh that will compute the hours will uh keep rack we'll do a little bit more of a um u structure followup through the rollout making sure the tool is fully adopt and then we can always invest in consultancy. Like I said, um we have consultants in Jamaica that could go and they work with Factorio. They could go to you guys help with compliance um the more delicate change management in case we detect that we're going to have any um and those sort of uh different aspects of digital transformation. Right? So we have those three different legs.
+Leon Ribeiro Alves: of course um the cheap the most expensive one…
+Leon Ribeiro Alves: but given the size and scope of this I'm not I don't think we're going to have an implementation that costs more than 3k you know even if you go uh and decide to go all in with consultants and all that good stuff should be should be you know um a fast sort of investment and and it's a onetime fee like I
+01:05:00
+Maria Myers-Hamilton: Okay. All right.
+Maria Myers-Hamilton: So, do we have any other questions? Anybody else have any questions? I see no hands. All right. So, Leon, thank you so much for your time today and thank everyone for being on the call. I would like to maybe have a follow-up discussion with Adalie and Don after this. If both of you are available.
+Adellee Fraser: Damn.
+Maria Myers-Hamilton: Okay. Don, are you available?
+Dawn Grace: Okay, MD. Okay.
+Maria Myers-Hamilton: All right. All right.
+Leon Ribeiro Alves: Okay. Okay.
+Maria Myers-Hamilton: It's going to be a quick WhatsApp. All right. Thank you so much, Dylan and Audi. Thank you so much for joining and…
+Audley Wynter: Thanks.
+Maria Myers-Hamilton: Leon again. Thanks. We'll be in touch over next week.
+Leon Ribeiro Alves: Appreciate it,…
+Maria Myers-Hamilton: Okay. Byebye.
+Dillon Doyle: All right.
+Leon Ribeiro Alves: guys. We'll come see you guys next week.
+Dillon Doyle: No problem. No problem. All right. Bye-bye.
+Leon Ribeiro Alves: Cheers, everyone.
+Meeting ended after 01:19:04 👋
+This editable transcript was computer generated and might contain errors. People can also change the text after it was created.

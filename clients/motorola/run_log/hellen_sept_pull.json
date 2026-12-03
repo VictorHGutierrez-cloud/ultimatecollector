@@ -1,0 +1,1185 @@
+{
+  "hellen_id": "7629134",
+  "total_shifts_all": 54,
+  "sept_shifts": 54,
+  "day_summary": [
+    {
+      "date": "2026-09-01",
+      "weekday": "Tuesday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "weekday": "Wednesday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "weekday": "Thursday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "weekday": "Friday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "weekday": "Monday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "weekday": "Tuesday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "weekday": "Wednesday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:oscar_prev_edge] Oscar: 4h OT qua 9 (caiu na quinzena anterior no relato)"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-10",
+      "weekday": "Thursday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:oscar_thu] Oscar: 4h OT qui 10"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "weekday": "Friday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:oscar_fri_split] Oscar: 3h OT sex 11 — 1h doble + 2h triple se a semana já tinha 8h dobles"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "19:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "weekday": "Saturday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:marlene_sat] Marlene: 12h extras sáb 12 (semana 10-13)"
+      ],
+      "clocks": [
+        {
+          "in": "00:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-13",
+      "weekday": "Sunday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:prima_domingo_1] Domingo trabalhado — prima dominical 25% (1º domingo)"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "16:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "weekday": "Monday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:anallancy_mon] Extras 5h (caminho dobles sem >9 na semana)"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "21:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "weekday": "Tuesday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:anallancy_tue] Extras 4h (total semana até aqui 9h dobles)"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "weekday": "Wednesday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:festivo_12h] 16 Sep festivo oficial MX — 12h laboradas (Esequiel)"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "weekday": "Thursday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "weekday": "Friday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:marlene_thu_w2] Marlene: 12h extras (semana 14-20)"
+      ],
+      "clocks": [
+        {
+          "in": "00:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-19",
+      "weekday": "Saturday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:marlene_fri_w2] Marlene: 12h extras (semana 14-20)"
+      ],
+      "clocks": [
+        {
+          "in": "00:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-20",
+      "weekday": "Sunday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:victoria_domingo_12h] Victoria: 12h domingo — 9 dobles + 3 triples na semana"
+      ],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "weekday": "Monday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "weekday": "Tuesday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "weekday": "Wednesday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "weekday": "Thursday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "weekday": "Friday",
+      "shifts": 1,
+      "total_hours": 0,
+      "observations": [
+        "[MX-TEST:marlene_fri_w3] Marlene: 12h extras (semana 21-25)"
+      ],
+      "clocks": [
+        {
+          "in": "00:00",
+          "out": "20:00",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "weekday": "Monday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "weekday": "Tuesday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "weekday": "Wednesday",
+      "shifts": 3,
+      "total_hours": 0,
+      "observations": [],
+      "clocks": [
+        {
+          "in": "08:00",
+          "out": "12:00",
+          "hours": null
+        },
+        {
+          "in": "12:00",
+          "out": "12:30",
+          "hours": null
+        },
+        {
+          "in": "12:30",
+          "out": "16:30",
+          "hours": null
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "432933405",
+      "date": "2026-09-01",
+      "reference_date": "2026-09-01",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933406",
+      "date": "2026-09-01",
+      "reference_date": "2026-09-01",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933407",
+      "date": "2026-09-01",
+      "reference_date": "2026-09-01",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933408",
+      "date": "2026-09-02",
+      "reference_date": "2026-09-02",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933409",
+      "date": "2026-09-02",
+      "reference_date": "2026-09-02",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933410",
+      "date": "2026-09-02",
+      "reference_date": "2026-09-02",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933411",
+      "date": "2026-09-03",
+      "reference_date": "2026-09-03",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933412",
+      "date": "2026-09-03",
+      "reference_date": "2026-09-03",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933413",
+      "date": "2026-09-03",
+      "reference_date": "2026-09-03",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933414",
+      "date": "2026-09-04",
+      "reference_date": "2026-09-04",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933415",
+      "date": "2026-09-04",
+      "reference_date": "2026-09-04",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933416",
+      "date": "2026-09-04",
+      "reference_date": "2026-09-04",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933417",
+      "date": "2026-09-07",
+      "reference_date": "2026-09-07",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933418",
+      "date": "2026-09-07",
+      "reference_date": "2026-09-07",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933419",
+      "date": "2026-09-07",
+      "reference_date": "2026-09-07",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933420",
+      "date": "2026-09-08",
+      "reference_date": "2026-09-08",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933421",
+      "date": "2026-09-08",
+      "reference_date": "2026-09-08",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933422",
+      "date": "2026-09-08",
+      "reference_date": "2026-09-08",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933393",
+      "date": "2026-09-09",
+      "reference_date": "2026-09-09",
+      "clock_in": "08:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:oscar_prev_edge] Oscar: 4h OT qua 9 (caiu na quinzena anterior no relato)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933394",
+      "date": "2026-09-10",
+      "reference_date": "2026-09-10",
+      "clock_in": "08:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:oscar_thu] Oscar: 4h OT qui 10",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933395",
+      "date": "2026-09-11",
+      "reference_date": "2026-09-11",
+      "clock_in": "08:00",
+      "clock_out": "19:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:oscar_fri_split] Oscar: 3h OT sex 11 — 1h doble + 2h triple se a semana já tinha 8h dobles",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933396",
+      "date": "2026-09-12",
+      "reference_date": "2026-09-12",
+      "clock_in": "00:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:marlene_sat] Marlene: 12h extras sáb 12 (semana 10-13)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933397",
+      "date": "2026-09-13",
+      "reference_date": "2026-09-13",
+      "clock_in": "08:00",
+      "clock_out": "16:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:prima_domingo_1] Domingo trabalhado — prima dominical 25% (1º domingo)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933398",
+      "date": "2026-09-14",
+      "reference_date": "2026-09-14",
+      "clock_in": "08:00",
+      "clock_out": "21:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:anallancy_mon] Extras 5h (caminho dobles sem >9 na semana)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933399",
+      "date": "2026-09-15",
+      "reference_date": "2026-09-15",
+      "clock_in": "08:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:anallancy_tue] Extras 4h (total semana até aqui 9h dobles)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933400",
+      "date": "2026-09-16",
+      "reference_date": "2026-09-16",
+      "clock_in": "08:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:festivo_12h] 16 Sep festivo oficial MX — 12h laboradas (Esequiel)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933423",
+      "date": "2026-09-17",
+      "reference_date": "2026-09-17",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933424",
+      "date": "2026-09-17",
+      "reference_date": "2026-09-17",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933425",
+      "date": "2026-09-17",
+      "reference_date": "2026-09-17",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933401",
+      "date": "2026-09-18",
+      "reference_date": "2026-09-18",
+      "clock_in": "00:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:marlene_thu_w2] Marlene: 12h extras (semana 14-20)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933402",
+      "date": "2026-09-19",
+      "reference_date": "2026-09-19",
+      "clock_in": "00:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:marlene_fri_w2] Marlene: 12h extras (semana 14-20)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933403",
+      "date": "2026-09-20",
+      "reference_date": "2026-09-20",
+      "clock_in": "08:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:victoria_domingo_12h] Victoria: 12h domingo — 9 dobles + 3 triples na semana",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933426",
+      "date": "2026-09-21",
+      "reference_date": "2026-09-21",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933427",
+      "date": "2026-09-21",
+      "reference_date": "2026-09-21",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933428",
+      "date": "2026-09-21",
+      "reference_date": "2026-09-21",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933429",
+      "date": "2026-09-22",
+      "reference_date": "2026-09-22",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933430",
+      "date": "2026-09-22",
+      "reference_date": "2026-09-22",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933431",
+      "date": "2026-09-22",
+      "reference_date": "2026-09-22",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933432",
+      "date": "2026-09-23",
+      "reference_date": "2026-09-23",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933433",
+      "date": "2026-09-23",
+      "reference_date": "2026-09-23",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933434",
+      "date": "2026-09-23",
+      "reference_date": "2026-09-23",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933435",
+      "date": "2026-09-24",
+      "reference_date": "2026-09-24",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933436",
+      "date": "2026-09-24",
+      "reference_date": "2026-09-24",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933437",
+      "date": "2026-09-24",
+      "reference_date": "2026-09-24",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933404",
+      "date": "2026-09-25",
+      "reference_date": "2026-09-25",
+      "clock_in": "00:00",
+      "clock_out": "20:00",
+      "hours": null,
+      "workable": true,
+      "observations": "[MX-TEST:marlene_fri_w3] Marlene: 12h extras (semana 21-25)",
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933438",
+      "date": "2026-09-28",
+      "reference_date": "2026-09-28",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933439",
+      "date": "2026-09-28",
+      "reference_date": "2026-09-28",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933440",
+      "date": "2026-09-28",
+      "reference_date": "2026-09-28",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933441",
+      "date": "2026-09-29",
+      "reference_date": "2026-09-29",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933442",
+      "date": "2026-09-29",
+      "reference_date": "2026-09-29",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933443",
+      "date": "2026-09-29",
+      "reference_date": "2026-09-29",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933444",
+      "date": "2026-09-30",
+      "reference_date": "2026-09-30",
+      "clock_in": "08:00",
+      "clock_out": "12:00",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    },
+    {
+      "id": "432933445",
+      "date": "2026-09-30",
+      "reference_date": "2026-09-30",
+      "clock_in": "12:00",
+      "clock_out": "12:30",
+      "hours": null,
+      "workable": false,
+      "observations": null,
+      "half_day": null,
+      "location_type": null
+    },
+    {
+      "id": "432933446",
+      "date": "2026-09-30",
+      "reference_date": "2026-09-30",
+      "clock_in": "12:30",
+      "clock_out": "16:30",
+      "hours": null,
+      "workable": true,
+      "observations": null,
+      "half_day": null,
+      "location_type": "office"
+    }
+  ]
+}

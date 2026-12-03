@@ -1,0 +1,485 @@
+{
+  "started_at": "2026-10-04T02:46:56.669756+00:00",
+  "actions": [
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17695321",
+      "employee_id": "6981762",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17695316",
+      "employee_id": "6981759",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17695271",
+      "employee_id": "6981605",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17695267",
+      "employee_id": "6981770",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692564",
+      "employee_id": "6981903",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692563",
+      "employee_id": "6981912",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692562",
+      "employee_id": "6981910",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692561",
+      "employee_id": "6981908",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692560",
+      "employee_id": "6981906",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692559",
+      "employee_id": "6981904",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692558",
+      "employee_id": "6981781",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692556",
+      "employee_id": "6981787",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692515",
+      "employee_id": "6981860",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692501",
+      "employee_id": "6981776",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692498",
+      "employee_id": "6981770",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692493",
+      "employee_id": "6981903",
+      "team_id": "2119342",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692492",
+      "employee_id": "6981912",
+      "team_id": "2119342",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692491",
+      "employee_id": "6981910",
+      "team_id": "2119342",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692490",
+      "employee_id": "6981908",
+      "team_id": "2119342",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692489",
+      "employee_id": "6981906",
+      "team_id": "2119342",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692488",
+      "employee_id": "6981904",
+      "team_id": "2119342",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692480",
+      "employee_id": "6981762",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692479",
+      "employee_id": "6981759",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692478",
+      "employee_id": "6981770",
+      "team_id": "2119340",
+      "status": 200
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692476",
+      "employee_id": "6981860",
+      "team_id": "2119340",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692462",
+      "employee_id": "6981776",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692459",
+      "employee_id": "6981605",
+      "team_id": "2119337",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692458",
+      "employee_id": "6981781",
+      "team_id": "2119337",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692456",
+      "employee_id": "6981787",
+      "team_id": "2119337",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692430",
+      "employee_id": "6981770",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "deleted_old_membership",
+      "membership_id": "17692428",
+      "employee_id": "6981605",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119343",
+      "from": "Trainees",
+      "to": "(Archive) Trainees",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119342",
+      "from": "Warehouse Operations",
+      "to": "(Archive) Warehouse Operations",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119341",
+      "from": "Sales Bristol",
+      "to": "(Archive) Sales Bristol",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119340",
+      "from": "Sales Representatives",
+      "to": "(Archive) Sales Representatives",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119339",
+      "from": "Sales Online",
+      "to": "(Archive) Sales Online",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119338",
+      "from": "Sales Edinburgh",
+      "to": "(Archive) Sales Edinburgh",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119337",
+      "from": "People",
+      "to": "(Archive) People",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119336",
+      "from": "Marketing",
+      "to": "(Archive) Marketing",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119335",
+      "from": "Managers",
+      "to": "(Archive) Managers",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119334",
+      "from": "Finance",
+      "to": "(Archive) Finance",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119333",
+      "from": "Development",
+      "to": "(Archive) Development",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119332",
+      "from": "Design",
+      "to": "(Archive) Design",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119331",
+      "from": "Corporate",
+      "to": "(Archive) Corporate",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119330",
+      "from": "Technology",
+      "to": "(Archive) Technology",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119329",
+      "from": "Marketing & Design",
+      "to": "(Archive) Marketing & Design",
+      "status": 200
+    },
+    {
+      "action": "renamed_old_team",
+      "id": "2119328",
+      "from": "Retail & Sales",
+      "to": "(Archive) Retail & Sales",
+      "status": 200
+    },
+    {
+      "action": "deleted_post",
+      "id": "32105055",
+      "title": "Welcome — Ubuntu Bethu on Factorial"
+    },
+    {
+      "action": "recreated_post",
+      "id": "32107751",
+      "title": "Welcome — Ubuntu Bethu on Factorial",
+      "has_cover": true,
+      "group": "443850",
+      "publish_status": 200
+    },
+    {
+      "action": "deleted_post",
+      "id": "32105056",
+      "title": "Discover Your Purple — graduate intake 2026"
+    },
+    {
+      "action": "recreated_post",
+      "id": "32107755",
+      "title": "Discover Your Purple — graduate intake 2026",
+      "has_cover": true,
+      "group": "443850",
+      "publish_status": 200
+    },
+    {
+      "action": "deleted_post",
+      "id": "32105057",
+      "title": "CARE values in action"
+    },
+    {
+      "action": "recreated_post",
+      "id": "32107882",
+      "title": "CARE values in action",
+      "has_cover": true,
+      "group": "443850",
+      "publish_status": 200
+    },
+    {
+      "action": "deleted_post",
+      "id": "32105058",
+      "title": "Agnes Dire — CEO from 1 July 2026"
+    },
+    {
+      "action": "recreated_post",
+      "id": "32107901",
+      "title": "Agnes Dire — CEO from 1 July 2026",
+      "has_cover": true,
+      "group": "443850",
+      "publish_status": 200
+    },
+    {
+      "action": "deleted_post",
+      "id": "32105059",
+      "title": "Level 1 B-BBEE — People & Culture pulse"
+    },
+    {
+      "action": "recreated_post",
+      "id": "32107951",
+      "title": "Level 1 B-BBEE — People & Culture pulse",
+      "has_cover": true,
+      "group": "443850",
+      "publish_status": 200
+    }
+  ],
+  "errors": [
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    },
+    {
+      "delete_membership": "{'errors': [{'error': 'Invalid parameters'}]}"
+    }
+  ],
+  "verify_posts": [
+    {
+      "id": "32107751",
+      "title": "Welcome — Ubuntu Bethu on Factorial",
+      "posts_group_id": "443850",
+      "cover": true,
+      "published_at": "2026-10-04T02:47:10.000Z"
+    },
+    {
+      "id": "32107755",
+      "title": "Discover Your Purple — graduate intake 2026",
+      "posts_group_id": "443850",
+      "cover": true,
+      "published_at": "2026-10-04T02:47:11.000Z"
+    },
+    {
+      "id": "32107882",
+      "title": "CARE values in action",
+      "posts_group_id": "443850",
+      "cover": true,
+      "published_at": "2026-10-04T02:47:13.000Z"
+    },
+    {
+      "id": "32107901",
+      "title": "Agnes Dire — CEO from 1 July 2026",
+      "posts_group_id": "443850",
+      "cover": true,
+      "published_at": "2026-10-04T02:47:14.000Z"
+    },
+    {
+      "id": "32107951",
+      "title": "Level 1 B-BBEE — People & Culture pulse",
+      "posts_group_id": "443850",
+      "cover": true,
+      "published_at": "2026-10-04T02:47:14.000Z"
+    }
+  ],
+  "removed_memberships": 16,
+  "finished_at": "2026-10-04T02:47:15.223965+00:00"
+}

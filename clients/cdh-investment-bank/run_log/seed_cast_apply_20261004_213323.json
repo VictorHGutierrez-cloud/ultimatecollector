@@ -1,0 +1,187 @@
+{
+  "generated_at": "2026-10-04T19:33:20.556774+00:00",
+  "mode": "apply",
+  "company_id": "203284",
+  "actions": [
+    {
+      "action": "created_location",
+      "detail": {
+        "id": "744433"
+      }
+    },
+    {
+      "action": "aligned_location",
+      "detail": {
+        "name": "Thandiwe Phiri",
+        "status": 200
+      }
+    },
+    {
+      "action": "aligned_location",
+      "detail": {
+        "name": "Chisomo Banda",
+        "status": 200
+      }
+    },
+    {
+      "action": "aligned_location",
+      "detail": {
+        "name": "Kondwani Chirwa",
+        "status": 200
+      }
+    },
+    {
+      "action": "aligned_location",
+      "detail": {
+        "name": "Nqabile Medi",
+        "status": 200
+      }
+    },
+    {
+      "action": "aligned_location",
+      "detail": {
+        "name": "Yamikani Phiri",
+        "status": 200
+      }
+    },
+    {
+      "action": "team_exists",
+      "detail": {
+        "key": "executive",
+        "id": "2189279",
+        "name": "CDH Executive Leadership"
+      }
+    },
+    {
+      "action": "team_exists",
+      "detail": {
+        "key": "hcd",
+        "id": "2189280",
+        "name": "CDH Human Capital Development"
+      }
+    },
+    {
+      "action": "team_exists",
+      "detail": {
+        "key": "finance",
+        "id": "2189281",
+        "name": "CDH Finance & Treasury"
+      }
+    },
+    {
+      "action": "membership_exists",
+      "detail": {
+        "employee": "Thandiwe Phiri",
+        "team_id": "2189279",
+        "lead": true
+      }
+    },
+    {
+      "action": "membership_exists",
+      "detail": {
+        "employee": "Chisomo Banda",
+        "team_id": "2189280",
+        "lead": true
+      }
+    },
+    {
+      "action": "membership_exists",
+      "detail": {
+        "employee": "Kondwani Chirwa",
+        "team_id": "2189281",
+        "lead": true
+      }
+    },
+    {
+      "action": "membership_exists",
+      "detail": {
+        "employee": "Nqabile Medi",
+        "team_id": "2189280",
+        "lead": false
+      }
+    },
+    {
+      "action": "membership_exists",
+      "detail": {
+        "employee": "Yamikani Phiri",
+        "team_id": "2189280",
+        "lead": false
+      }
+    },
+    {
+      "action": "manager_ok",
+      "detail": {
+        "employee": "Thandiwe Phiri",
+        "manager_id": null
+      }
+    },
+    {
+      "action": "manager_ok",
+      "detail": {
+        "employee": "Chisomo Banda",
+        "manager_id": "7015673"
+      }
+    },
+    {
+      "action": "manager_ok",
+      "detail": {
+        "employee": "Kondwani Chirwa",
+        "manager_id": "7015673"
+      }
+    },
+    {
+      "action": "manager_ok",
+      "detail": {
+        "employee": "Nqabile Medi",
+        "manager_id": "7015880"
+      }
+    },
+    {
+      "action": "manager_ok",
+      "detail": {
+        "employee": "Yamikani Phiri",
+        "manager_id": "7016345"
+      }
+    }
+  ],
+  "errors": [],
+  "ids": {
+    "cast": {
+      "Thandiwe Phiri": {
+        "employee_id": "7015673",
+        "access_id": "7487594",
+        "team_key": "executive",
+        "star_scorecard": false
+      },
+      "Chisomo Banda": {
+        "employee_id": "7015880",
+        "access_id": "7487724",
+        "team_key": "hcd",
+        "star_scorecard": false
+      },
+      "Kondwani Chirwa": {
+        "employee_id": "7016304",
+        "access_id": "7488234",
+        "team_key": "finance",
+        "star_scorecard": false
+      },
+      "Nqabile Medi": {
+        "employee_id": "7016345",
+        "access_id": "7488278",
+        "team_key": "hcd",
+        "star_scorecard": true
+      },
+      "Yamikani Phiri": {
+        "employee_id": "7016393",
+        "access_id": "7488325",
+        "team_key": "hcd",
+        "star_scorecard": false
+      }
+    },
+    "teams": {
+      "executive": "2189279",
+      "hcd": "2189280",
+      "finance": "2189281"
+    }
+  }
+}

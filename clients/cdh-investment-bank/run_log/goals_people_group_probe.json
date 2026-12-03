@@ -1,0 +1,753 @@
+{
+  "peopleGroupDefinition: \"company\"": {
+    "errors": [
+      {
+        "message": "Argument 'peopleGroupDefinition' on Field 'createGoalsMetric' has an invalid value (\"company\"). Expected type 'GoalsPeopleGroupDefinitionInput'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "peopleGroupDefinition"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: 1": {
+    "errors": [
+      {
+        "message": "Argument 'peopleGroupDefinition' on Field 'createGoalsMetric' has an invalid value (1). Expected type 'GoalsPeopleGroupDefinitionInput'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "peopleGroupDefinition"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: true": {
+    "errors": [
+      {
+        "message": "Argument 'peopleGroupDefinition' on Field 'createGoalsMetric' has an invalid value (true). Expected type 'GoalsPeopleGroupDefinitionInput'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "peopleGroupDefinition"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: {}": {
+    "data": {
+      "goalsMutations": {
+        "createGoalsMetric": {
+          "metric": null,
+          "errors": [
+            {
+              "__typename": "StructuredError",
+              "field": "errors",
+              "messages": [
+                "A goal must have a target audience."
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "peopleGroupDefinition: { type: company }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'type'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "type"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "type"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { type: Company }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'type'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "type"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "type"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { type: \"company\" }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'type'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "type"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "type"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { strategy: company }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'strategy'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "strategy"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "strategy"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { everyone: true }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'everyone'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "everyone"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "everyone"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { company: true }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'company' (Did you mean `companyId`?)",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "company"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "company"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { wholeCompany: true }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'wholeCompany'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "wholeCompany"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "wholeCompany"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { allCompany: true }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'allCompany'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "allCompany"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "allCompany"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { includeEveryone: true }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'includeEveryone'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "includeEveryone"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "includeEveryone"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { kind: company }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'kind'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "kind"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "kind"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { name: \"all\" }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'name'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "name"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "name"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { employeeIds: [1] }": {
+    "errors": [
+      {
+        "message": "Argument 'employeeIds' on InputObject 'GoalsPeopleGroupDefinitionInput' has an invalid value ([1]). Expected type '[String!]'.",
+        "locations": [
+          {
+            "line": 9,
+            "column": 42
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "employeeIds"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "InputObject",
+          "argumentName": "employeeIds"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { accessIds: [1] }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'accessIds'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "accessIds"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "accessIds"
+        }
+      }
+    ]
+  },
+  "peopleGroupDefinition: { teamIds: [\"1\"] }": {
+    "data": {
+      "goalsMutations": {
+        "createGoalsMetric": {
+          "metric": null,
+          "errors": [
+            {
+              "__typename": "SimpleError",
+              "message": "Invalid request received from client",
+              "type": "malformed_request"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "peopleGroupDefinition: { ids: [1] }": {
+    "errors": [
+      {
+        "message": "InputObject 'GoalsPeopleGroupDefinitionInput' doesn't accept argument 'ids'",
+        "locations": [
+          {
+            "line": 9,
+            "column": 44
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "peopleGroupDefinition",
+          "ids"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "GoalsPeopleGroupDefinitionInput",
+          "typeName": "InputObject",
+          "argumentName": "ids"
+        }
+      }
+    ]
+  },
+  "Q:{ peopleGroups { id name } }": {
+    "errors": [
+      {
+        "message": "Field 'peopleGroups' doesn't exist on type 'root_query' (Did you mean `peopleChart`?)",
+        "locations": [
+          {
+            "line": 1,
+            "column": 3
+          }
+        ],
+        "path": [
+          "query",
+          "peopleGroups"
+        ],
+        "extensions": {
+          "code": "undefinedField",
+          "typeName": "root_query",
+          "fieldName": "peopleGroups"
+        }
+      }
+    ]
+  },
+  "Q:{ peopleGroupDefinitions { id } }": {
+    "errors": [
+      {
+        "message": "Field 'peopleGroupDefinitions' doesn't exist on type 'root_query'",
+        "locations": [
+          {
+            "line": 1,
+            "column": 3
+          }
+        ],
+        "path": [
+          "query",
+          "peopleGroupDefinitions"
+        ],
+        "extensions": {
+          "code": "undefinedField",
+          "typeName": "root_query",
+          "fieldName": "peopleGroupDefinitions"
+        }
+      }
+    ]
+  },
+  "Q:{ goals { peopleGroups { id } } }": {
+    "errors": [
+      {
+        "message": "Field 'peopleGroups' doesn't exist on type 'goals'",
+        "locations": [
+          {
+            "line": 1,
+            "column": 11
+          }
+        ],
+        "path": [
+          "query",
+          "goals",
+          "peopleGroups"
+        ],
+        "extensions": {
+          "code": "undefinedField",
+          "typeName": "goals",
+          "fieldName": "peopleGroups"
+        }
+      }
+    ]
+  },
+  "Q:{ goals { metrics { peopleGroupDefinition { __typename } } } }": {
+    "data": {
+      "goals": {
+        "metrics": [
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          },
+          {
+            "peopleGroupDefinition": {
+              "__typename": "GoalsPeopleGroupDefinition"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Q:{ goals { metrics { peopleGroup { __typename id } } } }": {
+    "errors": [
+      {
+        "message": "Field 'peopleGroup' doesn't exist on type 'GoalsMetric' (Did you mean `peopleGroupDefinition`?)",
+        "locations": [
+          {
+            "line": 1,
+            "column": 21
+          }
+        ],
+        "path": [
+          "query",
+          "goals",
+          "metrics",
+          "peopleGroup"
+        ],
+        "extensions": {
+          "code": "undefinedField",
+          "typeName": "GoalsMetric",
+          "fieldName": "peopleGroup"
+        }
+      }
+    ]
+  },
+  "Q:{ goals { metrics { targetAudience { __typename } } } }": {
+    "errors": [
+      {
+        "message": "Field 'targetAudience' doesn't exist on type 'GoalsMetric' (Did you mean `targetPeriods`?)",
+        "locations": [
+          {
+            "line": 1,
+            "column": 21
+          }
+        ],
+        "path": [
+          "query",
+          "goals",
+          "metrics",
+          "targetAudience"
+        ],
+        "extensions": {
+          "code": "undefinedField",
+          "typeName": "GoalsMetric",
+          "fieldName": "targetAudience"
+        }
+      }
+    ]
+  },
+  "Q:{ goals { metrics { assignees { __typename } } } }": {
+    "errors": [
+      {
+        "message": "Field 'assignees' doesn't exist on type 'GoalsMetric' (Did you mean `assignee` or `assigneeId`?)",
+        "locations": [
+          {
+            "line": 1,
+            "column": 21
+          }
+        ],
+        "path": [
+          "query",
+          "goals",
+          "metrics",
+          "assignees"
+        ],
+        "extensions": {
+          "code": "undefinedField",
+          "typeName": "GoalsMetric",
+          "fieldName": "assignees"
+        }
+      }
+    ]
+  }
+}

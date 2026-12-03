@@ -1,0 +1,515 @@
+{
+  "targetAudience: company": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'targetAudience'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "targetAudience"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "targetAudience"
+        }
+      }
+    ]
+  },
+  "audience: company": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'audience'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "audience"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "audience"
+        }
+      }
+    ]
+  },
+  "audienceType: company": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'audienceType'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "audienceType"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "audienceType"
+        }
+      }
+    ]
+  },
+  "assigneeIds: [1]": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'assigneeIds' (Did you mean `assigneeId`?)",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "assigneeIds"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "assigneeIds"
+        }
+      }
+    ]
+  },
+  "accessIds: [1]": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'accessIds'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "accessIds"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "accessIds"
+        }
+      }
+    ]
+  },
+  "employeeIds: [1]": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'employeeIds'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "employeeIds"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "employeeIds"
+        }
+      }
+    ]
+  },
+  "teamIds: [\"1\"]": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'teamIds'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "teamIds"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "teamIds"
+        }
+      }
+    ]
+  },
+  "companyId: 202659": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'companyId'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "companyId"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "companyId"
+        }
+      }
+    ]
+  },
+  "wholeCompany: true": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'wholeCompany'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "wholeCompany"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "wholeCompany"
+        }
+      }
+    ]
+  },
+  "isCompanyWide: true": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'isCompanyWide'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "isCompanyWide"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "isCompanyWide"
+        }
+      }
+    ]
+  },
+  "assignToCompany: true": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'assignToCompany'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "assignToCompany"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "assignToCompany"
+        }
+      }
+    ]
+  },
+  "strategy: \"company\"": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'strategy'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "strategy"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "strategy"
+        }
+      }
+    ]
+  },
+  "targetStrategy: \"company\"": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'targetStrategy'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "targetStrategy"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "targetStrategy"
+        }
+      }
+    ]
+  },
+  "assignees: [{ type: company }]": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'assignees' (Did you mean `assigneeId`?)",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "assignees"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "assignees"
+        }
+      }
+    ]
+  },
+  "owners: [{ type: company }]": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'owners'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "owners"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "owners"
+        }
+      }
+    ]
+  },
+  "metricType: percentage": {
+    "data": {
+      "goalsMutations": {
+        "createGoalsMetric": {
+          "metric": null,
+          "errors": [
+            {
+              "__typename": "StructuredError",
+              "field": "errors",
+              "messages": [
+                "A goal must have a target audience."
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "metricType: quantitative": {
+    "errors": [
+      {
+        "message": "Argument 'metricType' on Field 'createGoalsMetric' has an invalid value (quantitative). Expected type 'GoalsValueObjectsMetricMetricTypeEnum'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "metricType"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "metricType"
+        }
+      }
+    ]
+  },
+  "metricType: QUANTITATIVE": {
+    "errors": [
+      {
+        "message": "Argument 'metricType' on Field 'createGoalsMetric' has an invalid value (QUANTITATIVE). Expected type 'GoalsValueObjectsMetricMetricTypeEnum'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "metricType"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "metricType"
+        }
+      }
+    ]
+  },
+  "metricType: Percentage": {
+    "errors": [
+      {
+        "message": "Argument 'metricType' on Field 'createGoalsMetric' has an invalid value (Percentage). Expected type 'GoalsValueObjectsMetricMetricTypeEnum'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "metricType"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "metricType"
+        }
+      }
+    ]
+  },
+  "metricType: \"percentage\"": {
+    "errors": [
+      {
+        "message": "Argument 'metricType' on Field 'createGoalsMetric' has an invalid value (\"percentage\"). Expected type 'GoalsValueObjectsMetricMetricTypeEnum'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "metricType"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "metricType"
+        }
+      }
+    ]
+  },
+  "enum": {
+    "errors": [
+      {
+        "message": "Argument 'metricType' on Field 'createGoalsMetric' has an invalid value (NOT_A_REAL_ENUM). Expected type 'GoalsValueObjectsMetricMetricTypeEnum'.",
+        "locations": [
+          {
+            "line": 4,
+            "column": 17
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "metricType"
+        ],
+        "extensions": {
+          "code": "argumentLiteralsIncompatible",
+          "typeName": "Field",
+          "argumentName": "metricType"
+        }
+      }
+    ]
+  }
+}

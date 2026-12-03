@@ -8,6 +8,7 @@ import customtkinter as ctk
 from tkinter import messagebox
 
 from app.services.threading_runner import ThreadingRunner
+from app.ui.briefing_panel import BriefingPanel
 from app.ui.catalog.catalog_editor_window import CatalogEditorWindow
 from app.ui.collect_panel import CollectPanel
 from app.ui.log_panel import LogPanel
@@ -58,6 +59,13 @@ class AppWindow(ctk.CTk):
         self.tabs = ctk.CTkTabview(self)
         self.tabs.pack(fill="both", expand=True, padx=12, pady=8)
 
+        self.briefing_panel = BriefingPanel(
+            self.tabs.add("Briefing"),
+            get_client_id=self.token_panel.get_client_id,
+            on_log=self._ui_log,
+        )
+        self.briefing_panel.pack(fill="both", expand=True)
+
         self.collect_panel = CollectPanel(self.tabs.add("Coletar"))
         self.collect_panel.pack(fill="both", expand=True)
         self.collect_panel.collect_btn.configure(command=self._on_collect)
@@ -77,7 +85,7 @@ class AppWindow(ctk.CTk):
 
         self._on_client_changed(self.token_panel.get_client_id())
         self.log_panel.append(
-            "App iniciado. Use 'Novo cliente (pelo token)' para criar um ambiente so colando a API key."
+            "App iniciado. 1) Novo cliente (token)  2) Aba Briefing  3) Testar conexao  4) CLI demo inventory/front."
         )
 
     def _credentials(self):
@@ -95,6 +103,7 @@ class AppWindow(ctk.CTk):
         self.new_client_btn.configure(state="normal" if enabled else "disabled")
         self.collect_panel.set_enabled(enabled)
         self.send_panel.set_enabled(enabled)
+        self.briefing_panel.set_enabled(enabled)
         if enabled:
             self._refresh_seed_availability()
         else:
@@ -109,6 +118,11 @@ class AppWindow(ctk.CTk):
             SandboxRunner.activate(client_id)
             Config.reload()
             self.send_panel.set_default_ids(list(Config.AUTO_ATTENDANCE_EMPLOYEES or []))
+        except Exception:
+            pass
+        # Carrega briefing salvo (se existir) ao mudar de cliente
+        try:
+            self.briefing_panel.load_for_current_client()
         except Exception:
             pass
 

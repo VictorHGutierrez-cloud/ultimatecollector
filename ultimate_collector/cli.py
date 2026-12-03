@@ -8,6 +8,8 @@ Exemplos:
   python -m ultimate_collector --client africa verify-token
   python -m ultimate_collector --client africa collect employees
   python -m ultimate_collector --client szv seed --dry-run
+  python -m ultimate_collector --client sng-grant-thornton demo front --dry-run
+  python -m ultimate_collector --client sng-grant-thornton demo check
   python -m ultimate_collector menu
 """
 
@@ -22,6 +24,7 @@ from ultimate_collector.core.client_config import (
     load_profile,
 )
 from ultimate_collector.core.paths import PROJECT_ROOT
+from ultimate_collector.services import demo_front
 
 
 def _ensure_project_root() -> None:
@@ -91,6 +94,57 @@ def cmd_seed(args: argparse.Namespace) -> int:
     return SandboxRunner.seed_demo(args.client, apply=bool(args.apply))
 
 
+def cmd_demo_list(_args: argparse.Namespace) -> int:
+    rows = demo_front.list_wave1()
+    if not rows:
+        print("Nenhum cliente Wave 1 registado.")
+        return 1
+    print("Clientes Wave 1 (demo front):\n")
+    for cfg in rows:
+        print(f"  {cfg.client_id:22} {cfg.story}")
+        print(f"    seed:       {cfg.seed_script}")
+        print(f"    inventory:  {cfg.inventory_script}")
+    print("\nExemplos:")
+    print("  python uc.py --client sng-grant-thornton demo front --dry-run")
+    print("  python uc.py --client sng-grant-thornton demo check")
+    print("  python uc.py --client sng-grant-thornton demo photos --apply")
+    return 0
+
+
+def cmd_demo(args: argparse.Namespace) -> int:
+    action = getattr(args, "demo_cmd", None)
+    if action == "list":
+        return cmd_demo_list(args)
+    if not args.client:
+        print("ERRO: demo requer --client (exceto 'demo list')")
+        return 1
+    if action == "inventory":
+        return demo_front.run_inventory(args.client)
+    if action == "front":
+        apply = bool(getattr(args, "apply", False))
+        if not apply and not getattr(args, "dry_run", False):
+            # default dry-run
+            apply = False
+        if apply and getattr(args, "dry_run", False):
+            print("ERRO: usa so --dry-run OU --apply")
+            return 2
+        return demo_front.run_front_seed(args.client, apply=apply)
+    if action == "docs":
+        return demo_front.run_upload_docs(args.client, apply=bool(getattr(args, "apply", False)))
+    if action == "check":
+        return demo_front.run_sanity_check(args.client)
+    if action == "photos":
+        return demo_front.run_photos(
+            args.client,
+            apply=bool(getattr(args, "apply", False)),
+            all_employees=bool(getattr(args, "all_employees", False)),
+            limit=int(getattr(args, "limit", 0) or 0),
+            only=str(getattr(args, "only", "") or ""),
+        )
+    print("ERRO: subcomando demo desconhecido. Usa: list|inventory|front|docs|check|photos")
+    return 2
+
+
 def cmd_menu(_args: argparse.Namespace) -> int:
     from ultimate_collector.sandbox_menu import run_sandbox_menu
 
@@ -151,10 +205,32 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--employees", type=lambda s: [int(x) for x in s.split(",")])
     p.set_defaults(func=cmd_send)
 
-    p = sub.add_parser("seed", help="Popular sandbox demo")
+    p = sub.add_parser("seed", help="Popular sandbox demo (profundo / SZV)")
     p.add_argument("--dry-run", action="store_true", help="Simular (padrao)")
     p.add_argument("--apply", action="store_true", help="Aplicar de verdade")
     p.set_defaults(func=cmd_seed)
+
+    demo = sub.add_parser("demo", help="Wave 1: front seed, check, fotos")
+    demo_sub = demo.add_subparsers(dest="demo_cmd")
+    dl = demo_sub.add_parser("list", help="Listar clientes Wave 1")
+    dl.set_defaults(func=cmd_demo_list)
+    for name, help_txt in (
+        ("inventory", "Correr inventário Wave 1"),
+        ("front", "Seed frente (catalog → API)"),
+        ("docs", "Upload documentos demo"),
+        ("check", "Sanity check (pronto para a call?)"),
+        ("photos", "Upload fotos de perfil (sessão UI)"),
+    ):
+        dp = demo_sub.add_parser(name, help=help_txt)
+        if name in ("front", "docs"):
+            dp.add_argument("--dry-run", action="store_true", help="Simular / listar")
+            dp.add_argument("--apply", action="store_true", help="Aplicar de verdade")
+        if name == "photos":
+            dp.add_argument("--apply", action="store_true", required=True)
+            dp.add_argument("--all-employees", action="store_true")
+            dp.add_argument("--limit", type=int, default=0)
+            dp.add_argument("--only", type=str, default="")
+        dp.set_defaults(func=cmd_demo)
 
     return parser
 
@@ -177,6 +253,12 @@ def main(argv: list[str] | None = None) -> int:
             return cmd_clients_create(args)
         parser.parse_args(["clients", "--help"])
         return 0
+
+    if args.command == "demo":
+        if not getattr(args, "demo_cmd", None):
+            parser.parse_args(["demo", "--help"])
+            return 0
+        return cmd_demo(args)
 
     needs_client = {"verify-token", "info", "collect", "send", "seed"}
     if args.command in needs_client and not args.client:

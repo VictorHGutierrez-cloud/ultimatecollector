@@ -60,16 +60,23 @@ A Factorial **não replica 100%** o documento da Jamaica:
 python scripts/clients/statistic-institute/seed_timeoff_sij.py
 python scripts/clients/statistic-institute/verify_timeoff_sij.py
 python scripts/clients/statistic-institute/seed_jamaica_pause_demo.py
+
+# Refresh vacation days/year (15/20/21/25) from Factorial API into all sqlexemplo*.txt
+# SQL folder: queries/clients/statistic-institute/jamaica-vacation/
+# Source of truth: timeoff/policy_assignments + SIJ Vacation allowances
+python scripts/clients/statistic-institute/refresh_sij_vacation_tiers.py
 ```
+
+**Escalabilidade (tiers):** não edite o bloco `VALUES` dos SQLs à mão. Rode `refresh_sij_vacation_tiers.py` sempre que alguém mudar de policy SIJ (ou no fechamento mensal, antes do SQL). Log: `run_log/sij_vacation_tiers_latest.json`.
 
 SQL reports (V1 names — client catalog order):
 
 | # | Report name (save in Factorial as) | File |
 |---|--------------------------------------|------|
-| 1 | **(V1) Jamaica Vacation Accrual — Monthly Close Summary** | `sqlexemplo_elegibilidade_resumo.txt` |
-| 2 | **(V1) Jamaica Vacation Accrual — Leave Audit Detail** | `sqlexemplo_elegibilidade_detalhe.txt` |
-| 3 | **(V1) Jamaica Vacation Accrual — Employee Gap Totals** | `sqlexemplo_resumo.txt` (optional) |
-| 4 | **(V1) Jamaica Vacation Accrual — Absence Proof (A/B/C)** | `sqlexemplo_power.txt` (demo/proof; same as `sqlexemplo.txt`) |
+| 1 | **(V1) Jamaica Vacation Accrual — Monthly Close Summary** | `queries/clients/statistic-institute/jamaica-vacation/sqlexemplo_elegibilidade_resumo.txt` |
+| 2 | **(V1) Jamaica Vacation Accrual — Leave Audit Detail** | `queries/clients/statistic-institute/jamaica-vacation/sqlexemplo_elegibilidade_detalhe.txt` |
+| 3 | **(V1) Jamaica Vacation Accrual — Employee Gap Totals** | `queries/clients/statistic-institute/jamaica-vacation/sqlexemplo_resumo.txt` (optional) |
+| 4 | **(V1) Jamaica Vacation Accrual — Absence Proof (A/B/C)** | `queries/clients/statistic-institute/jamaica-vacation/sqlexemplo_power.txt` (alias: `sqlexemplo.txt`) |
 
 - **#1–2 (Eligibility):** any day off blocks accrual. Month filter only (YTD is inside #1).  
   - Ex. 1 Jun: `Data_init=2026-06-01` · `Data_end=2026-06-30` (Bernarda → Gap≈0.38 · Jamaica≈1.26)  

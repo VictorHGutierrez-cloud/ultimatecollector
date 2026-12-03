@@ -1,0 +1,246 @@
+{
+  "started_at": "2026-10-09T10:58:38.995027+00:00",
+  "mode": "apply",
+  "company_id": "209664",
+  "scope": "kingston + divisions + announcements; no cast rename",
+  "actions": [
+    {
+      "action": "updated_location",
+      "detail": {
+        "id": "754560",
+        "from": "New York - Office",
+        "to": "SMA Kingston",
+        "country": "jm"
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754580",
+        "name": "Croydon - Warehouse",
+        "city": "Croydon",
+        "country": "gb"
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754579",
+        "name": "Downtown Store",
+        "city": "New York",
+        "country": "us"
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754578",
+        "name": "Los Angeles - Shop",
+        "city": "Los Angeles",
+        "country": "us"
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754577",
+        "name": "Chicago - Shop",
+        "city": "Chicago",
+        "country": "us"
+      }
+    },
+    {
+      "action": "created_legal_entity",
+      "detail": {
+        "id": "468720",
+        "country": "jm"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2233056",
+        "name": "Human Resources"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2233057",
+        "name": "Legal Affairs"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2233058",
+        "name": "Finance & Administration"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2233059",
+        "name": "Spectrum Engineering"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2233060",
+        "name": "Policy and Strategic Planning"
+      }
+    },
+    {
+      "action": "teams_left_unchanged",
+      "detail": {
+        "count": 16,
+        "names": [
+          "Trainees",
+          "Warehouse Operations",
+          "Sales Bristol",
+          "Sales Representatives",
+          "Sales Online",
+          "Sales Edinburgh",
+          "People",
+          "Marketing",
+          "Managers",
+          "Finance",
+          "Development",
+          "Design",
+          "Corporate",
+          "Technology",
+          "Marketing & Design",
+          "Retail & Sales"
+        ],
+        "why": "As equipas de loja ficam. Ainda não há elenco para mover as 49 pessoas."
+      }
+    },
+    {
+      "action": "post_group_exists",
+      "detail": {
+        "id": "463350",
+        "title": "Company announcements"
+      }
+    },
+    {
+      "action": "created_post",
+      "detail": {
+        "id": "34519591",
+        "title": "Shaping Your Future With Wireless"
+      }
+    },
+    {
+      "action": "created_post",
+      "detail": {
+        "id": "34519592",
+        "title": "Vacancy announcements — August 2026"
+      }
+    },
+    {
+      "action": "cast_not_in_this_simulation",
+      "detail": "No protagonist chosen yet. PDFs mention Dawn Staple (Human Resources Manager) and a sample name Pamella Goulbourne on the job letter. Do not invent a cast."
+    }
+  ],
+  "errors": [],
+  "ids": {
+    "location_id": "754560",
+    "legal_entity_id": "468720",
+    "post_group_id": "463350"
+  },
+  "left_unchanged": {
+    "locations": [
+      {
+        "id": "754580",
+        "name": "Croydon - Warehouse",
+        "city": "Croydon",
+        "country": "gb"
+      },
+      {
+        "id": "754579",
+        "name": "Downtown Store",
+        "city": "New York",
+        "country": "us"
+      },
+      {
+        "id": "754578",
+        "name": "Los Angeles - Shop",
+        "city": "Los Angeles",
+        "country": "us"
+      },
+      {
+        "id": "754577",
+        "name": "Chicago - Shop",
+        "city": "Chicago",
+        "country": "us"
+      }
+    ],
+    "teams": [
+      {
+        "id": "2220921",
+        "name": "Trainees"
+      },
+      {
+        "id": "2220917",
+        "name": "Warehouse Operations"
+      },
+      {
+        "id": "2220911",
+        "name": "Sales Bristol"
+      },
+      {
+        "id": "2220908",
+        "name": "Sales Representatives"
+      },
+      {
+        "id": "2220903",
+        "name": "Sales Online"
+      },
+      {
+        "id": "2220901",
+        "name": "Sales Edinburgh"
+      },
+      {
+        "id": "2220899",
+        "name": "People"
+      },
+      {
+        "id": "2220891",
+        "name": "Marketing"
+      },
+      {
+        "id": "2220890",
+        "name": "Managers"
+      },
+      {
+        "id": "2220889",
+        "name": "Finance"
+      },
+      {
+        "id": "2220888",
+        "name": "Development"
+      },
+      {
+        "id": "2220887",
+        "name": "Design"
+      },
+      {
+        "id": "2220886",
+        "name": "Corporate"
+      },
+      {
+        "id": "2220885",
+        "name": "Technology"
+      },
+      {
+        "id": "2220848",
+        "name": "Marketing & Design"
+      },
+      {
+        "id": "2220812",
+        "name": "Retail & Sales"
+      }
+    ]
+  },
+  "finished_at": "2026-10-09T10:58:45.043376+00:00"
+}

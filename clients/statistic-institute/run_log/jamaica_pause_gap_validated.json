@@ -28,5 +28,5 @@
     "B_Jamaica_Accrual": 0,
     "C_Gap_approx": 1.0959
   },
-  "sql_source": "sqlexemplo.txt (repo root) or Estudo SQL relatorios/ausencias/demonstrar_accrual_jamaica_vs_factorial.sql"
+  "sql_source": "queries/clients/statistic-institute/jamaica-vacation/sqlexemplo.txt"
 }

@@ -139,8 +139,8 @@
 
 | Arquivo | Quando usar | Formato |
 |---------|-------------|---------|
-| `sqlexemplo_power.txt` | Provar **cada** ausência (demo detalhada) | 1 linha = 1 ausência |
-| `sqlexemplo_resumo.txt` | Ver **quanto ajustar no total** por pessoa | 1 linha = 1 colaborador |
+| `queries/.../jamaica-vacation/sqlexemplo_power.txt` | Provar **cada** ausência (demo detalhada) | 1 linha = 1 ausência |
+| `queries/.../jamaica-vacation/sqlexemplo_resumo.txt` | Ver **quanto ajustar no total** por pessoa | 1 linha = 1 colaborador |
 
 **Filtros (os dois):** `Data_init = 2026-08-01` · `Data_end = 2026-08-31`
 
@@ -201,7 +201,7 @@
 | E o teto de 3 anos? | 15→45, 20→60, 21→63, 25→75 no allowance |
 | Feriado no meio das férias? | Não desconta — `working days` + holiday not workable |
 | Recall? | Devolve os dias não usados (ajuste manual / incidence) |
-| Pausa após 14 dias off? | Mostrar Felicity 3–18 Ago + SQL (`sqlexemplo.txt`) |
+| Pausa após 14 dias off? | Mostrar Felicity 3–18 Ago + SQL (`queries/clients/statistic-institute/jamaica-vacation/sqlexemplo.txt`) |
 
 ---
 

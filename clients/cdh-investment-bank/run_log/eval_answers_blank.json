@@ -1,0 +1,1641 @@
+[
+  {
+    "id": "13021674",
+    "performance_review_evaluation_id": "13021674",
+    "answered_questionnaire_with_sections": {
+      "content": [
+        {
+          "uuid": "e7f3d3d3-5d01-4afa-b4c0-349f7c61124e",
+          "type": "answered_section",
+          "section_title": "[Financial] NPL at 2% quarterly (3.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "d6fbd563-5522-4af2-8fb5-3f5837767d23",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (2% NPL). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "9fd50abf-94d9-408b-9477-16ed0e76984c",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 3.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "c0aea5bf-42f5-4ed9-8918-0f0f82398f86",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «NPL at 2% quarterly» (section weight 3.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e6b18773-d888-461e-b1b2-4f7e61af5cf9",
+          "type": "answered_section",
+          "section_title": "[Financial] Cost to income ratio of 33.5% quarterly (3.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "a8ca682d-0cef-4f0b-920d-f8c11b64f1de",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (33.5% CIR). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "90b81321-e293-4f48-b98e-83810f123930",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 3.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "a52b192d-5e3b-48f0-b857-1536ec95f044",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Cost to income ratio of 33.5% quarterly» (section weight 3.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "194778c7-edb1-4987-bf51-5d828860e4cc",
+          "type": "answered_section",
+          "section_title": "[Financial] ROA at 6% quarterly (3.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "4b16e7c0-0522-4b34-afcf-56d3c504436a",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (6% ROA). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "725c8d42-4bfa-44c1-9f92-8fe182fb0ee8",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 3.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "079be733-81b1-49d5-94db-56a5052b7dde",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «ROA at 6% quarterly» (section weight 3.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "be8ef0bd-3a2a-4949-9558-73d2f2a85fff",
+          "type": "answered_section",
+          "section_title": "[Financial] ROE at 60.6% quarterly (3.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "529bd676-7a5f-44a7-821e-dd23d9204467",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (60.6% ROE). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "3a59974a-a8f5-4422-bfc2-9930d1412821",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 3.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "ebcacc40-c91a-4c96-85f7-49b64fb707a5",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «ROE at 60.6% quarterly» (section weight 3.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "39846926-7f21-47a6-b663-f781bd846f6c",
+          "type": "answered_section",
+          "section_title": "[Financial] Reduce cost by 10% — quarterly (6%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "7a43cf9a-1aee-4928-8eec-df88f9b63c7a",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (10% cost reduction). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "db7800ed-d19e-4c57-ba82-226f49b72087",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 6% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "ea5806da-3a03-49a5-8c3a-10c3ae3435fb",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Reduce cost by 10% — quarterly» (section weight 6%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "9c50aff0-956a-4492-addc-87a9ba6b2592",
+          "type": "answered_section",
+          "section_title": "[Financial] Q4: NPAT of K35.7 billion (5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "7bd35948-870e-4dc5-8b55-030cbf277dc5",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (K35.7bn NPAT). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "3ce0e801-0749-4615-bed1-0fc8f590cca8",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "e4f39944-6b71-41be-91c1-1a891f9a6e1b",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Q4: NPAT of K35.7 billion» (section weight 5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "aa816a5d-bc03-4991-a725-04a8f0411d4d",
+          "type": "answered_section",
+          "section_title": "[Financial] Mobilise K100m worth of deposits — Q4 (5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "e4f57177-642c-4f54-91d5-dde6356441c6",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (K100m deposits). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "77248ce6-eb54-4f68-be54-089ec8ff044a",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "4631cadc-02b7-4a50-9da3-c8bf0bfd22f4",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Mobilise K100m worth of deposits — Q4» (section weight 5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4ef2e7fb-e427-41e3-a89d-85ac635729d4",
+          "type": "answered_section",
+          "section_title": "[Customer] Q3: Customer satisfaction index (CSI) at 90% (2.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "494c6c7a-26c9-432e-b8c8-5f71a99f3b16",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (CSI 90%). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "881e442d-c63f-4833-bf9e-76a47ae4be15",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 2.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "d7f2c2d8-1480-41b0-9acf-03e07bc23a2c",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Q3: Customer satisfaction index (CSI) at 90%» (section weight 2.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "96ce8c2e-a344-4fcd-9ecd-aed627ac4558",
+          "type": "answered_section",
+          "section_title": "[Customer] Q3: Customer net promoter index (NPI) at 90% (2.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "e80c09a0-2c63-4a48-ae3a-ab360d8604fb",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (NPI 90%). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "ecc16e3e-faa1-4586-9d6b-b4032c248d9e",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 2.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "316feacc-6d25-4fc9-be57-5c13f341c72b",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Q3: Customer net promoter index (NPI) at 90%» (section weight 2.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "a0d44e2f-a530-4819-871c-14db94f9af04",
+          "type": "answered_section",
+          "section_title": "[Customer] Q2: Human Capital stakeholder satisfaction index at 90% (2.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "4b92fb4c-9d2f-4b6e-9822-c31f42d1b67b",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (HC SSI 90%). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "0164c182-5318-46a6-98d1-060629d1a88f",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 2.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "1944faca-4874-45bd-af96-ec093ccdedae",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Q2: Human Capital stakeholder satisfaction index at 90%» (section weight 2.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "5f1ef454-c87d-43ba-8b5d-efce3961051e",
+          "type": "answered_section",
+          "section_title": "[Customer] Q4: Move LBC to a new location — City Assembly approval (2.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "44f41af4-0c6c-4d06-8cd1-05a3c252a814",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (LBC relocation approved). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "7001ebc5-b1d1-4e6a-8180-f7b3a24ef237",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 2.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "7251a6d2-ce0c-4c27-b2ac-fa4340348bf4",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Q4: Move LBC to a new location — City Assembly approval» (section weight 2.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "1a5ccaf6-8d20-42ba-9de1-c8d92af805fa",
+          "type": "answered_section",
+          "section_title": "[Customer] Completion CCBC minor renovation works — Q4 (2.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "5dee4bf7-2299-440b-8937-8eb4256861dc",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (CCBC works complete). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "68291154-0ce7-4d29-a80f-ede35d6733dd",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 2.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "60138bd2-89da-499f-ae48-2b9058d7dbae",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Completion CCBC minor renovation works — Q4» (section weight 2.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4ee96100-cb0e-44d1-abdf-78a27ea39cc2",
+          "type": "answered_section",
+          "section_title": "[Customer] Completion CDH House refurbishments and external repairs — Q4 (2.5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "572c896b-438b-4170-a4e9-6c5d8f94f05d",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (CDH House works complete). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "f33952c4-22b7-4367-82b1-9e40f8ce199a",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 2.5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "ccec2053-25ed-461a-af4a-b160fcb334bf",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Completion CDH House refurbishments and external repairs — Q4» (section weight 2.5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "17e55ee8-19d5-468b-9e23-710a7055e717",
+          "type": "answered_section",
+          "section_title": "[Internal business processes] 100% compliance with directives / regulatory requirements (RBM, COSOMA, City licences, Fire certificate) — quarterly (4%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "cbd765d8-6640-4d48-896a-5bde893dceda",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (100% compliance). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "7360e8d9-8834-4a8f-bcd1-a7aa3fe7d4d8",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 4% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "847e287e-5d96-4051-b4c9-3ced3d0ecd7a",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «100% compliance with directives / regulatory requirements (RBM, COSOMA, City licences, Fire certificate) — quarterly» (section weight 4%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "fe324999-c8d0-49db-8eab-8298722baede",
+          "type": "answered_section",
+          "section_title": "[Internal business processes] Renewal of approved prequalification of suppliers list — Q4 (6%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "27271fb4-9d16-44bb-85c2-f3e9b2ddfd63",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (Supplier list renewed). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "7f867ab1-23b9-4b01-a640-6a7ef7622049",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 6% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "892511d3-4d9b-4e25-a424-154abbeeb82b",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Renewal of approved prequalification of suppliers list — Q4» (section weight 6%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4e3df884-ee0e-47f6-ba19-40fba3c9586a",
+          "type": "answered_section",
+          "section_title": "[Internal business processes] 100% Satisfactory audit ratings — quarterly (5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "368cb7a6-7b99-4c59-8aa7-5df45ca08816",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (Satisfactory audit). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "2cee78f1-30ff-425e-bd76-48cdf5455e04",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "332ca3a6-f151-4d53-adc4-4aae68120cda",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «100% Satisfactory audit ratings — quarterly» (section weight 5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c7ba3b70-6543-4472-a1af-25a97e107fa7",
+          "type": "answered_section",
+          "section_title": "[Internal business processes] 100% insurance cover on bank assets — quarterly (5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "babde207-37c0-4d7e-b2ff-fa4c35c838f7",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (100% insurance cover). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "1d390284-3b4a-4355-8611-0339cf22deee",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "89416c33-535a-47ae-b0f4-de25985bcff3",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «100% insurance cover on bank assets — quarterly» (section weight 5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "210fb833-1142-4c8d-a0e1-4e9679d34345",
+          "type": "answered_section",
+          "section_title": "[Internal business processes] Staff retention at 90% — quarterly (3%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "c7fe35e4-6e25-4b04-a007-62be78348404",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (90% retention). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "ea96a4e2-00c8-4148-a039-30e36a71625d",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 3% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "3b1ce20d-c475-47cb-963b-9cdd2303ad1d",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Staff retention at 90% — quarterly» (section weight 3%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "777661fc-73dc-4814-8e1b-2d89c50b7cde",
+          "type": "answered_section",
+          "section_title": "[Internal business processes] Q3: Assist in developing a digital strategy blueprint (2%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "35697d86-faa6-41d6-b005-c7465d529227",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (Digital blueprint assisted). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "23e3feea-111a-48a9-8c7c-9014e560b94d",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 2% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "fe64c065-74f1-4798-8e3d-b735ed4a4aa0",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Q3: Assist in developing a digital strategy blueprint» (section weight 2%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "6942c584-b83d-429d-a7b9-f55a2f03222b",
+          "type": "answered_section",
+          "section_title": "[Learning & Growth] Self and direct reportees performance targets developed and appraisals submitted by due date — quarterly (5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "2324f6bf-b681-4a57-b5e0-d8dfa4625131",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (Appraisals on time). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "af27b51a-7324-4bf6-8758-1cababc3ff98",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "b4af6776-74d7-4167-a364-a13652603a4d",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Self and direct reportees performance targets developed and appraisals submitted by due date — quarterly» (section weight 5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "0530eead-9439-4d89-85d2-c3296dc8d924",
+          "type": "answered_section",
+          "section_title": "[Learning & Growth] Enhance staff welfare — survey + wellness activities as per programme — quarterly (7%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "1054be5d-256c-42ba-8acd-3b8a17b26b6f",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (Welfare programme delivered). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "b31e914a-9ebc-476a-8395-b0f07cd27b83",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 7% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "650518fa-c1dc-4719-8fa5-292305b7086a",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Enhance staff welfare — survey + wellness activities as per programme — quarterly» (section weight 7%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e6f61025-d304-4b8f-b8cd-ed7f3e2c9c8e",
+          "type": "answered_section",
+          "section_title": "[Learning & Growth] Attend leadership training (Advanced Leadership & Management Development Program) — Q3 (3%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "e4498e06-2c9a-4a1b-95c1-471e7ce7b56f",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (Leadership training attended). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "b822fb38-9534-4f5b-b037-e333640e9bf9",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 3% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "406cd4f5-80f4-4e14-884f-9549b3d69e5e",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Attend leadership training (Advanced Leadership & Management Development Program) — Q3» (section weight 3%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "89b862a2-cee3-4fdb-8fc1-e62529109b24",
+          "type": "answered_section",
+          "section_title": "[Learning & Growth] Q2: Assist in job evaluation exercise to align structure with bank model (5%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "0f82051a-f150-4367-92ad-589b34e8821d",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "FY2025 result vs target (Job evaluation supported). Enter the best numeric summary for the year (use the unit implied by the measure).",
+                "answer_type": "number",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "73eff780-1d8d-410d-9ef4-bd7085545fb8",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Evidence / commentary for this indicator (weight 5% of final scorecard). Note Q1–Q4 where relevant.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "0739ed47-7e4d-4d04-a46f-fefc029dc73c",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Q2: Assist in job evaluation exercise to align structure with bank model» (section weight 5%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "32e89cab-d4c0-4499-9dc8-b6bdd108950a",
+          "type": "answered_section",
+          "section_title": "[Core values] Integrity (2%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "bc1df17b-f198-47d5-8a0b-5e4a8d9cd144",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Examples of living the CDH value «Integrity» in FY2025 (weight 2% of final scorecard).",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "d0ebbe65-c104-44e7-ae3e-5c6af044b66f",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Integrity» (section weight 2%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "fd4ce017-2717-4e36-85a0-b6f5dc055eb8",
+          "type": "answered_section",
+          "section_title": "[Core values] Respect & Trust (2%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "5dcabe2e-6130-43d8-b630-d4422aea10e0",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Examples of living the CDH value «Respect & Trust» in FY2025 (weight 2% of final scorecard).",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "4de8f9a6-1691-46bd-b76e-d53ed617f6c5",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Respect & Trust» (section weight 2%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "69ce990b-54c7-4dee-99f2-548707f13640",
+          "type": "answered_section",
+          "section_title": "[Core values] Teamwork (2%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "4e10d359-3a3a-4b0c-a822-5409604dc53d",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Examples of living the CDH value «Teamwork» in FY2025 (weight 2% of final scorecard).",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "a74d914c-2500-45b2-b656-cb08e2d48d7c",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Teamwork» (section weight 2%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "7a652685-723c-44a9-9338-bfae7b192acb",
+          "type": "answered_section",
+          "section_title": "[Core values] Equity (2%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "ebf902ee-8e54-4593-a21a-2f07faf5ad06",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Examples of living the CDH value «Equity» in FY2025 (weight 2% of final scorecard).",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "4ecebd27-20c8-454c-bb19-b6daaface2b2",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Equity» (section weight 2%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "5af76a52-da3a-486e-a055-c7858e863818",
+          "type": "answered_section",
+          "section_title": "[Core values] Innovation (2%)",
+          "questions": [
+            {
+              "question": {
+                "uuid": "da1388da-13e6-4367-bb15-67e58b3e2b25",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Examples of living the CDH value «Innovation» in FY2025 (weight 2% of final scorecard).",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "63bd400a-3892-4509-932d-0108cce0174c",
+                "mandatory": true,
+                "with_comment": true,
+                "title": "Rate achievement for «Innovation» (section weight 2%). Scale: 1=Needs improvement, 2=Partially met, 3=Met expectations, 4=Exceeded, 5=Exceptional.",
+                "answer_type": "rating",
+                "scale": [
+                  {
+                    "value": 1,
+                    "text": "1 — Needs improvement: Materially below target; corrective plan required"
+                  },
+                  {
+                    "value": 2,
+                    "text": "2 — Partially met: Some progress; gaps remain vs scorecard measure"
+                  },
+                  {
+                    "value": 3,
+                    "text": "3 — Met expectations: Delivered the agreed FY2025 measure"
+                  },
+                  {
+                    "value": 4,
+                    "text": "4 — Exceeded: Clearly ahead of the agreed measure"
+                  },
+                  {
+                    "value": 5,
+                    "text": "5 — Exceptional: Outstanding contribution vs the measure"
+                  }
+                ],
+                "metadata": {}
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "32b315f9-3047-411f-9d2f-1064c668aa7d",
+          "type": "answered_section",
+          "section_title": "Closing — overall narrative & development",
+          "questions": [
+            {
+              "question": {
+                "uuid": "2dea86dd-2b85-4f80-8cf9-6aeaa5b69f02",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Overall FY2025 closeout narrative (indexed performance vs Full BSC). Highlight top wins and gaps for HCD / Administration Manager role.",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            },
+            {
+              "question": {
+                "uuid": "add66638-d6be-441c-b7c9-9bd152e818af",
+                "mandatory": true,
+                "with_comment": false,
+                "title": "Development focus for the next cycle (not Goal Setting itself — agree themes for FY2026 coaching).",
+                "answer_type": "text",
+                "metadata": {}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "answered_employee_score_questionnaire": null,
+    "answered_employee_potential_score_questionnaire": null
+  }
+]

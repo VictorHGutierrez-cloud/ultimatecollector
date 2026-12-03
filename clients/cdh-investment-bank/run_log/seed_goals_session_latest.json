@@ -1,0 +1,218 @@
+{
+  "generated_at": "2026-10-04T20:28:21.847642+00:00",
+  "mode": "apply",
+  "company_id": 203284,
+  "ui_email": "hellen@demo956275af.com",
+  "note": "UI company may differ from API-key company 203284",
+  "created": [
+    {
+      "key": "bank_financial",
+      "id": "3365256",
+      "title": "[Bank / Financial] Sustain effective financial performance 2026",
+      "peopleGroupDefinition": {
+        "companyId": "203284"
+      }
+    },
+    {
+      "key": "bank_deposits",
+      "id": "3365257",
+      "title": "[Bank / Financial] Grow deposits 2026",
+      "peopleGroupDefinition": {
+        "companyId": "203284"
+      }
+    },
+    {
+      "key": "bank_stakeholder",
+      "id": "3365258",
+      "title": "[Bank / Customer] Stakeholder satisfaction 2026",
+      "peopleGroupDefinition": {
+        "companyId": "203284"
+      }
+    },
+    {
+      "key": "bank_ops",
+      "id": "3365259",
+      "title": "[Bank / Internal] Operational excellence, compliance and risk 2026",
+      "peopleGroupDefinition": {
+        "companyId": "203284"
+      }
+    },
+    {
+      "key": "bank_culture",
+      "id": "3365260",
+      "title": "[Bank / Learning] High-performance culture and values 2026",
+      "peopleGroupDefinition": {
+        "companyId": "203284"
+      }
+    },
+    {
+      "key": "hcd_stakeholder",
+      "id": "3365261",
+      "title": "[HCD / Customer] HCD stakeholder satisfaction at 90%",
+      "peopleGroupDefinition": {
+        "teamIds": [
+          "2189280"
+        ]
+      }
+    },
+    {
+      "key": "hcd_retention",
+      "id": "3365262",
+      "title": "[HCD / Internal] Staff retention at 90%",
+      "peopleGroupDefinition": {
+        "teamIds": [
+          "2189280"
+        ]
+      }
+    },
+    {
+      "key": "hcd_welfare",
+      "id": "3365263",
+      "title": "[HCD / Learning] Staff welfare programme",
+      "peopleGroupDefinition": {
+        "teamIds": [
+          "2189280"
+        ]
+      }
+    },
+    {
+      "key": "hcd_cascade_bsc",
+      "id": "3365264",
+      "title": "[HCD / Learning] Cascade BSC scorecards across business units",
+      "peopleGroupDefinition": {
+        "teamIds": [
+          "2189280"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_cost",
+      "id": "3365265",
+      "title": "[Individual / Financial] Reduce admin cost by 10%",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016345"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_facilities",
+      "id": "3365266",
+      "title": "[Individual / Customer] Facilities milestones (LBC / CCBC / CDH House)",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016345"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_compliance",
+      "id": "3365267",
+      "title": "[Individual / Internal] Regulatory, insurance and audit readiness 100%",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016345"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_suppliers",
+      "id": "3365268",
+      "title": "[Individual / Internal] Supplier prequalification list renewal",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016345"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_appraisals",
+      "id": "3365269",
+      "title": "[Individual / Learning] Appraisals on time (self + reportees) 100%",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016345"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_leadership",
+      "id": "3365270",
+      "title": "[Individual / Learning] Leadership training and job evaluation support",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016345"
+        ]
+      }
+    },
+    {
+      "key": "kondwani_deposits",
+      "id": "3365271",
+      "title": "[Individual / Financial] Deposit and NPAT contribution (Finance)",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016304"
+        ]
+      }
+    },
+    {
+      "key": "yamikani_welfare",
+      "id": "3365272",
+      "title": "[Individual / Learning] Deliver staff welfare activities",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016393"
+        ]
+      }
+    },
+    {
+      "key": "yamikani_appraisal_admin",
+      "id": "3365273",
+      "title": "[Individual / Learning] Appraisal admin support 100%",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016393"
+        ]
+      }
+    },
+    {
+      "key": "yamikani_compliance",
+      "id": "3365274",
+      "title": "[Individual / Internal] Compliance checklist support 100%",
+      "peopleGroupDefinition": {
+        "employeeIds": [
+          "7016393"
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "people": {
+    "yamikani phiri": "7016393",
+    "nqabile medi": "7016345",
+    "kondwani chirwa": "7016304",
+    "chisomo banda": "7015880",
+    "thandiwe phiri": "7015673"
+  },
+  "teams": {
+    "cdh finance & treasury": "2189281",
+    "cdh human capital development": "2189280",
+    "cdh executive leadership": "2189279",
+    "trainees": "2127923",
+    "warehouse operations": "2127920",
+    "sales bristol": "2127908",
+    "sales representatives": "2127905",
+    "sales online": "2127902",
+    "sales edinburgh": "2127896",
+    "people": "2127892",
+    "marketing": "2127890",
+    "managers": "2127882",
+    "finance": "2127880",
+    "development": "2127876",
+    "design": "2127872",
+    "corporate": "2127870",
+    "technology": "2127868",
+    "marketing & design": "2127866",
+    "retail & sales": "2127791"
+  }
+}

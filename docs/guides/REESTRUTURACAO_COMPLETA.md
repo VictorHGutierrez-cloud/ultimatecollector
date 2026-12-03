@@ -1,3 +1,7 @@
+> **LEGADO (desatualizado).** Relato histórico de migração; a estrutura atual do repo é outra.  
+> Preferir: [DEMO_PERSONALIZATION_PLAYBOOK.md](DEMO_PERSONALIZATION_PLAYBOOK.md) · [docs/ESTRUTURA.md](../ESTRUTURA.md) · [docs/CLIENTS.md](../CLIENTS.md).  
+> Mantido só como histórico — não apagar.
+
 # 🎉 REESTRUTURAÇÃO COMPLETA - ULTIMATE COLLECTOR
 
 ## ✅ **REESTRUTURAÇÃO CONCLUÍDA COM SUCESSO!**

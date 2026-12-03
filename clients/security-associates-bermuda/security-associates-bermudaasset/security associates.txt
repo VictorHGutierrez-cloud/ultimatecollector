@@ -1,0 +1,607 @@
+2136ab50-5e51-4f78-93f6-4c89ee4548b6
+00:00:00,000 --> 00:00:02,880
+Carlton C.: So, I'll turn back over to the nurse you here in college, okay?
+
+15bc902b-943f-41d8-8041-2ed6892fd162
+00:00:03,820 --> 00:00:04,200
+Victor Henrique Aguiar Gutierrez Duarte: Okay.
+
+dba895a9-6c2b-4b8a-a075-f9a269d94a5e
+00:00:06,149 --> 00:00:19,250
+Sekou Charles: Yeah, Melissa, so we currently use TCP, which is a software system. So it basically records all of our vacations, sick leave, accruals, things like that. So that's what we currently use at the moment.
+
+63148cb5-4648-4d85-850a-9fd259a535f4
+00:00:20,030 --> 00:00:20,390
+Victor Henrique Aguiar Gutierrez Duarte: Okay.
+
+c35b1f02-027b-480c-925c-ac2f76c13155
+00:00:20,830 --> 00:00:28,650
+Sekou Charles: And as it relates to employee records and whatnot, how is that currently stored? Is it manually in a file cabinet?
+
+f60cdd67-7122-49e4-a70b-e8052a9c2f73
+00:00:28,650 --> 00:00:33,150
+Victor Henrique Aguiar Gutierrez Duarte: Is it a system that you guys have in place where employees can access that information?
+
+34157f2a-d4aa-4ec8-959d-562767150097
+00:00:33,770 --> 00:00:44,470
+Sekou Charles: Yeah, so currently it's manually, so we have everything in our filing cabinets. Usually we just print off the documents and put it in their files. Oh, okay. Not a problem.
+
+2ef3df40-2de0-4723-b239-266af311c724
+00:00:46,550 --> 00:01:08,470
+Carlton C.: PPP app is more of like a scheduling software for our schedulers, and so we're able to do the vacation and sick and all that time within that model. So it's not like a full HR tool. There's more of a schedule, which helps us with this if there's electronic features.
+
+91ba929e-4dc7-41ec-aa08-ce87221dd2ac
+00:01:09,250 --> 00:01:18,790
+Victor Henrique Aguiar Gutierrez Duarte: Just a question, Melly, before you proceed. Mr. Carton, does your employees have access to this system or just the HR? They have access.
+
+7a594b2d-8bf4-46de-9a0f-b5983000fe5e
+00:01:20,310 --> 00:01:22,910
+Carlton C.: How much is there access?
+
+03a1de04-199c-45fa-9fc5-15489dafb9e4
+00:01:23,510 --> 00:01:26,970
+Sekou Charles: How much is there access to their vacation accruals and sick accruals?
+
+3d4d60b4-94a0-46d2-8970-036aaea3da87
+00:01:27,290 --> 00:01:35,230
+Victor Henrique Aguiar Gutierrez Duarte: Yeah, they can access and request this. This goes for an approval flow. How does this work inside the TCP program?
+
+8efb67ca-4f14-4077-a51d-9807f8ae6dab
+00:01:35,810 --> 00:01:59,710
+Sekou Charles: So essentially what happens is they will put in a request on the app. It'll be in the system and then the supervisor will basically just approve it. So everything is electronic when it comes to just the vacation and sickle crawls. Sometimes we may have requests later, but usually that will just come to the supervisor and then we'll just add it into the system manually.
+
+70e402c2-e0d2-4e3f-89f6-cd6dafd68517
+00:02:02,750 --> 00:02:12,310
+Carlton C.: Can you give them a scenario on what the employee actually sees on the app? As far as what they can see and what we can see as the comparison.
+
+b372aacb-adc1-46d8-9991-2b1768af5221
+00:02:13,040 --> 00:02:31,620
+Sekou Charles: Yeah, so basically they can see how much vacation time they have, how much sick time they have, and then they will basically just put it in the system and we'll be able to see it on our end. We are able to see a little bit more than that, but they can at least view their vacation in sick of cruels.
+
+52ad1fb3-8ab4-47fc-8b63-6455805b9637
+00:02:33,060 --> 00:02:40,280
+Victor Henrique Aguiar Gutierrez Duarte: Okay, interesting. How about attendance? Do you actually have punching in and out, clocking in and out? Do you work with time tracking?
+
+c4a8a99e-35e3-4706-91c6-72918be41d86
+00:02:42,060 --> 00:02:52,120
+Sekou Charles: That is a question that I would have to come from Mr. Boris. He is not in this meeting. So I would have to get back to him. I would have to ask him and then we'll get back to you on that question.
+
+ffd04041-f040-4fdb-8398-4ba12e6a58d1
+00:02:52,740 --> 00:02:57,420
+Carlton C.: I could get on Kirsten's answer real fast. That's fantastic.
+
+5e70e2d0-5967-4e0d-afb6-232063a1140b
+00:03:06,600 --> 00:03:31,400
+Victor Henrique Aguiar Gutierrez Duarte: Najee, I would love to understand how things work when you first hire someone. If you could walk me through, since the day zero of an employee until his retirement, I think we could have a brighter review of the actual process that you use, spreadsheets or papers. So yeah, I think it would be great if you could quickly walk me through this process.
+
+67d805cb-c681-46e5-81d0-5bc7bde8bdaa
+00:03:32,270 --> 00:03:36,170
+Sekou Charles: Okay, starting from the interview process, correct? Or the selection process?
+
+0323fd79-d6e5-48d9-b5a9-0731f4d1daca
+00:03:36,530 --> 00:03:38,750
+Victor Henrique Aguiar Gutierrez Duarte: The recruitment part as well, yeah.
+
+d5fe55e3-9623-4f7f-b0cf-0a67447724f4
+00:03:39,350 --> 00:03:44,370
+Carlton C.: Hey Victor, let Ms. Kirsten answer your question you had about the punch.
+
+30ec27f7-00a2-4e85-be11-c1f5ae93d734
+00:03:45,570 --> 00:03:46,850
+Victor Henrique Aguiar Gutierrez Duarte: Of course, of course.
+
+19b8c24d-f26d-4919-8402-237b4148df9a
+00:03:47,350 --> 00:03:47,950
+Carlton C.: Hello.
+
+00df349c-8776-4535-af4e-d70728dbf501
+00:03:48,750 --> 00:03:53,430
+Sekou Charles: How are you? I'm Kirsten Caines. I'm Assistant Operations Manager.
+
+2e51711a-3ab5-4217-85e1-7cd5d06445ba
+00:03:54,570 --> 00:04:07,330
+Victor Henrique Aguiar Gutierrez Duarte: Thank you for joining. I had a question about time and attendance. I just basically want to understand how people punching in and out, and if you have overtime, if you work with shifts, how it works, the time tracking side.
+
+b520b15a-0bd8-4732-8d78-e02f6afb9248
+00:04:10,780 --> 00:04:12,240
+Victor Henrique Aguiar Gutierrez Duarte: Yeah, clocking in and out. Yeah.
+
+afbea1e1-6056-41ed-9863-07e43826b187
+00:04:12,820 --> 00:04:53,410
+Sekou Charles: So we have a PCP. What happens is the employee has an app, which has a schedule with the hours and so forth. So what they do, they have a 10-minute grace period for clocking in and out. So if they make an 8 o'clock, they can clock in at 7.50. If they knock up at 4, they have them up until 4.10 to clock out. And you just simply hit clock in, and then it says clock out, you clock out. And then... We're able to see, they're able to see all the hours for the week. If they forget to clock in and out, they have to be told to their supervisor or myself or Mr. Warriors. But it's a pretty simple process. They hit clock in and you hit clock out on the app. And you need an internet connection in order for it to work.
+
+023dcf64-6a19-4b34-8a71-22eb668a969f
+00:04:54,330 --> 00:04:59,370
+Victor Henrique Aguiar Gutierrez Duarte: Okay, that's amazing. Thank you so much. Thank you so much. I think I have everything that I need about this. Thank you.
+
+79f74218-e2b9-46c4-ac7f-c36a6c660328
+00:04:59,650 --> 00:05:00,390
+Sekou Charles: Thank you. You're welcome.
+
+cd799b8e-4afa-4cd4-a172-16f69aa2fc4c
+00:05:00,770 --> 00:05:01,230
+Carlton C.: Thank you.
+
+4d4e03b7-0277-45d9-8ff3-0061ca45831d
+00:05:02,740 --> 00:05:21,780
+Victor Henrique Aguiar Gutierrez Duarte: You do use TCP for time off and time tracking. That's interesting. You're starting to map the actual stack. Thank you so much. Can you please go back with the onboarding process, the recruitment thing? How do you find people until screening, until making interviews, until having their onboarding?
+
+5f52a838-63ca-41b7-b3e1-354b2e9015de
+00:05:22,380 --> 00:06:13,100
+Sekou Charles: OK, so usually what we do is we used to use a system called Bermuda Job Board. That's currently down. So we've kind of backdated our processes just a little bit. So what we would do is we would have them basically come into the office, sign their application. And then once they've signed their application, basically they will send them a notification that they were successful. We will request their resume. We'll bring that in. We'll print it off. And then we'll arrange the interviews. Usually this is done with Ms. Simons. So she would arrange it. We'll eventually have the interview. Once that has been completed, then we move on to the second phase, which is basically getting them vetted. So they'll basically go through the BPS licensing and they'll also have to do a RUSO training class. And in that class, they will basically fill out all
+
+5fae419e-3b45-4e3a-b2ba-4df9b305200a
+00:06:13,100 --> 00:06:40,590
+Sekou Charles: of the necessary onboarding documents of health insurance, social pension. And then this will be. uploaded to our outsource payroll partner once they have been successfully vetted by the police. Once they are essentially on board, we just use TCP, which is just again the software system, and then everything that is needed is in that system. So basically that is how things are done in a nutshell.
+
+c4e760a0-5b4c-4bee-a628-44fae6dae9f2
+00:06:41,599 --> 00:07:02,220
+Victor Henrique Aguiar Gutierrez Duarte: That was amazing. That was amazing. I just have a question about the software that you use for onboarding. So are you able to ask for personal information, bank account detail, emergency contact, and requesting file upload, say, Victor, I need your ID, etc. Does this software does this as well?
+
+8feaef6c-a458-4ed1-a472-9171e1b02fa0
+00:07:02,560 --> 00:07:44,940
+Sekou Charles: Yes, it does actually. So all the information that you just stated, we actually put into the system. So they'll have their employee ID, all of the other additional information that you stated is actually in the system. So we don't really need to do anything outside of that. Usually with the paper copies, they're just file, but all of the information is just added into the system. So if we need to find something, we can just go in and say, okay, yes, this is what we need. And it's very simple right now, the system that we use. is extremely, extremely simple. So what we're trying to figure out with you guys is basically what you offer and what exactly is, I guess you could say, more robust about your program.
+
+041d938b-1ed3-4d0f-a54e-39b16d0fc5dc
+00:07:45,940 --> 00:08:37,070
+Victor Henrique Aguiar Gutierrez Duarte: Okay, so far we cover recruitment, we find people for you, we have a very nice AI. they have screening people I'm going to show you, but more like in a generic overview here. We cover 360. So imagine that on day zero, you need to request documents. I need to fill out my information. I can do this in a self-service application. So into my mobile phone. If you have a training, you have your trainings recorded, you have your PDFs, etc. You can start putting these courses inside factorial and linking this to the onboarding process. after this if i need to punch in and out with with my mobile phone i can do it if you don't have an internet we have this offline clocking we have geofencing so you do the same thing inside factorial so far right if i need to request my time off
+
+825d7014-28d1-4013-add8-fa8e18bdbde6
+00:08:37,070 --> 00:09:25,900
+Victor Henrique Aguiar Gutierrez Duarte: this uh it's it thinks with the time off with the time tracking so i can request my time off my secret leave attaching documents to you to make this request. Everything is at the same place, okay? If I need to sign any paper, if I need to upload documents, you don't have any limits, so you can sign documents inside Factorial with legal compliance. So documentation, time off, time tracking, everything so far, we cover and recruitment. If you want some engagement surveys, climate surveys, if you want to do a performance appraisal, we does this as well in the same site. And if you have expenses, let's suppose you have a team that travels a lot and need to do this reconciliation, they can upload their expenses as well. So we cover everything. I was trying to understand some gaps in your process that we can cover.
+
+027f8329-f7c9-40a4-bab0-db4b9958b857
+00:09:26,080 --> 00:09:31,300
+Victor Henrique Aguiar Gutierrez Duarte: So from what I said right now, what gets more your attention right now?
+
+4207f0b7-eba3-4e07-ab20-9890d97cc3b4
+00:09:33,510 --> 00:10:32,420
+Carlton C.: um cj what would you say is the of our main focus at this point um for me it would be i guess when it comes to um I guess paying release will be the documentation being left off. Having the process start off from the beginning and just having that organization. Because right now I would say that's a teaser for us is the organization of it. I mean, we have a lot of employees and as you can see, this is our HR team here. So sometimes keeping up with all that paperwork, making sure we're handing out the correct documents and getting everything back can be quite a chase. So having that extra eye and that extra organizational feature will play a big part in our organization. It will free us to do more important work, I would say. That's kind of what stands out to me.
+
+e5c78b9c-c8ef-4be7-9077-526d7e72a296
+00:10:37,849 --> 00:10:42,170
+Carlton C.: one system set of all the file cabinets and everything that integrated.
+
+50eb2e00-bca5-4649-b0cd-fad554d7fb2d
+00:10:44,310 --> 00:10:59,170
+Carlton C.: I understand from what is saying the system that it will prompt for training. It will prompt our employees to do what they got to do with all that's chasing the system. The system will change. Am I saying that right?
+
+53457191-bc2f-4692-9552-ba9d31f72f61
+00:11:01,930 --> 00:11:16,370
+Carlton C.: It's almost like having your outlook, just keep reminding you about stuff, but it's that the system will do that. I've worked up a similar system in the past when I used to work in a different industry, and it was called Workday.
+
+31eea1a1-dbfb-42b4-a221-84d02ef16a23
+00:11:17,190 --> 00:11:17,850
+Victor Henrique Aguiar Gutierrez Duarte: Workday, yeah.
+
+c00d810a-2e10-429b-8ee0-7552b88e055b
+00:11:18,450 --> 00:11:29,330
+Carlton C.: Yeah, so that was a lot of good to that, and I think we will definitely benefit from these features, and I think you guys are familiar with Workday?
+
+f4fe12a3-b207-4f4c-80c3-9df4577d64cc
+00:11:30,060 --> 00:11:54,780
+Victor Henrique Aguiar Gutierrez Duarte: Yeah, yeah, totally. Workday, the difference between us and Workday, Factorial has an AI that is pretty authentic, it's different from Workday. And we are, our UX, our user experience is far easier than Workday, so you don't need extra hours of development, you don't need extra onboarding sessions, you know. We are not treated like an ERP, but we are a workforce management tool.
+
+5c05e32e-84c1-4bea-90af-8ce49b2b5ad0
+00:11:55,160 --> 00:12:00,440
+Carlton C.: Yes, understood. Yes. Rock table was pretty complicated to use. Yeah. Yeah.
+
+5e65a388-0819-4886-aaa8-82b1141bdf75
+00:12:01,400 --> 00:12:04,440
+Victor Henrique Aguiar Gutierrez Duarte: And triple the price, Mr. Corton. And triple the price.
+
+f5309aae-3a67-49c3-b963-f98653c1a92c
+00:12:04,580 --> 00:12:07,520
+Carlton C.: Yeah. Yeah. Yeah,
+
+06763c6b-836d-4c49-ac54-5f1f5c76149a
+00:12:09,760 --> 00:12:11,900
+Carlton C.: they do these little different over there.
+
+149c5459-851b-490a-bf36-f99dada25793
+00:12:12,980 --> 00:12:15,720
+Victor Henrique Aguiar Gutierrez Duarte: So your focus is document management, right?
+
+528f0423-6dbd-4c24-a9b5-a0d175d790d0
+00:12:16,380 --> 00:12:22,120
+Carlton C.: Document management, yes. I think that's our biggest theme. That's our biggest gap right now. You know?
+
+b594b835-2a4c-48be-a0e0-0a3386a6415e
+00:12:24,810 --> 00:12:37,150
+Victor Henrique Aguiar Gutierrez Duarte: Okay. Miss Najee, anything specific that consumes the most? What do you think it would be the most challenging?
+
+858b9efa-8ada-4448-8e87-7224554e96ca
+00:12:38,230 --> 00:12:55,030
+Sekou Charles: Yeah, I would think it's just what CJ related. I think anything outside of that is pretty well managed. It's just, again, document management and things like that. So if we can focus on, I guess, integrating that into a plan, that would be great.
+
+8e60b8f4-ea69-44f5-8e9b-f81343fccf0b
+00:12:56,240 --> 00:13:00,860
+Victor Henrique Aguiar Gutierrez Duarte: Into a plan. Integrating what, Ms. Najee? Everything at the same place or just document?
+
+f33c2498-392b-4912-bc99-90a8b9f73935
+00:13:01,300 --> 00:13:12,680
+Sekou Charles: Just the document management, things like that. Because I think that's more of our main struggle area. But outside of that, I think for the most part, everything is pretty solid.
+
+f7936a26-c251-4b15-8947-5ba7ae8b754c
+00:13:13,600 --> 00:13:27,490
+Victor Henrique Aguiar Gutierrez Duarte: Oh, nice. That's interesting. So your onboarding works good. Your recruitment works good as well. Your performance appraisals, this side of your HR works good as well. Performance appraisals, engagement, surveys.
+
+fd481e59-8a4d-466b-805a-34e8560f144f
+00:13:28,290 --> 00:14:20,460
+Carlton C.: And see, that for me would be where I would want the integration for all of that stuff, even with the appraisals, because we still kind of have to do that manually and it can fall behind if we're not being, if it's not, it's just the organization of all of that right now is all paperwork. To get that integrated into the system will be um would be great and i don't know if because this is all new to me so i'm thinking maybe i know that we do the vacation accruals all of that on tcp right now but i don't know if it would if integrating that with your system Would it make sense? Would it make more sense if we're going to have the documentation side to also connect with that vacation and sickle crew? Because obviously everything will become one big ecosystem, correct?
+
+74cb77a5-4120-4a81-9288-806fa3367b29
+00:14:21,140 --> 00:15:18,900
+Victor Henrique Aguiar Gutierrez Duarte: Correct. Yeah, we could do that. We could do that. Factorial, people use, let's suppose, SAP. That is a very robust ERP. but their UX is not that good. So they use Factorial as the front UX, their own source of truth, and then they integrate with any other platform. We are Microsoft partners. We are Google partners as well. So we have a huge number of integrations. We could definitely do that. I see Factorial as a most simple system for your employees, so everyone will have their own portals where they can see everything. their organization, their performance, they can see everything. And you have reporting that is very important for you, for managers, for the CEO that is with us right now. So reporting is a very strong reflectable. Can you see the screen so far? Can you see? Yeah, let me see. So it's a pretty
+
+e3a3290d-5e6f-46b0-bf87-6da855f3a3aa
+00:15:18,900 --> 00:16:08,980
+Victor Henrique Aguiar Gutierrez Duarte: basic URP. I'm going to do a quick overview from recruitment. I think the goal here is to have everything connected. But Factorial is AI first. So if I need to request a ticket team because my laptop is not working, if I have questions about my benefits, my policies, I don't need to go to HR. Who is my manager? I can do this as an employee. Or please request me a time off from 15 October to 20 October. Factorial can do that with AI. So you no longer need to use as a legacy software. You can use everything with AI. okay now i need a report about time off do i need to create a spreadsheet no there's a time off people currently not working people that are like are late or the work if i have people during my onboarding everything we're gonna see a
+
+8cbc5d02-c14c-4177-a585-483bcc979d62
+00:16:08,980 --> 00:16:14,220
+Victor Henrique Aguiar Gutierrez Duarte: lot of this ai so are you comfortable using ai or how do you see this in the company right now
+
+036efd13-66ca-476a-8f47-7cb08e9588a0
+00:16:15,240 --> 00:16:27,020
+Carlton C.: I'm comfortable using AI. Yeah, I understand fully how to use it as well. So I think that works. But yeah, I wonder how the team feels. That's my take on it.
+
+28399059-3943-4fd8-ab58-0a80fdaf6bb6
+00:16:27,560 --> 00:17:25,618
+Victor Henrique Aguiar Gutierrez Duarte: Interesting. So yeah, we developed our own AI, but we can connect this with code, etc. Any other one. Okay, starting with the basics from the employee side. The first touch with documents, let's talk specifically about documents. On the onboarding process, I can set up. Sorry, let me close this. I can set up a task. Victor, I need your ID. Victor will be able to upload using the mobile application. Okay, so far so good. If I need to send Victor his contract to Signature, I can put another task and put the document. All your document management. will be here under company and what we can do is starting with templates every time you need to hire someone you don't need to create a manual document okay that someone is requesting to request a job letter bring all your templates here in factura can populate this document
+
+d93b9af6-19e6-4a00-a152-1d77380aa525
+00:17:25,618 --> 00:18:23,850
+Victor Henrique Aguiar Gutierrez Duarte: with their information so for instance day day first name last name you can Bring your templates here to save a lot of time sending the same document every month. This is a template document. If you have their payslips, I need to distribute payslips every time. You don't need to do this one by one. You can just use payslips. You can drag and drop your document with 300 pages, 1,000 pages. In fact, you'll understand the first page is for Mr. Carton, second is for Victor, the third one is for NIG. Send documents here in bulk. If you want to track, I send a lot of documents to people, but I want to track where they are. You have a lot of different filters. I want to see, for example, all the documents that were not completed. This is important. Let's apply some filters. I need to
+
+b3e36eeb-ff92-44aa-a07f-44d013ca4927
+00:18:23,850 --> 00:19:11,950
+Victor Henrique Aguiar Gutierrez Duarte: see all the documents that I send regarding Payslips. Let's create another filter, Payslips, time off, etc. You can start. This is your document management system. This is from your site. You can send documents in bulk. You can see all their documents per employee. Their employees, they have their own folders called My Documents. You can create different folders and folders inside folders. Every time someone needs to upload a document, they basically open here and upload files. I'm doing this on the desktop version, guys. but on the mobile phone is the same they have access to their documents they can sign it they can upload as well this is the document management okay a question so far not
+
+02127f23-e42d-4996-a36d-4b58d71c6503
+00:19:11,950 --> 00:19:17,670
+Carlton C.: yet um following along but no not yet looks good yeah looks good
+
+1e1bd017-4a05-42db-b7a6-557f4c83c559
+00:19:17,670 --> 00:19:38,890
+Victor Henrique Aguiar Gutierrez Duarte: okay okay after the document management okay let's let's let's starting uh putting things on place everything you have a time track system but Imagine if I could clock in and out every time using geofencing or using facial recognition, etc. I'm clocking.
+
+879a0a17-0bf4-4afd-836e-520706cf234d
+00:19:41,450 --> 00:20:29,240
+Victor Henrique Aguiar Gutierrez Duarte: But it's time to request my time off. Let's see how many days do I have for vacation. We can acquire everything. You have different policies where it's not a problem, so we can set up your time off here. Let me see if I have some days. Yeah, I have 15 days available. Let's request. Okay. I can request here my evocation. Carton, I need some rest. This will flow to the first manager and then can flow to a second layer of approval. The manager on the other side, he will have his own inbox and he can see everything. I need to approve this time off. Let's see if I have something regarding to this.
+
+af398d90-b068-43b7-80ea-92d5618f8426
+00:20:32,920 --> 00:21:02,610
+Victor Henrique Aguiar Gutierrez Duarte: Let's review it. Factorial understands people that have days to take. If you don't have conflicts with colleagues at the same team, we recommend approval here. But let's suppose you need people on their shifts. If someone is already on leave, you're going to warn the manager. No problem here, I can approve. This will flow to the final spreadsheet that is at time tracking, where you can track over time.
+
+648d973e-0e71-474b-9b45-b9d09b40eff9
+00:21:05,240 --> 00:22:01,920
+Victor Henrique Aguiar Gutierrez Duarte: If you work with our banking as well, if you don't pay overtime, but you accumulate these hours to a necessary time off, you can do this. This is the place where you can see other hours and approve it. If you have an external accountant. Sorry, one question. Do you have external accountant to process your payroll? Yeah. Who process? Yes. Okay. Your external accountant. They don't need to pay. They can have access to a factorial for free and they can extract this information. But a payroll is not just composed by extra hours, neither time off. If you pay commissions, if you pay or you deduct a health care, you have. the compensation cycle here where you can actually starting to accumulate this information. I cannot show you right now. Sorry, guys, this is another demo, but I think this one is filled. Let me see.
+
+8dc82395-806d-4c24-974a-54cb52c98c3e
+00:22:04,040 --> 00:22:57,220
+Victor Henrique Aguiar Gutierrez Duarte: Although we do not process the payroll, we do cover all this information. We can bring base salary, commissions. If you have some extensive plans because of performance appraisal, if they are in a bonus based on performance, we can calculate this as well. You can put here some extensives. You can go through payments and send this. This will be... like it's in a review okay so the managers helped with their commissions etc finance review it and now you can send this to your accountant your content will receive all this information it will be easier to pay you know okay so so far we integrated documentation time off time tracking with your external accountant going further if you want to start putting our performance here in a factorial you just have to tell me in details which framework we use but if you don't have in anyone
+
+720d4b8e-4d5b-4d72-9b73-cf3976262e69
+00:22:57,220 --> 00:23:55,000
+Victor Henrique Aguiar Gutierrez Duarte: factorial has some templates basically what we need for performance appraisal is to be easy to fill your employees they can use the performance appraisals and and answer their performance using the mobile application they don't need to go in your other place okay The managers can do this as well. After performance appraisal, we need some graphs, we need some KPIs, blah, blah, blah, blah, blah. We have a lot of different ones, okay? We have heat maps, et cetera. What I do with my clients, if you want to deep dive on this, Mr., bring your framework to me, and I can put here inside factorial. But we have all the most updated KPIs. reports, blah, blah, blah. On the same place, I think it's interesting because a performance appraisal is composed not just by the performance, but after this, what you need to do to grow. So
+
+65e62fbe-9d49-4815-83d5-2a65e7ec4e20
+00:23:55,000 --> 00:24:50,490
+Victor Henrique Aguiar Gutierrez Duarte: we're going to put here trainings. Victor needs an Excel training, a leadership training, et cetera, et cetera, et cetera. Now we are going to link performance. with trainings. Action items, if you have a same sell 2000 USD. I'm going fast here, guys, but I want you to understand that we cover performance and you're going to bring trainings up to this. This is where manager basically have a conversation during the performance. They agree, disagree, blah, blah, blah. We have the action items and then we can sign this. Both employee manager, they can sign their scope of work together. Let's go for trainings. One question, Mr. Do you have external trainings? Do you have your trainings already recorded? Do you have internal assets? How do you manage trainings?
+
+17ca90ae-6bfb-4546-8182-abd516029696
+00:24:51,450 --> 00:25:34,020
+Carlton C.: All our training is done physically in person. We do have one set of training, which is our initial onboarding training that is mandatory for every employee. It's called RUSO, which is Roving Uniformed Security Officer. And it's pretty much as a case. It's not really a long test. And we do it as an open book test. And that gets sent to them just by email. And they just kind of read the material. do the exam and then send it back to us. Our compliance and training officer, he marks it and it kind of just goes in the file. So it's very manual.
+
+1cbe845f-e886-460b-9901-83652aff556b
+00:25:35,160 --> 00:25:40,940
+Victor Henrique Aguiar Gutierrez Duarte: One question. Just a question. You have materials, right? So it's videos, PDFs?
+
+a1961d27-96eb-4a4a-9495-c7aaba13c349
+00:25:41,660 --> 00:25:43,300
+Carlton C.: No, it's just PDFs.
+
+c80ac232-b7ab-4edb-88e9-59b5064dc014
+00:25:44,160 --> 00:26:36,580
+Victor Henrique Aguiar Gutierrez Duarte: PDFs. Okay. Can you see my screen? This is a training inside of a tutorial. Okay. If you have this PDF... If you have this PDF, and I know this you have, of course, you can upload a factorial and a factorial one, you know, the RAI. RAI is going to help you bringing this PDF to life here. But let's make this better. They can use, this is a SCORM train. You can bring your components here. People can read, you can make it better. People needs to go further down to complete and you have internal quizzes. so okay i have internal quizzes very nice this is not a knowledge test but i can see that i failed right this is a quiz inside but you can set up some knowledge tests so you can follow attendance and you can follow their scores go into your trainings and
+
+2ca57864-b349-424c-a601-51aed74257f5
+00:26:36,580 --> 00:27:09,940
+Victor Henrique Aguiar Gutierrez Duarte: you can see that 100 of everyone that had the most higher note here's not the case of course So in case you want to understand the video notes and attendance, you have all the overviews. As a manager, as a training manager, you can start and start up your trainings here with all your content, right? Quizzes, videos, blah, blah, blah, blah, blah. You can create your training groups. First group, new hires, new onboarding team. You can set up this new training group. You can put people onboarding team, right?
+
+1e7804c3-b6a6-45f9-b5bb-9ad65a14ffd6
+00:27:10,560 --> 00:27:10,800
+Carlton C.: Okay.
+
+f19c3c32-e607-4b56-81e7-18279e2c770f
+00:27:12,460 --> 00:27:43,730
+Victor Henrique Aguiar Gutierrez Duarte: So you can keep track of this. Under participants, you can see if all their new joiners completed the course. You can put extra materials, extra content here. and you can set up your surveys. So Victor, only if people have more than 70% of the progress on the test, they will pass. Instead, they won't pass. So you can create this structure here in San Victorio. So that's how. What do you think?
+
+43206cfa-efa5-46a8-beee-238f4de02ee1
+00:27:44,550 --> 00:28:17,720
+Carlton C.: Yeah, so I have a question on this part. So before the initial test that I just told you about, um that one is pretty much determines whether we hire them or not and if they obviously if they fail it it's a new hire um so how would something like that be navigated will we still add them to the system and they just go down as a new hire and i guess we use that as data but um or how do they get access to something if we're they're not already an employee of ours we have
+
+321c7efd-303b-4142-86bf-0412e11cbd88
+00:28:18,970 --> 00:28:23,770
+Victor Henrique Aguiar Gutierrez Duarte: That's a very interesting question. That's a very interesting question. So you do this test before they enter, right?
+
+7480a4df-8042-48e5-bd51-cb0962f748bc
+00:28:24,390 --> 00:28:24,790
+Carlton C.: Yes.
+
+005b4617-a32e-44b3-9236-bcf38e4e1a40
+00:28:25,890 --> 00:28:26,330
+Victor Henrique Aguiar Gutierrez Duarte: Okay.
+
+fbc9e7ce-3c09-465a-8f50-c5ebffb29e03
+00:28:27,610 --> 00:28:42,950
+Carlton C.: We interview them. Off the interview, you say, yes, we want to hire them. Once we hire them, and usually in the interview, we would know when the next class is, or if we're going to send them the online version.
+
+ce47e18b-bb5b-41b6-bbf1-afb9b1d6aa8b
+00:28:44,070 --> 00:28:45,290
+Victor Henrique Aguiar Gutierrez Duarte: And once
+
+9ea22d0e-a838-4271-8b62-15efeea745fe
+00:28:45,290 --> 00:28:51,340
+Carlton C.: they pass that test, then they're in this they're essentially hired from there i
+
+8973235c-234a-45bf-8d95-17a2dd75746c
+00:28:51,340 --> 00:28:58,020
+Victor Henrique Aguiar Gutierrez Duarte: don't see this as a problem with you know what because how many people do you hire per per month uh
+
+20dc9068-efc5-4e37-aee5-98c2613e9b24
+00:28:58,020 --> 00:29:11,860
+Carlton C.: that's a good question we're in an active hiring um stairs right now so i would say on a normal day even um we're hiring i would say we probably hire maybe two two two per week so i would say maybe eight people per month
+
+b1ac9f0b-4558-4bbe-ba41-b302548edd7d
+00:29:13,320 --> 00:29:31,460
+Victor Henrique Aguiar Gutierrez Duarte: Okay, so I'm going to give you 10 free licenses to use trainings for people because you need to put them inside of Factorio as a paying license to use them. But let's use the trainings as well. You can use Factorio's permission base, so they won't see anything as true trainings.
+
+7b205dbb-48c8-4e69-9c5a-b6187785bee3
+00:29:32,180 --> 00:29:32,620
+Carlton C.: Okay.
+
+4c9f598f-efdf-4aa2-a316-d242a708c239
+00:29:33,700 --> 00:29:37,720
+Victor Henrique Aguiar Gutierrez Duarte: So they will see trainings. How many, please, do you have a question?
+
+8b66f338-8bc6-4bd4-898b-a11b725103af
+00:29:39,440 --> 00:29:40,340
+Carlton C.: Oh, I'm sorry.
+
+f75c8914-5f4c-4e63-b870-94f75a99c113
+00:29:40,980 --> 00:29:42,560
+Victor Henrique Aguiar Gutierrez Duarte: How many employees do you have right now?
+
+e934fccc-f3e4-4181-8409-678c7437c3f9
+00:29:43,220 --> 00:29:43,740
+Carlton C.: Employees?
+
+7c570f21-586e-494d-a752-b4957f63e340
+00:29:44,020 --> 00:29:45,080
+Victor Henrique Aguiar Gutierrez Duarte: Yeah, regular employees.
+
+b76c82b5-2e73-468d-828c-e15fcf77e8bd
+00:29:45,780 --> 00:29:47,540
+Carlton C.: I would say roughly 200.
+
+45af74e1-6fb2-4141-be52-1a262eb48b57
+00:29:48,460 --> 00:30:09,180
+Victor Henrique Aguiar Gutierrez Duarte: 200, yeah. That's a huge crew. Okay, so your 200, they have everything on the platform, but these new joiners, they have a control space with just onboarding and trainees where they can keep track of the onboarding processes and trainees. Oh, they failed. okay, so they're not going to be regular employees. You just kick them off from the platform.
+
+a08fdffb-6420-43be-8d44-ec1dcebcaf25
+00:30:09,840 --> 00:30:34,230
+Carlton C.: All right, great. Sounds good. And let's say I wanted to use that as data for us, just for our organization to say that, okay, it would be nice to see a report as to how many people we hire, how many people pass the exam versus how many people fail the exam. And I would be able to create a report that would help with that. Even if I am kicking them off after?
+
+c48a943d-0674-4190-aacc-c385bae14e86
+00:30:34,930 --> 00:30:59,080
+Victor Henrique Aguiar Gutierrez Duarte: Of course. So use AI. So how many people did I hire this year and how many I fired by reason? Because every time you kick someone from the platform, you can put a reason. So yeah, fit in the training.
+
+21deb998-04e9-4b69-8303-ce19d3786d27
+00:30:59,820 --> 00:31:01,220
+Carlton C.: Fit in the training. Oh, got you. Okay.
+
+b2c24b64-b16b-41ee-811a-f6c79121d5be
+00:31:01,740 --> 00:31:02,060
+Victor Henrique Aguiar Gutierrez Duarte: Thank you.
+
+4fd4297b-d572-4f18-84d0-a3deef350a4e
+00:31:04,080 --> 00:31:40,350
+Sekou Charles: I do have a quick question in regards to performance management. So like CJ said, we have around 200 employees. And this is going to be, if we decide to go with this platform, the employees are going to be using it as well as management. what i need to know is because we have some employees that learn a little bit differently um what training modules do you have where they can learn the system easily like is this something that they can learn within a day within two days or is this something where you know we need to bring you on so that our staff know how to use this system we
+
+b1e7c81c-5d81-4e07-b455-5eb3c9eb0dcf
+00:31:40,350 --> 00:32:01,820
+Victor Henrique Aguiar Gutierrez Duarte: usually bring the managers to our morning sessions to spread the word right they will be heavily users of the factorial And we have manuals, a PDF manual for new joiners, but the platform will be 100% set up to them. They just have to click a button to clock in, click two buttons to request time off. Yeah, they need to learn, but it's not hard, definitely.
+
+0ee67d8b-13a7-4e92-870b-4dcaeb57a765
+00:32:02,420 --> 00:32:03,160
+Sekou Charles: Okay, all right.
+
+bb8fcc87-eb2b-4d7f-9795-1d54c4cb07c6
+00:32:03,840 --> 00:32:29,280
+Carlton C.: To piggyback off of your question, Najeeb. Would it be possible to, it would make sense for us to have a super user in our organization because we are hiring so often and someone's also going to need that tutorial. Would that make sense to actually have a super user like Ms. Simons, for example, can be the guru of the hill and she trains them? Is that something that makes sense to you guys?
+
+d87f50ae-9139-4770-8f87-cc6ce65cfa14
+00:32:31,560 --> 00:32:33,200
+Victor Henrique Aguiar Gutierrez Duarte: To me, it's a question for me, sir?
+
+a60624fa-c4a4-4c54-b7cc-ec3874af08f8
+00:32:33,920 --> 00:32:34,140
+Carlton C.: Yes.
+
+2ca05ded-438e-4204-b364-adb937319151
+00:32:34,580 --> 00:33:29,480
+Victor Henrique Aguiar Gutierrez Duarte: Yes, of course, because factory is permission based. So the HR, the CEOs, the directors, they're going to have probably all the permissions here to create positions, to do the management stuff here. At the normal police, they have regular access, so they won't be able to create positions or to create performance operations just to reply them. You're going to be all heavy users and we don't, it's not, it's not. different on price it's all it's the same price okay okay all right yeah um i'm going with my questions and shannon anything or nagy um no i'm good so far okay at the moment Sir, your question here, that table about reason and people. Homemade, redundant, and a Virginia restriction. Two people. So, okay, I need a pie chart. I need a bar chart. I need a pie chart and it's going to bring a pie chart
+
+e704105b-8e20-4ba7-98f6-bafa01e8a618
+00:33:29,480 --> 00:33:30,540
+Victor Henrique Aguiar Gutierrez Duarte: to you. So, yeah.
+
+ebbe155c-b4f0-45e9-810b-5101323a1ea2
+00:33:32,620 --> 00:34:31,889
+Victor Henrique Aguiar Gutierrez Duarte: This is very easy under report. It is not just for that. I'm not sure if you have time to use a sandbox, but we love our almost clients that they use our sandbox. You can actually use Vectorial before purchasing, before buying. If you want it, I can share with all your team a sandbox populated with everything. I think this is very good. when we're talking about systems, that you actually put your hands on it. Nice. We spoke about a lot of different things. I just want to share with you guys something very important that is where we keep all the information. If you click in a specific employee, you can see their status, if they're working or not, their previous performance, their trainings, if they have some ongoing trainings, if they have tasks, action plans. tasks or onboarding tasks if they have expenses for this
+
+386c98eb-9ff4-4cd6-b779-2720f62e68f8
+00:34:31,889 --> 00:35:33,970
+Victor Henrique Aguiar Gutierrez Duarte: month and if they have laptops if they have a a headset etc etc you can see how much they earn of course this is just a simple information about agreements we can see for them on agreements so yeah just to have a more like quick overview on the work details the manager, legal entity, call center, workplace, time tracking policy, call center, custom fields. Too short size, if they have some allergy to any food, if they have children, you can put as many information that you want here. Personal details, so first name, last name, preferred name, documentation, address, emergency content. Agreements, so everything that they that they earn, their base salary, if it's an hourly rate, monthly rate, yearly rate, if we pay commissions, if they have some static information here, you can put this information here. If you want to promote someone and flow this
+
+89d85f38-91df-42b9-a74b-73386a1bdcfc
+00:35:33,970 --> 00:36:07,960
+Victor Henrique Aguiar Gutierrez Duarte: information to your ERP or to your accountant, okay, we can do that. So you just promote people here, we can change all their contract information. And this information will flow to the accountant, right? This is important. So I'm going to raise the salary. Let's pay more. Let's put an additional compensation here. The payroll concept would be incentives. It's a fix in the mouth or not. We can promote this person. Let's promote Alice. And then you have all the legacy information about the contracts here.
+
+a3c1f300-2f6e-42da-8a9e-3f4178307464
+00:36:11,340 --> 00:37:11,660
+Victor Henrique Aguiar Gutierrez Duarte: Documentation, as I said to you, if you want to enter, the managers can see the documents. Of course, I cannot see my period payslip. Some folders, they will be just visible to Alice. Even the manager cannot see the payslip sometimes, but other documents they can see. Time planning, time off, everything that I mentioned before, it's concentrated on Alice Secure, or the performance if I want to see further. Let's see, we have an AI that is always working. We have an AI here under performance to kind of say to the manager how Alice stands comparing to her teammates, alignments, strengths, everything to prove. This is the performance appraisal. So this is how Factorio, in my view, brings everything in the same place. So far, I think we can get rid of the time tracking system, the time off system, the document management system. How do you
+
+54a9ede8-946b-4109-9743-2a5d3a603836
+00:37:11,660 --> 00:37:13,140
+Victor Henrique Aguiar Gutierrez Duarte: feel, guys, about this?
+
+dde33f6b-456c-4af8-bbb2-2c215ff1ac20
+00:37:14,220 --> 00:37:22,280
+Carlton C.: Yeah, I mean, I will have been an advocate for one hand for everything. I do like the integration.
+
+b278c1af-c61e-4ff8-abb8-f350a61b3981
+00:37:25,680 --> 00:37:43,760
+Carlton C.: Yeah, I'm enjoying it. Like I said, I've had some experience with a system like this while working for the company, working for a different company. And being an employee and using this system was good for keeping me up with my trainings. So I think this is great for our organization. It's a good picture.
+
+5501a9f8-c68c-4d29-b0e5-f0c987b253aa
+00:37:46,960 --> 00:37:50,940
+Victor Henrique Aguiar Gutierrez Duarte: Najee, how do you feel you do all the paperwork?
+
+b7688179-9daa-4f45-90c6-244cfef784a7
+00:37:51,640 --> 00:38:26,160
+Sekou Charles: Yeah, I think it's great from a management level. I am still a little bit concerned from an employee level because we understand our employees a little bit better. So I think it may be a little complicated. in the beginning. So I think that's something we would have to need to discuss offline and then get back to you with those additional questions. But I think, again, from a management level, I think it's great. There are some little reservations that I do have, but overall, I think that's something that we could actually really need at this point.
+
+40daed0f-4c0d-40cc-aa9f-bc25eab8d015
+00:38:26,740 --> 00:38:39,370
+Carlton C.: Yeah, you'll benefit off it. And what energy means about our employees, we have... We're in security, so we have a lot of older generational people who is not too tax-heavy.
+
+bdb8ccf3-b2d4-457b-861a-23171b6727d7
+00:38:41,490 --> 00:39:31,800
+Carlton C.: I'm not too sure how they would make out, because I don't really deal with them personally when it comes to the TCP app, so I'm not too sure how they make out. It seems like they might have it. because it's very, very simple to use. So I guess it would all ride on how simple you guys app is, because obviously this is online, so this is a little different. So I'm wondering how user-friendly is the app. So we'll have to look at all of that and see if it will make sense. Like you said, it's great for organizational, for us in the office management. I think we're ready for a move like this. and it will allow us to put more value into higher task work, and as well as just give us more bandwidth, because we do spend a lot of time on the
+
+be753022-c806-45ef-9273-48cdb7695314
+00:39:31,800 --> 00:39:35,840
+Carlton C.: little processes, if that makes any sense.
+
+43f82870-cd0b-46dc-865a-4e42c6437f1c
+00:39:36,510 --> 00:40:06,200
+Victor Henrique Aguiar Gutierrez Duarte: total sense and actually uh it's just because i cannot share my screen using teams uh i would love to share you the application it's so it's very very easy mainly by any chance miley can you share your screen using your smartphone using tutorial i'm sure if you can have because it's very easy it can take us like five minutes i cannot do this with teams but I mean, if you have a demo of
+
+71b7339e-09ce-4c34-9e2c-285587f80dbf
+00:40:06,200 --> 00:40:09,760
+Carlton C.: something, you can send us if you have anything like that. That would be good to see.
+
+f603c976-af2e-423c-8eaa-1867c6874346
+00:40:10,400 --> 00:40:11,360
+Victor Henrique Aguiar Gutierrez Duarte: What, Kurt? I'm sorry?
+
+bbdc2467-94db-4fd3-ab50-125f8183c943
+00:40:11,900 --> 00:40:39,260
+Carlton C.: If you have a demo that you can send us, I mean, I could watch that offline. Okay. Watch it together. We can actually show our operations team as well, who usually they will interact with the employees on a day-to-day more than us. Obviously, we're to hire and do all that stuff, but operations team is really who uses the TCP. more than us. So they will be able to do more of a comparison and let us know what the value will be there.
+
+9e3edffa-d617-4b1b-b78b-544384dc27ea
+00:40:39,760 --> 00:41:04,780
+Victor Henrique Aguiar Gutierrez Duarte: Makes total sense. Okay, let's share this. I'm sharing this by email with you, some videos, some short videos, plus the handbook for employees, okay? So they can see. Let's use this remaining 12, 20 minutes, guys, if we all agree on this, to understand the next steps here. So we're going to share. this documentation with you, how long do you need to actually give us some feedback on this?
+
+ea490888-d3e9-4a5e-a6aa-cf79b614e3a6
+00:41:08,670 --> 00:41:34,270
+Carlton C.: We are pretty busy right now. I know, HR. Yeah, that's a hard one. But I guess if you at least give us, I mean, right now I'm just trying to control expectations here. I would say give us about two weeks to kind of deliberate and talk to all our teams. And we could definitely put in, we could even put something in the calendar now as an update, to update, so we can update you on that.
+
+fc10bf92-b3fc-48cd-900f-1fcb158efe7c
+00:41:34,470 --> 00:41:35,510
+Victor Henrique Aguiar Gutierrez Duarte: Could be, could be good.
+
+e26cebc3-a772-4084-8458-40cd89091fa0
+00:41:35,990 --> 00:41:41,590
+Carlton C.: Yeah, so let me know what the next two weeks in two weeks looks like from you two Mondays from now.
+
+12c9fb97-d5fd-41d2-a3a7-c0a7482e29d4
+00:41:42,500 --> 00:41:46,100
+Victor Henrique Aguiar Gutierrez Duarte: So, for me, it works perfect at the same time, if it makes sense here.
+
+4aa3c7ad-1da6-41d5-aea6-f76f57f5ecad
+00:41:46,780 --> 00:41:49,680
+Carlton C.: Yeah, I mean, I think my calendar is free. Let me just pull out my calendar.
+
+e5e96b4b-341f-4f5d-97d9-57f007d7af40
+00:41:50,380 --> 00:42:07,500
+Victor Henrique Aguiar Gutierrez Duarte: Okay. I'm going to put it here. Amazing. And let's suppose, sir, that everything runs smoothly. You like the platform, everyone feels comfortable using it. When do you plan to take a step forward with, like, starting with the project, like, starting to put things in place?
+
+bcae401c-858a-4ac7-8af1-dc77134d2385
+00:42:08,950 --> 00:42:15,850
+Carlton C.: I would say we can meet November 9th. That looks like a better day for me. That's two, or two, three weeks from now. Two, three Mondays, yeah.
+
+0ef38ec1-5592-4603-803a-fb9c9c48c13d
+00:42:16,830 --> 00:42:17,390
+Victor Henrique Aguiar Gutierrez Duarte: Three Mondays.
+
+1adf48a5-7c46-4e4b-b41e-0068fade5bc8
+00:42:17,830 --> 00:42:19,170
+Carlton C.: So November 9th, yeah.
+
+73504158-c826-4528-8c38-482d6b36945c
+00:42:20,150 --> 00:42:26,290
+Victor Henrique Aguiar Gutierrez Duarte: Okay. And if everything runs good under November, it's a thing that we can close in November?
+
+e57940b4-fc7b-4878-9b4d-de8666dc4fb9
+00:42:29,319 --> 00:42:34,080
+Carlton C.: I don't know that. I couldn't tell you that yet. We still have the CFO to get through, right?
+
+fb7b53db-c587-4581-9a98-193ff99952ab
+00:42:34,840 --> 00:42:36,440
+Victor Henrique Aguiar Gutierrez Duarte: Yeah, I know this.
+
+27f7d3e1-d8a9-49b2-b93d-7e817d15d149
+00:42:36,760 --> 00:42:51,040
+Carlton C.: Don't worry. Yeah. This is all new to us. We haven't even deliberated before we had the meeting. I think by November 9th, we'll be able to tell you where we stand and what decision we came up with.
+
+ae039186-a6ca-49f9-bda8-13a48d315009
+00:42:51,500 --> 00:42:53,520
+Victor Henrique Aguiar Gutierrez Duarte: Amazing. I'm going to do my homework.
+
+a67ec22d-50c6-438d-8d0e-8f293759cc56
+00:42:54,360 --> 00:43:11,560
+Carlton C.: And if we do decide anything before that date, we will definitely contact you. If you have any questions, anything like that, which I'm pretty sure we will, then we'll reach out before that date. But right now, let's just put a solid date in. So at least we know that that's when we're going to chat.
+
+1d8683cb-fce0-44a4-b6f0-d929799e7331
+00:43:12,480 --> 00:43:55,150
+Victor Henrique Aguiar Gutierrez Duarte: Okay. Okay. So we're going to do our homework. And we do work with companies with low-tech friendliness like farms and et cetera. And don't worry about this. uh people can actually use factorial uh there is a client that we have under ecuador that has 2 000 people under a farm and they use document management management there so yeah you're gonna see that is far easier than workday we love uh work with companies secure companies we have clients in bermuda caribbean united states more than 12 000 clients over the world i'm pretty sure you can do this together okay i'm gonna make this easier more user that I can with the videos, etc., and it will be available for any kind of questions. Let's do this together.
+
+4ea93f97-41dd-4185-9623-5b1a572513b7
+00:43:55,990 --> 00:44:02,150
+Carlton C.: Thanks. Sounds good. Thank you for your time. I guess you're going to put the calendar in by the end, Victor?
+
+494b50dc-e94c-4201-9db3-dcc826d61063
+00:44:03,050 --> 00:44:04,950
+Victor Henrique Aguiar Gutierrez Duarte: Yeah, Amelia is going to help me with that.
+
+babc99fa-f38e-49bf-b88d-a8fc8d76ff03
+00:44:05,550 --> 00:44:07,530
+Sekou Charles: I'm going to send that off to you guys shortly.
+
+5e039d79-dd39-4eaf-a480-81ed59616250
+00:44:08,450 --> 00:44:19,340
+Carlton C.: Perfect. We look forward to that and send us all the information we can so that we can deliberate with our team. and um at least come back with a with a solid answer for you guys that's
+
+fe20a326-5ff4-478c-9d2d-96428809320e
+00:44:19,340 --> 00:44:25,540
+Victor Henrique Aguiar Gutierrez Duarte: amazing thank you so much for your time carton china energy very well appreciated thank
+
+b6aa85e1-7b5c-456e-a997-032d6e84b9c1
+00:44:25,540 --> 00:44:26,900
+Carlton C.: you very much thank
+
+d97d2268-d4fc-4401-9e23-843bb0c917d7
+00:44:26,900 --> 00:44:28,940
+Sekou Charles: you thank you so much thank you have a good day
+
+0dbcdb35-c4cf-4f94-823b-42754d23b358
+00:44:28,940 --> 00:44:30,780
+Victor Henrique Aguiar Gutierrez Duarte: you guys take
+
+a249d8e4-71d2-4a85-91a8-382cb0427800
+00:44:30,780 --> 00:44:32,300
+Sekou Charles: care bye

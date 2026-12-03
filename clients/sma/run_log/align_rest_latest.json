@@ -1,0 +1,546 @@
+{
+  "started_at": "2026-10-09T11:02:09.083512+00:00",
+  "mode": "apply",
+  "actions": [
+    {
+      "action": "employees_moved_to_kingston",
+      "detail": {
+        "count": 37,
+        "active": 49
+      }
+    },
+    {
+      "action": "team_memberships",
+      "detail": {
+        "created": 49,
+        "removed_from_old_teams": 59,
+        "leads": 5
+      }
+    },
+    {
+      "action": "teams_archived",
+      "detail": 16
+    },
+    {
+      "action": "locations_archived",
+      "detail": 4
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "Ad- HR Officer_2026.pdf",
+        "id": "18247511"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "Final Management  Supervisory Appraisal.pdf",
+        "id": "18247512"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "Final Non Technical clerical administrative.pdf",
+        "id": "18247513"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "Final Technical Appraisal.pdf",
+        "id": "18247514"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "Job Letter Template.pdf",
+        "id": "18247515"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "Orientation Programme .pdf",
+        "id": "18247516"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "SMA APPLICATION FORM (2015) (2).pdf",
+        "id": "18247517"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "SMA HR Policies & Procedures  (2020).pdf",
+        "id": "18247518"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "SMA LEAVE FORM_(Revised August 2024).pdf",
+        "id": "18247519"
+      }
+    },
+    {
+      "action": "uploaded_document",
+      "detail": {
+        "file": "Vacancy Announcements_August_2026.pdf",
+        "id": "18247520"
+      }
+    },
+    {
+      "action": "documents_uploaded",
+      "detail": 10
+    },
+    {
+      "action": "legal_entities_not_changed",
+      "detail": "France, Barcelona e Valencia ficam. Mudar a legal entity do contrato costuma ser bloqueado pela API."
+    },
+    {
+      "action": "names_not_changed",
+      "detail": "Os nomes de demonstracao ficam. Os PDFs nao trazem a lista de colaboradores."
+    }
+  ],
+  "errors": [
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19472873",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463614",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463613",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463611",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463610",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463609",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463615",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463559",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463548",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463539",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463541",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463545",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463518",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463575",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463574",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463586",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463554",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463521",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463652",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463552",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463544",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463543",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463585",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463553",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463520",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463561",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463555",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463558",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463516",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463560",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463556",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463540",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463538",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463537",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463526",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463524",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463527",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463525",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463523",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463514",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463509",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463508",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463507",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463503",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463502",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463512",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463455",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463453",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463454",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463511",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463456",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463522",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463542",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    },
+    {
+      "action": "remove_membership_failed",
+      "detail": {
+        "id": "19463515",
+        "status": 400,
+        "body": "{'errors': [{'error': 'Invalid parameters'}]}"
+      }
+    }
+  ],
+  "finished_at": "2026-10-09T11:03:27.382500+00:00"
+}

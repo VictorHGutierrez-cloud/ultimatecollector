@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-10-04T20:18:24.371660+00:00",
+  "mode": "apply",
+  "company_id": 202659,
+  "ui_email": "hellen@demo8ff4d231.com",
+  "note": "UI company may differ from API-key company 203284",
+  "created": [
+    {
+      "key": "bank_financial",
+      "id": "3365150",
+      "title": "[Bank / Financial] Sustain effective financial performance 2026",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_deposits",
+      "id": "3365151",
+      "title": "[Bank / Financial] Grow deposits 2026",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_stakeholder",
+      "id": "3365153",
+      "title": "[Bank / Customer] Stakeholder satisfaction 2026",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_ops",
+      "id": "3365155",
+      "title": "[Bank / Internal] Operational excellence, compliance and risk 2026",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_culture",
+      "id": "3365157",
+      "title": "[Bank / Learning] High-performance culture and values 2026",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "hcd_stakeholder",
+      "id": "3365158",
+      "title": "[HCD / Customer] HCD stakeholder satisfaction at 90%",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "hcd_retention",
+      "id": "3365159",
+      "title": "[HCD / Internal] Staff retention at 90%",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "hcd_welfare",
+      "id": "3365160",
+      "title": "[HCD / Learning] Staff welfare programme",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "hcd_cascade_bsc",
+      "id": "3365161",
+      "title": "[HCD / Learning] Cascade BSC scorecards across business units",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "nqabile_cost",
+      "id": "3365162",
+      "title": "[Individual / Financial] Reduce admin cost by 10%",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "nqabile_facilities",
+      "id": "3365163",
+      "title": "[Individual / Customer] Facilities milestones (LBC / CCBC / CDH House)",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "nqabile_compliance",
+      "id": "3365164",
+      "title": "[Individual / Internal] Regulatory, insurance and audit readiness 100%",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "nqabile_suppliers",
+      "id": "3365165",
+      "title": "[Individual / Internal] Supplier prequalification list renewal",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "nqabile_appraisals",
+      "id": "3365166",
+      "title": "[Individual / Learning] Appraisals on time (self + reportees) 100%",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "nqabile_leadership",
+      "id": "3365167",
+      "title": "[Individual / Learning] Leadership training and job evaluation support",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "kondwani_deposits",
+      "id": "3365168",
+      "title": "[Individual / Financial] Deposit and NPAT contribution (Finance)",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "yamikani_welfare",
+      "id": "3365169",
+      "title": "[Individual / Learning] Deliver staff welfare activities",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "yamikani_appraisal_admin",
+      "id": "3365170",
+      "title": "[Individual / Learning] Appraisal admin support 100%",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "yamikani_compliance",
+      "id": "3365171",
+      "title": "[Individual / Internal] Compliance checklist support 100%",
+      "peopleGroupDefinition": {
+        "companyId": "202659"
+      }
+    }
+  ],
+  "errors": [],
+  "people": {},
+  "teams": {
+    "sng people & culture": "2173970",
+    "sng advisory": "2173969",
+    "sng tax services": "2173968",
+    "sng general assurance": "2173967",
+    "sng executive leadership": "2173966"
+  }
+}

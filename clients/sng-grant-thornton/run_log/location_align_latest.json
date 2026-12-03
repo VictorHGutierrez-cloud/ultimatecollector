@@ -1,0 +1,228 @@
+{
+  "results": [
+    {
+      "name": "Agnes Dire",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Neridha Moodley",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Aaron Mthimunye",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Alex Philippou",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Oupa Mbokodo",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Khanyisa Cingo-Ngandu",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Thabo Molefe",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Lerato Dlamini",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Sipho Nkosi",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Fatima Hendricks",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Nomsa Khumalo",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Johan van der Berg",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Precious Mabena",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Mandla Zulu",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Ayanda Mthembu",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    },
+    {
+      "name": "Kabelo Motsepe",
+      "location_status": 200,
+      "location_ok": true,
+      "legal_ok": false,
+      "legal_body": {
+        "errors": {
+          "messages": [
+            "This employee's legal entity can only be changed through the contract legal entity change flow"
+          ]
+        }
+      },
+      "location_body": null
+    }
+  ]
+}

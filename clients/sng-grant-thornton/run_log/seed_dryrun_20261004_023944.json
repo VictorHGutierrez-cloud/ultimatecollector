@@ -1,0 +1,730 @@
+{
+  "started_at": "2026-10-04T02:39:43.196173+00:00",
+  "mode": "dry-run",
+  "company_id": "202659",
+  "actions": [
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "midrand",
+        "reuse": true,
+        "name": "SNG Midrand National HQ",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "Midrand",
+        "state": "Gauteng",
+        "postal_code": "1685",
+        "address_line_one": "152 14th Road, Noordwyk, Midrand",
+        "phone_number": "+27115438000",
+        "main": true,
+        "latitude": -25.9992,
+        "longitude": 28.1265
+      }
+    },
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "cape_town",
+        "reuse": true,
+        "name": "SNG Cape Town",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "Cape Town",
+        "state": "Western Cape",
+        "postal_code": "8001",
+        "address_line_one": "Cape Town CBD, Western Cape",
+        "phone_number": "+27214030000",
+        "main": false,
+        "latitude": -33.9249,
+        "longitude": 18.4241
+      }
+    },
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "durban",
+        "reuse": true,
+        "name": "SNG Durban",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "Durban",
+        "state": "KwaZulu-Natal",
+        "postal_code": "4001",
+        "address_line_one": "Durban CBD, KwaZulu-Natal",
+        "phone_number": "+27313040000",
+        "main": false,
+        "latitude": -29.8587,
+        "longitude": 31.0218
+      }
+    },
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "bloemfontein",
+        "reuse": true,
+        "name": "SNG Bloemfontein",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "Bloemfontein",
+        "state": "Free State",
+        "postal_code": "9301",
+        "address_line_one": "Bloemfontein, Free State",
+        "phone_number": "+27514010000",
+        "main": false,
+        "latitude": -29.0852,
+        "longitude": 26.1596
+      }
+    },
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "east_london",
+        "reuse": true,
+        "name": "SNG East London",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "East London",
+        "state": "Eastern Cape",
+        "postal_code": "5201",
+        "address_line_one": "East London, Eastern Cape",
+        "phone_number": "+27437000000",
+        "main": false,
+        "latitude": -33.0153,
+        "longitude": 27.9116
+      }
+    },
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "polokwane",
+        "reuse": false,
+        "name": "SNG Polokwane",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "Polokwane",
+        "state": "Limpopo",
+        "postal_code": "0700",
+        "address_line_one": "Polokwane, Limpopo",
+        "phone_number": "+27152910000",
+        "main": false,
+        "latitude": -23.9045,
+        "longitude": 29.4688
+      }
+    },
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "rustenburg",
+        "reuse": false,
+        "name": "SNG Rustenburg",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "Rustenburg",
+        "state": "North West",
+        "postal_code": "0299",
+        "address_line_one": "Rustenburg, North West",
+        "phone_number": "+27145900000",
+        "main": false,
+        "latitude": -25.6544,
+        "longitude": 27.24
+      }
+    },
+    {
+      "action": "dry_upsert_location",
+      "detail": {
+        "key": "thohoyandou",
+        "reuse": false,
+        "name": "SNG Thohoyandou",
+        "country": "za",
+        "timezone": "Africa/Johannesburg",
+        "company_id": "202659",
+        "city": "Thohoyandou",
+        "state": "Limpopo",
+        "postal_code": "0950",
+        "address_line_one": "Thohoyandou, Limpopo",
+        "phone_number": "+27159620000",
+        "main": false,
+        "latitude": -22.9456,
+        "longitude": 30.485
+      }
+    },
+    {
+      "action": "dry_upsert_legal_entity",
+      "detail": {
+        "key": "inc",
+        "reuse": true,
+        "company_id": "202659",
+        "country": "za",
+        "legal_name": "SNG Grant Thornton Inc.",
+        "currency": "ZAR",
+        "city": "Midrand",
+        "state": "Gauteng",
+        "postal_code": "1685",
+        "address_line_1": "152 14th Road, Noordwyk, Midrand",
+        "tin": "SNG-ZA-INC-001"
+      }
+    },
+    {
+      "action": "dry_upsert_legal_entity",
+      "detail": {
+        "key": "advisory",
+        "reuse": true,
+        "company_id": "202659",
+        "country": "za",
+        "legal_name": "SNG Grant Thornton Advisory",
+        "currency": "ZAR",
+        "city": "Midrand",
+        "state": "Gauteng",
+        "postal_code": "1685",
+        "address_line_1": "152 14th Road, Noordwyk, Midrand",
+        "tin": "SNG-ZA-ADV-002"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Hellen Howard",
+        "id": "6981605",
+        "first_name": "Agnes",
+        "last_name": "Dire"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Maria Lopez",
+        "id": "6986098",
+        "first_name": "Neridha",
+        "last_name": "Moodley"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Adan Garcia",
+        "id": "6986097",
+        "first_name": "Aaron",
+        "last_name": "Mthimunye"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Rhys Rowntree",
+        "id": "6981912",
+        "first_name": "Alex",
+        "last_name": "Philippou"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Liam Lockhart",
+        "id": "6981910",
+        "first_name": "Oupa",
+        "last_name": "Mbokodo"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Priya Patel",
+        "id": "6981908",
+        "first_name": "Khanyisa",
+        "last_name": "Cingo-Ngandu"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Dermot Doyle",
+        "id": "6981906",
+        "first_name": "Thabo",
+        "last_name": "Molefe"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Gemma Grant",
+        "id": "6981904",
+        "first_name": "Lerato",
+        "last_name": "Dlamini"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Warren Whitfield",
+        "id": "6981903",
+        "first_name": "Sipho",
+        "last_name": "Nkosi"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Marla Mercer",
+        "id": "6981860",
+        "first_name": "Fatima",
+        "last_name": "Hendricks"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Jessica Rivera",
+        "id": "6981787",
+        "first_name": "Nomsa",
+        "last_name": "Khumalo"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "David Thompson",
+        "id": "6981781",
+        "first_name": "Johan",
+        "last_name": "van der Berg"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Ashley Nguyen",
+        "id": "6981776",
+        "first_name": "Precious",
+        "last_name": "Mabena"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Michael Carter",
+        "id": "6981770",
+        "first_name": "Mandla",
+        "last_name": "Zulu"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Samuel Stone",
+        "id": "6981762",
+        "first_name": "Ayanda",
+        "last_name": "Mthembu"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Stephanie Sullivan",
+        "id": "6981759",
+        "first_name": "Kabelo",
+        "last_name": "Motsepe"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "SNG Executive Leadership",
+        "description": "SNG Grant Thornton service line (executive)"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "SNG General Assurance",
+        "description": "SNG Grant Thornton service line (assurance)"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "SNG Tax Services",
+        "description": "SNG Grant Thornton service line (tax)"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "SNG Advisory",
+        "description": "SNG Grant Thornton service line (advisory)"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "SNG People & Culture",
+        "description": "SNG Grant Thornton service line (people)"
+      }
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Agnes Dire"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Neridha Moodley"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Aaron Mthimunye"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Alex Philippou"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Oupa Mbokodo"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Khanyisa Cingo-Ngandu"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Thabo Molefe"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Lerato Dlamini"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Sipho Nkosi"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Fatima Hendricks"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Nomsa Khumalo"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Johan van der Berg"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Precious Mabena"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Mandla Zulu"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Ayanda Mthembu"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Kabelo Motsepe"
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Agnes Dire",
+        "id": "6981605",
+        "manager_id": null
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Neridha Moodley",
+        "id": "6986098",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Aaron Mthimunye",
+        "id": "6986097",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Alex Philippou",
+        "id": "6981912",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Oupa Mbokodo",
+        "id": "6981910",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Khanyisa Cingo-Ngandu",
+        "id": "6981908",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Thabo Molefe",
+        "id": "6981906",
+        "manager_id": "6986097"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Lerato Dlamini",
+        "id": "6981904",
+        "manager_id": "6981906"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Sipho Nkosi",
+        "id": "6981903",
+        "manager_id": "6981908"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Fatima Hendricks",
+        "id": "6981860",
+        "manager_id": "6986098"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Nomsa Khumalo",
+        "id": "6981787",
+        "manager_id": "6986097"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Johan van der Berg",
+        "id": "6981781",
+        "manager_id": "6981910"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Precious Mabena",
+        "id": "6981776",
+        "manager_id": "6981787"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Mandla Zulu",
+        "id": "6981770",
+        "manager_id": "6981906"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Ayanda Mthembu",
+        "id": "6981762",
+        "manager_id": "6986098"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Kabelo Motsepe",
+        "id": "6981759",
+        "manager_id": "6981912"
+      }
+    },
+    {
+      "action": "post_group_exists",
+      "detail": {
+        "id": "443850",
+        "title": "Company announcements"
+      }
+    },
+    {
+      "action": "dry_create_post",
+      "detail": {
+        "title": "Welcome — Ubuntu Bethu on Factorial",
+        "description": "People & Culture: Factorial is our shared home for people data, leave, learning and culture. Ubuntu Bethu — Our Humanity — starts with one place every SNG professional can trust.",
+        "post_group_id": "443850",
+        "allow_comments_and_reactions": true,
+        "cover_image": "C:\\Users\\victo\\Documents\\Projetos Random\\Ultimate_Collector_Limpo\\clients\\sng-grant-thornton\\sng-grant-thorntonasset\\announcements\\01_ubuntu_bethu.jpg"
+      }
+    },
+    {
+      "action": "dry_create_post",
+      "detail": {
+        "title": "Discover Your Purple — graduate intake 2026",
+        "description": "Purpose. Uniqueness. Reach. Potential. Legacy. Edge. Our graduate campaign is live — first-year SAICA trainees, explore your Purple journey with articles, mentorship and campus activations.",
+        "post_group_id": "443850",
+        "allow_comments_and_reactions": true,
+        "cover_image": "C:\\Users\\victo\\Documents\\Projetos Random\\Ultimate_Collector_Limpo\\clients\\sng-grant-thornton\\sng-grant-thorntonasset\\announcements\\02_discover_your_purple.jpg"
+      }
+    },
+    {
+      "action": "dry_create_post",
+      "detail": {
+        "title": "CARE values in action",
+        "description": "Collaboration, Agility, Respect and Excellence guide how we serve clients and each other. Recognise a colleague who lived CARE this week — start in Factorial.",
+        "post_group_id": "443850",
+        "allow_comments_and_reactions": true,
+        "cover_image": "C:\\Users\\victo\\Documents\\Projetos Random\\Ultimate_Collector_Limpo\\clients\\sng-grant-thornton\\sng-grant-thorntonasset\\announcements\\03_care_values.jpg"
+      }
+    },
+    {
+      "action": "dry_create_post",
+      "detail": {
+        "title": "Agnes Dire — CEO from 1 July 2026",
+        "description": "Please join us in welcoming Agnes Dire as Chief Executive Officer. Agnes leads EXCO strategy, partner promotions and enterprise-wide people decisions from Midrand National HQ.",
+        "post_group_id": "443850",
+        "allow_comments_and_reactions": true,
+        "cover_image": "C:\\Users\\victo\\Documents\\Projetos Random\\Ultimate_Collector_Limpo\\clients\\sng-grant-thornton\\sng-grant-thorntonasset\\announcements\\04_agnes_dire_ceo.jpg"
+      }
+    },
+    {
+      "action": "dry_create_post",
+      "detail": {
+        "title": "Level 1 B-BBEE — People & Culture pulse",
+        "description": "We remain a Level 1 B-BBEE contributor. This month's eNPS pulse and Well-being Hub reminders are open — your voice shapes retention, equity reporting and Skills Development planning.",
+        "post_group_id": "443850",
+        "allow_comments_and_reactions": true,
+        "cover_image": "C:\\Users\\victo\\Documents\\Projetos Random\\Ultimate_Collector_Limpo\\clients\\sng-grant-thornton\\sng-grant-thorntonasset\\announcements\\05_bbbee_pulse.jpg"
+      }
+    }
+  ],
+  "errors": [],
+  "ids": {
+    "locations": {
+      "midrand": "721318",
+      "cape_town": "721317",
+      "durban": "721316",
+      "bloemfontein": "721315",
+      "east_london": "721274",
+      "polokwane": "dry-polokwane",
+      "rustenburg": "dry-rustenburg",
+      "thohoyandou": "dry-thohoyandou"
+    },
+    "location_id": "721318",
+    "legal_entity_ids": {
+      "inc": "450389",
+      "advisory": "450228"
+    },
+    "legal_entity_id": "450389",
+    "cast": {
+      "Agnes Dire": {
+        "employee_id": "6981605",
+        "access_id": "7453522",
+        "group": "leadership"
+      },
+      "Neridha Moodley": {
+        "employee_id": "6986098",
+        "access_id": "7458015",
+        "group": "leadership"
+      },
+      "Aaron Mthimunye": {
+        "employee_id": "6986097",
+        "access_id": "7458014",
+        "group": "leadership"
+      },
+      "Alex Philippou": {
+        "employee_id": "6981912",
+        "access_id": "7453829",
+        "group": "leadership"
+      },
+      "Oupa Mbokodo": {
+        "employee_id": "6981910",
+        "access_id": "7453827",
+        "group": "leadership"
+      },
+      "Khanyisa Cingo-Ngandu": {
+        "employee_id": "6981908",
+        "access_id": "7453825",
+        "group": "leadership"
+      },
+      "Thabo Molefe": {
+        "employee_id": "6981906",
+        "access_id": "7453823",
+        "group": "manager"
+      },
+      "Lerato Dlamini": {
+        "employee_id": "6981904",
+        "access_id": "7453822",
+        "group": "trainee"
+      },
+      "Sipho Nkosi": {
+        "employee_id": "6981903",
+        "access_id": "7453820",
+        "group": "professional"
+      },
+      "Fatima Hendricks": {
+        "employee_id": "6981860",
+        "access_id": "7453778",
+        "group": "staff"
+      },
+      "Nomsa Khumalo": {
+        "employee_id": "6981787",
+        "access_id": "7453704",
+        "group": "manager"
+      },
+      "Johan van der Berg": {
+        "employee_id": "6981781",
+        "access_id": "7453698",
+        "group": "professional"
+      },
+      "Precious Mabena": {
+        "employee_id": "6981776",
+        "access_id": "7453693",
+        "group": "trainee"
+      },
+      "Mandla Zulu": {
+        "employee_id": "6981770",
+        "access_id": "7453687",
+        "group": "professional"
+      },
+      "Ayanda Mthembu": {
+        "employee_id": "6981762",
+        "access_id": "7453680",
+        "group": "staff"
+      },
+      "Kabelo Motsepe": {
+        "employee_id": "6981759",
+        "access_id": "7453678",
+        "group": "staff"
+      }
+    },
+    "teams": {
+      "executive": "dry-executive",
+      "assurance": "dry-assurance",
+      "tax": "dry-tax",
+      "advisory": "dry-advisory",
+      "people": "dry-people"
+    },
+    "post_group_id": "443850",
+    "posts": []
+  },
+  "finished_at": "2026-10-04T02:39:44.561565+00:00"
+}

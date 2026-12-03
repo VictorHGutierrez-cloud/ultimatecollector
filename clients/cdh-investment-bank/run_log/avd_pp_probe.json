@@ -1,0 +1,96 @@
+[
+  {
+    "name": "performance_process",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews",
+    "snip": "Skip to content\nC\nCDH Malawi\nMenu\nChat\nSearch...\nShortcut\nCtrl\nK\nHome\nInbox\nCalendar\nDiscover Factorial\nPersonal\nProfile\nMy documents\nMy training\nTasks\nCompany\nOrganization\nDocuments\nHandbook\nNew\nTickets\nOperations\nPayroll\nTalent\nTalent analytics\nPerformance\nRecruitment\nEngagement\nTraining\nFinance\nFinancial planning\nMore\nAnalytics\nBilling\nWorkflows\nSettings\nT\nThandiwe Phiri\nNotifications\nHelp"
+  },
+  {
+    "FOUND": true,
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews"
+  },
+  {
+    "click_err": "AVD 180",
+    "e": "Locator.click: Timeout 2000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"AVD 180\").first\n    - locator resolved to"
+  },
+  {
+    "name": "reviews",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews",
+    "snip": ""
+  },
+  {
+    "name": "cycles",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/cycles",
+    "snip": "Skip to content\nHelp"
+  },
+  {
+    "name": "tasks",
+    "url": "https://app.eu2.demo.factorial.dev/tasks",
+    "snip": "Skip to content\nC\nCDH Malawi\nMenu\nChat\nSearch...\nShortcut\nCtrl\nK\nHome\nInbox\nCalendar\nDiscover Factorial\nPersonal\nProfile\nMy documents\nMy training\nTasks\nCompany\nOrganization\nDocuments\nHandbook\nNew\nTickets\nOperations\nPayroll\nTalent\nTalent analytics\nPerformance\nRecruitment\nEngagement\nTraining\nFinance\nFinancial planning\nMore\nAnalytics\nBilling\nWorkflows\nSettings\nT\nThandiwe Phiri\nNotifications\nDiscover tasks\nHelp"
+  },
+  {
+    "name": "inbox",
+    "url": "https://app.eu2.demo.factorial.dev/inbox/todo",
+    "snip": "Skip to content\nC\nCDH Malawi\nMenu\nChat\nSearch...\nShortcut\nCtrl\nK\nHome\nInbox\nCalendar\nDiscover Factorial\nPersonal\nProfile\nMy documents\nMy training\nTasks\nCompany\nOrganization\nDocuments\nHandbook\nNew\nTickets\nOperations\nPayroll\nTalent\nTalent analytics\nPerformance\nRecruitment\nEngagement\nTraining\nFinance\nFinancial planning\nMore\nAnalytics\nBilling\nWorkflows\nSettings\nThandiwe Phiri\nNotifications\nDiscover notifications\nHelp"
+  },
+  {
+    "name": "349637",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/349637",
+    "snip": ""
+  },
+  {
+    "name": "349637",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/review/349637",
+    "snip": "Page not found\nOops! It looks like this page does not exist or you don't have enough permissions to access."
+  },
+  {
+    "name": "13021674",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/evaluations/13021674",
+    "snip": "Page not found\nOops! It looks like this page does not exist or you don't have enough permissions to access."
+  },
+  {
+    "name": "13021674",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/evaluation/13021674",
+    "snip": "Page not found\nOops! It looks like this page does not exist or you don't have enough permissions to access."
+  },
+  {
+    "name": "349637",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/overview",
+    "snip": "Skip to content\nPerformance\nReviews\nHelp"
+  },
+  {
+    "FOUND": true,
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/overview/insights"
+  },
+  {
+    "click_err": "AVD 180",
+    "e": "Locator.click: Timeout 2000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"AVD 180\").first\n    - locator resolved to"
+  },
+  {
+    "name": "after_Manager_review",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/overview/insights",
+    "snip": "Skip to content\nC\nCDH Malawi\nMenu\nChat\nSearch...\nShortcut\nCtrl\nK\nHome\nInbox\nCalendar\nDiscover Factorial\nPersonal\nProfile\nMy documents\nMy training\nTasks\nCompany\nOrganization\nDocuments\nHandbook\nNew\nTickets\nOperations\nPayroll\nTalent\nTalent analytics\nPerformance\nRecruitment\nEngagement\nTraining\nFinance\nFinancial planning\nMore\nAnalytics\nBilling\nWorkflows\nSettings\nThandiwe Phiri\nNotifications\nPerformance\nReviews\nAVD 180 | HCD Scorecard closeout | FY 2025\nDiscover Performance\nPerformance analytics\nAVD 180 | HCD Scorecard closeout | FY 2025\n\nRetrospective 180° Performance Review for Nqabile Medi (Administration Manager, HCD). One weighted section per Full BSC indicator from the HCD scorecard (23 KPI measures + 5 core values = 100%). Self + Manager. Draft until validated — not Goal Setting for Dec 2026.\n\nShow all\nExport\nEdit\nSave as template\nStop review\nActive\nDue date:\nDecember 31, 2026\nReview types\nManager\nPeople to evaluate\nInsights\nAnswers\nHeatmap\nTeam insights\nManager:\nThandiwe Phiri\nReport scope:\nDirect reports\nEmployee\nTeams\nEvaluation status\nScore\nNew filter\nParticipation rate\n0%\n0/1\nSend reminders\nReviews\n1 pending\nComplete and check your reviews.\nStart\nAction plans\nNot available ye"
+  },
+  {
+    "click_err": "Nqabile Medi",
+    "e": "Locator.click: Timeout 2000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"Nqabile Medi\").first\n    - locator resolv"
+  },
+  {
+    "name": "after_Pending",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/overview/insights?myReviewsPanel=open",
+    "snip": "Skip to content\nC\nCDH Malawi\nMenu\nChat\nSearch...\nShortcut\nCtrl\nK\nHome\nInbox\nCalendar\nDiscover Factorial\nPersonal\nProfile\nMy documents\nMy training\nTasks\nCompany\nOrganization\nDocuments\nHandbook\nNew\nTickets\nOperations\nPayroll\nTalent\nTalent analytics\nPerformance\nRecruitment\nEngagement\nTraining\nFinance\nFinancial planning\nMore\nAnalytics\nBilling\nWorkflows\nSettings\nThandiwe Phiri\nNotifications\nPerformance\nReviews\nAVD 180 | HCD Scorecard closeout | FY 2025\nDiscover Performance\nPerformance analytics\nAVD 180 | HCD Scorecard closeout | FY 2025\n\nRetrospective 180° Performance Review for Nqabile Medi (Administration Manager, HCD). One weighted section per Full BSC indicator from the HCD scorecard (23 KPI measures + 5 core values = 100%). Self + Manager. Draft until validated — not Goal Setting for Dec 2026.\n\nShow all\nExport\nEdit\nSave as template\nStop review\nActive\nDue date:\nDecember 31, 2026\nReview types\nManager\nPeople to evaluate\nInsights\nAnswers\nHeatmap\nTeam insights\nManager:\nThandiwe Phiri\nReport scope:\nDirect reports\nEmployee\nTeams\nEvaluation status\nScore\nNew filter\nParticipation rate\n0%\n0/1\nSend reminders\nReviews\n1 pending\nComplete and check your reviews.\nStart\nAction plans\nNot available ye"
+  },
+  {
+    "click_err": "Answer",
+    "e": "Locator.click: Timeout 2000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"Answer\").first\n    - locator resolved to "
+  },
+  {
+    "name": "manager",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/manager",
+    "snip": "Page not found\nOops! It looks like this page does not exist or you don't have enough permissions to access."
+  },
+  {
+    "name": "13021674",
+    "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/evaluations/13021674",
+    "snip": "Page not found\nOops! It looks like this page does not exist or you don't have enough permissions to access."
+  }
+]

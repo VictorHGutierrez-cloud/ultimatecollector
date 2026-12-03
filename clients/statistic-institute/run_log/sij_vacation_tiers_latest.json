@@ -1,0 +1,418 @@
+{
+  "generated_at": "2026-11-11T12:11:52Z",
+  "client_id": "statistic-institute",
+  "summary": {
+    "employees_total": 56,
+    "tiers_resolved": 42,
+    "missing_sij_assignment": 14,
+    "days_distribution": {
+      "15": 11,
+      "20": 10,
+      "21": 10,
+      "25": 11
+    },
+    "policy_days_map": {
+      "367078": 15.0,
+      "367079": 20.0,
+      "367080": 21.0,
+      "367081": 25.0,
+      "407382": 20.0
+    }
+  },
+  "missing": [
+    {
+      "employee_id": 6376282,
+      "status": null
+    },
+    {
+      "employee_id": 6376279,
+      "status": null
+    },
+    {
+      "employee_id": 6376275,
+      "status": null
+    },
+    {
+      "employee_id": 6376271,
+      "status": null
+    },
+    {
+      "employee_id": 6376266,
+      "status": null
+    },
+    {
+      "employee_id": 6376256,
+      "status": null
+    },
+    {
+      "employee_id": 6376252,
+      "status": null
+    },
+    {
+      "employee_id": 6376247,
+      "status": null
+    },
+    {
+      "employee_id": 6376243,
+      "status": null
+    },
+    {
+      "employee_id": 6376241,
+      "status": null
+    },
+    {
+      "employee_id": 6376221,
+      "status": null
+    },
+    {
+      "employee_id": 6376102,
+      "status": null
+    },
+    {
+      "employee_id": 6375962,
+      "status": null
+    },
+    {
+      "employee_id": 6375946,
+      "status": null
+    }
+  ],
+  "tiers": [
+    {
+      "employee_id": 6375925,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2024-08-03"
+    },
+    {
+      "employee_id": 6375942,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2025-11-30"
+    },
+    {
+      "employee_id": 6375967,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2018-02-28"
+    },
+    {
+      "employee_id": 6375983,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2018-03-09"
+    },
+    {
+      "employee_id": 6376003,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2023-07-23"
+    },
+    {
+      "employee_id": 6376070,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2026-01-24"
+    },
+    {
+      "employee_id": 6376091,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2022-02-14"
+    },
+    {
+      "employee_id": 6376125,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2024-09-01"
+    },
+    {
+      "employee_id": 6376217,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2025-12-08"
+    },
+    {
+      "employee_id": 6376239,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2026-06-16"
+    },
+    {
+      "employee_id": 6376909,
+      "annual_vacation_days": 15.0,
+      "timeoff_policy_id": "367078",
+      "timeoff_policy_name": "SIJ Vacation 15 days",
+      "allowance": "SIJ Vacation Allowance 15d (617645)",
+      "effective_at": "2026-01-11"
+    },
+    {
+      "employee_id": 6375931,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2017-09-06"
+    },
+    {
+      "employee_id": 6375951,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "407382",
+      "timeoff_policy_name": "SIJ Vacation Worked Time",
+      "allowance": "SIJ Vacation by days worked (729705)",
+      "effective_at": "2026-01-01"
+    },
+    {
+      "employee_id": 6375969,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "407382",
+      "timeoff_policy_name": "SIJ Vacation Worked Time",
+      "allowance": "SIJ Vacation by days worked (729705)",
+      "effective_at": "2026-01-01"
+    },
+    {
+      "employee_id": 6375987,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2022-07-05"
+    },
+    {
+      "employee_id": 6376075,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2018-04-28"
+    },
+    {
+      "employee_id": 6376096,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2024-11-19"
+    },
+    {
+      "employee_id": 6376133,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2026-03-03"
+    },
+    {
+      "employee_id": 6376224,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2026-09-16"
+    },
+    {
+      "employee_id": 6376261,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2024-03-08"
+    },
+    {
+      "employee_id": 6376910,
+      "annual_vacation_days": 20.0,
+      "timeoff_policy_id": "367079",
+      "timeoff_policy_name": "SIJ Vacation 20 days",
+      "allowance": "SIJ Vacation Allowance 20d (617647)",
+      "effective_at": "2026-01-11"
+    },
+    {
+      "employee_id": 6375934,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2017-12-22"
+    },
+    {
+      "employee_id": 6375954,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2026-02-04"
+    },
+    {
+      "employee_id": 6375972,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2023-05-07"
+    },
+    {
+      "employee_id": 6375991,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2023-03-04"
+    },
+    {
+      "employee_id": 6376058,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2021-09-02"
+    },
+    {
+      "employee_id": 6376081,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2025-01-28"
+    },
+    {
+      "employee_id": 6376106,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2021-03-08"
+    },
+    {
+      "employee_id": 6376137,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2021-05-02"
+    },
+    {
+      "employee_id": 6376230,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2026-09-09"
+    },
+    {
+      "employee_id": 6376262,
+      "annual_vacation_days": 21.0,
+      "timeoff_policy_id": "367080",
+      "timeoff_policy_name": "SIJ Vacation 21 days (15-25y)",
+      "allowance": "SIJ Vacation Allowance 21d (617649)",
+      "effective_at": "2023-01-25"
+    },
+    {
+      "employee_id": 6375938,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2020-03-08"
+    },
+    {
+      "employee_id": 6375958,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2024-03-08"
+    },
+    {
+      "employee_id": 6375978,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2026-10-11"
+    },
+    {
+      "employee_id": 6375995,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2025-10-16"
+    },
+    {
+      "employee_id": 6376052,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2023-10-02"
+    },
+    {
+      "employee_id": 6376063,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2024-05-26"
+    },
+    {
+      "employee_id": 6376087,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2021-01-10"
+    },
+    {
+      "employee_id": 6376112,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2023-05-22"
+    },
+    {
+      "employee_id": 6376200,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2023-11-06"
+    },
+    {
+      "employee_id": 6376234,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2026-08-14"
+    },
+    {
+      "employee_id": 6376602,
+      "annual_vacation_days": 25.0,
+      "timeoff_policy_id": "367081",
+      "timeoff_policy_name": "SIJ Vacation 25 days",
+      "allowance": "SIJ Vacation Allowance 25d (617651)",
+      "effective_at": "2026-09-11"
+    }
+  ]
+}

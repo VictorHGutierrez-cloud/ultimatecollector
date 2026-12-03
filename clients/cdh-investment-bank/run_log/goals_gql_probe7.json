@@ -1,0 +1,97 @@
+{
+  "create_proper_targets": {
+    "status": 200,
+    "message": "OK {\"goalsMutations\": {\"createGoalsMetric\": {\"metric\": null, \"errors\": [{\"message\": \"Forbidden access\", \"type\": \"forbidden\"}]}}}",
+    "body": {
+      "data": {
+        "goalsMutations": {
+          "createGoalsMetric": {
+            "metric": null,
+            "errors": [
+              {
+                "message": "Forbidden access",
+                "type": "forbidden"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "qv_fields": {
+    "status": 422,
+    "message": "Field 'frequency' doesn't exist on type 'GoalsQuantitativeValue'",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'frequency' doesn't exist on type 'GoalsQuantitativeValue'",
+          "locations": [
+            {
+              "line": 13,
+              "column": 13
+            }
+          ],
+          "path": [
+            "query",
+            "goals",
+            "metrics",
+            "quantitativeValue",
+            "frequency"
+          ],
+          "extensions": {
+            "code": "undefinedField",
+            "typeName": "GoalsQuantitativeValue",
+            "fieldName": "frequency"
+          }
+        }
+      ]
+    }
+  },
+  "update_wrong_args": {
+    "status": 200,
+    "message": "OK {\"goalsMutations\": {\"updateGoalsMetric\": {\"metric\": null, \"errors\": [{\"message\": \"Forbidden access\", \"type\": \"forbidden\"}]}}}",
+    "body": {
+      "data": {
+        "goalsMutations": {
+          "updateGoalsMetric": {
+            "metric": null,
+            "errors": [
+              {
+                "message": "Forbidden access",
+                "type": "forbidden"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "delete_probe_wrong": {
+    "status": 422,
+    "message": "Field 'success' doesn't exist on type 'DeleteGoalsMetricPayload'",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'success' doesn't exist on type 'DeleteGoalsMetricPayload'",
+          "locations": [
+            {
+              "line": 5,
+              "column": 11
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "deleteGoalsMetric",
+            "success"
+          ],
+          "extensions": {
+            "code": "undefinedField",
+            "typeName": "DeleteGoalsMetricPayload",
+            "fieldName": "success"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "company_id": "209664",
+  "api_version": "2026-07-01",
+  "prefix": "SMA",
+  "year": 2026,
+  "display_name": "Spectrum Management Authority",
+  "scope": "front_facing",
+  "story": "Spectrum Management Authority regulates Jamaica's radio frequency spectrum: licensing users and regulating how the spectrum is used. Tagline: Shaping Your Future With Wireless.",
+  "location": {
+    "key": "kingston",
+    "name": "SMA Kingston",
+    "country": "jm",
+    "country_fallback": "us",
+    "timezone": "America/Jamaica",
+    "timezone_fallback": "America/New_York",
+    "city": "Kingston",
+    "state": "Kingston",
+    "postal_code": "",
+    "address_line_one": "13-19 Harbour Street",
+    "phone_number": "+18769487800",
+    "main": true
+  },
+  "locations": [
+    {
+      "key": "kingston",
+      "name": "SMA Kingston",
+      "country": "jm",
+      "country_fallback": "us",
+      "timezone": "America/Jamaica",
+      "timezone_fallback": "America/New_York",
+      "city": "Kingston",
+      "state": "Kingston",
+      "postal_code": "",
+      "address_line_one": "13-19 Harbour Street",
+      "phone_number": "+18769487800",
+      "main": true,
+      "reuse_main": true
+    }
+  ],
+  "legal_entities": [
+    {
+      "key": "sma",
+      "legal_name": "Spectrum Management Authority",
+      "country": "jm",
+      "country_fallback": "us",
+      "currency": "JMD",
+      "currency_fallback": "USD",
+      "city": "Kingston",
+      "state": "Kingston",
+      "address_line_1": "13-19 Harbour Street"
+    }
+  ],
+  "teams": [
+    {
+      "key": "hr",
+      "name": "Human Resources",
+      "description": "Welfare, benefits, training, recruitment and onboarding. HR Officer reports to the Manager, Human Resources."
+    },
+    {
+      "key": "legal",
+      "name": "Legal Affairs",
+      "description": "Legal affairs, including the Data Protection Officer under the Director, Legal Affairs."
+    },
+    {
+      "key": "finance_admin",
+      "name": "Finance & Administration",
+      "description": "Finance and administration. Administrative Clerk, Maintenance Officer and Driver/Messenger report to the Manager, Administration."
+    },
+    {
+      "key": "engineering",
+      "name": "Spectrum Engineering",
+      "description": "Spectrum engineering division from the SMA orientation programme."
+    },
+    {
+      "key": "policy",
+      "name": "Policy and Strategic Planning",
+      "description": "Policy and strategic planning division from the SMA orientation programme."
+    }
+  ],
+  "cast": [],
+  "cast_note": "No protagonist chosen yet. PDFs mention Dawn Staple (Human Resources Manager) and a sample name Pamella Goulbourne on the job letter. Do not invent a cast.",
+  "posts_group": {
+    "title": "Company announcements",
+    "description": "Official announcements for the Spectrum Management Authority.",
+    "fallback_titles": ["Company announcements"]
+  },
+  "posts": [
+    {
+      "title": "Shaping Your Future With Wireless",
+      "description": "The Spectrum Management Authority manages Jamaica's radio frequency spectrum, including licensing spectrum users and regulating their use of the spectrum. Vision: the radio frequency spectrum becomes the preferred medium of communication. Mission: efficient management of Jamaica's spectrum in keeping with international best practices, in the interest of social, economic and technological development.",
+      "allow_comments_and_reactions": true
+    },
+    {
+      "title": "Vacancy announcements — August 2026",
+      "description": "The SMA is hiring: Data Protection Officer (Director, Legal Affairs); Human Resources Officer (Manager, Human Resources); Administrative Clerk, Maintenance Officer and Driver/Messenger (Manager, Administration). Apply by 11 September 2026 to jobs@sma.gov.jm. Details at www.sma.gov.jm. Only short-listed candidates will be contacted.",
+      "allow_comments_and_reactions": true
+    }
+  ],
+  "documents": []
+}

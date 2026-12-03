@@ -1,0 +1,43 @@
+Que bom que gostou! 😊 **Copie este prompt** — para outros períodos, basta trocar o mês e o ano:
+
+```text
+Gere uma tabela completa de fechamento de horas de setembro de 2026 para todos os colaboradores da empresa, incluindo quem trabalhou no período e hoje está desligado. Não limite o relatório ao colaborador da página aberta nem a uma amostra.
+
+Consulte os dados atualizados e as configurações históricas vigentes no período.
+
+Organize por colaborador e por semana completa, de segunda a domingo:
+• 31/08 a 06/09
+• 07/09 a 13/09
+• 14/09 a 20/09
+• 21/09 a 27/09
+• 28/09 a 04/10
+
+Aplique estas regras de cálculo:
+1. Dobles: primeiras 9 horas extras de segunda a sábado em cada semana.
+2. Triples: horas extras acima das 9 horas nessa mesma semana.
+3. O limite reinicia toda segunda-feira. Distribua as horas cronologicamente.
+4. Domingos: apresente as horas trabalhadas separadamente, sem incluí-las nas faixas dobles ou triples.
+5. Prima dominical: apresente a base de horas de domingo, o adicional configurado para cada colaborador no período e somente o adicional equivalente, separado da base.
+6. Consulte as semanas completas que cruzam as bordas do mês para aplicar corretamente o limite, mas inclua nos totais apenas horas de setembro.
+7. Identifique a base configurada das horas extras. Não confunda horas complementares com extras: apresente-as separadamente.
+
+Inclua na tabela:
+• Nome do colaborador e data de desligamento, quando registrada.
+• Semana completa e intervalo pertencente a setembro.
+• Dias com dados, dias totais e lacunas.
+• Horas trabalhadas em setembro.
+• Extras de segunda a sábado da semana inteira.
+• Dobles e triples pertencentes a setembro, em horas-base.
+• Domingos/base da prima.
+• Percentual configurado e adicional dominical equivalente.
+• Status de validação.
+• Total mensal por colaborador e total geral.
+
+Mostre todas as durações em horas e minutos, preservando frações de minuto quando existirem. Distinga zero confirmado, dados ausentes e valores não aplicáveis. Não transforme ausência de dados em zero.
+
+Recalcule os valores a partir dos registros e compare com os resumos mensais e blocos de compensação. Apresente divergências com ambos os valores e suas fontes; não as oculte nem escolha silenciosamente um deles.
+
+Se houver lacunas ou conflitos, identifique os totais afetados como parciais ou provisórios. Não apresente somas parciais como fechamento definitivo.
+
+Entregue a tabela completa, sem truncar colaboradores, e um resumo curto das pendências. Apenas consulte e gere o relatório: não altere registros, configurações ou aprovações.
+```

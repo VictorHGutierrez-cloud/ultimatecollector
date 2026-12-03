@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-10-04T19:33:05.855528+00:00",
+  "mode": "apply",
+  "company_id": "203284",
+  "actions": [
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Hellen Howard",
+        "to": "Thandiwe Phiri",
+        "id": "7015673"
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Charles Carter",
+        "to": "Chisomo Banda",
+        "id": "7015880"
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Daisy Dawson",
+        "to": "Kondwani Chirwa",
+        "id": "7016304"
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Laura Lewis",
+        "to": "Nqabile Medi",
+        "id": "7016345"
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "James Jones",
+        "to": "Yamikani Phiri",
+        "id": "7016393"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2189279",
+        "name": "CDH Executive Leadership"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2189280",
+        "name": "CDH Human Capital Development"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2189281",
+        "name": "CDH Finance & Treasury"
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Thandiwe Phiri",
+        "team_id": "2189279",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Chisomo Banda",
+        "team_id": "2189280",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Kondwani Chirwa",
+        "team_id": "2189281",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Nqabile Medi",
+        "team_id": "2189280",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Yamikani Phiri",
+        "team_id": "2189280",
+        "lead": false
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Thandiwe Phiri",
+        "manager_id": null
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Chisomo Banda",
+        "manager_id": "7015673"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Kondwani Chirwa",
+        "manager_id": "7015673"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Nqabile Medi",
+        "manager_id": "7015880"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Yamikani Phiri",
+        "manager_id": "7016345"
+      }
+    }
+  ],
+  "errors": [
+    {
+      "action": "create_location_failed",
+      "detail": {
+        "status": 400,
+        "body": {
+          "errors": {
+            "errors": [
+              "Missing required prop `company_id` for class `Locations::Dtos::Locations::Create`"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "ids": {
+    "cast": {
+      "Thandiwe Phiri": {
+        "employee_id": "7015673",
+        "access_id": "7487594",
+        "team_key": "executive",
+        "star_scorecard": false
+      },
+      "Chisomo Banda": {
+        "employee_id": "7015880",
+        "access_id": "7487724",
+        "team_key": "hcd",
+        "star_scorecard": false
+      },
+      "Kondwani Chirwa": {
+        "employee_id": "7016304",
+        "access_id": "7488234",
+        "team_key": "finance",
+        "star_scorecard": false
+      },
+      "Nqabile Medi": {
+        "employee_id": "7016345",
+        "access_id": "7488278",
+        "team_key": "hcd",
+        "star_scorecard": true
+      },
+      "Yamikani Phiri": {
+        "employee_id": "7016393",
+        "access_id": "7488325",
+        "team_key": "hcd",
+        "star_scorecard": false
+      }
+    },
+    "teams": {
+      "executive": "2189279",
+      "hcd": "2189280",
+      "finance": "2189281"
+    }
+  }
+}

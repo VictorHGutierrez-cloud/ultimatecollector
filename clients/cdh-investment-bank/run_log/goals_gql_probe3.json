@@ -1,0 +1,291 @@
+{
+  "goals_typename": {
+    "status": 200,
+    "message": "OK {'goals': {'__typename': 'goals'}}",
+    "body": {
+      "data": {
+        "goals": {
+          "__typename": "goals"
+        }
+      }
+    }
+  },
+  "goals_fields_guess": {
+    "status": 422,
+    "message": "Field 'nodes' doesn't exist on type 'goals'",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'nodes' doesn't exist on type 'goals'",
+          "locations": [
+            {
+              "line": 1,
+              "column": 11
+            }
+          ],
+          "path": [
+            "query",
+            "goals",
+            "nodes"
+          ],
+          "extensions": {
+            "code": "undefinedField",
+            "typeName": "goals",
+            "fieldName": "nodes"
+          }
+        }
+      ]
+    }
+  },
+  "goals_edges": {
+    "status": 422,
+    "message": "Field 'edges' doesn't exist on type 'goals'",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'edges' doesn't exist on type 'goals'",
+          "locations": [
+            {
+              "line": 1,
+              "column": 11
+            }
+          ],
+          "path": [
+            "query",
+            "goals",
+            "edges"
+          ],
+          "extensions": {
+            "code": "undefinedField",
+            "typeName": "goals",
+            "fieldName": "edges"
+          }
+        }
+      ]
+    }
+  },
+  "goals_collection": {
+    "status": 422,
+    "message": "Field 'collection' doesn't exist on type 'goals'",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'collection' doesn't exist on type 'goals'",
+          "locations": [
+            {
+              "line": 1,
+              "column": 11
+            }
+          ],
+          "path": [
+            "query",
+            "goals",
+            "collection"
+          ],
+          "extensions": {
+            "code": "undefinedField",
+            "typeName": "goals",
+            "fieldName": "collection"
+          }
+        }
+      ]
+    }
+  },
+  "goalsMutations_fields": {
+    "status": 200,
+    "message": "OK {'goalsMutations': {'__typename': 'goalsMutations'}}",
+    "body": {
+      "data": {
+        "goalsMutations": {
+          "__typename": "goalsMutations"
+        }
+      }
+    }
+  },
+  "createGoalsMetric_empty": {
+    "status": 422,
+    "message": "Field 'createGoalsMetric' is missing required arguments: title, startOn, endOn",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'createGoalsMetric' is missing required arguments: title, startOn, endOn",
+          "locations": [
+            {
+              "line": 4,
+              "column": 9
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric"
+          ],
+          "extensions": {
+            "code": "missingRequiredArguments",
+            "className": "Field",
+            "name": "createGoalsMetric",
+            "arguments": "title, startOn, endOn"
+          }
+        }
+      ]
+    }
+  },
+  "createGoalsMetric_title": {
+    "status": 422,
+    "message": "Field 'createGoalsMetric' is missing required arguments: startOn, endOn",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'createGoalsMetric' is missing required arguments: startOn, endOn",
+          "locations": [
+            {
+              "line": 4,
+              "column": 9
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric"
+          ],
+          "extensions": {
+            "code": "missingRequiredArguments",
+            "className": "Field",
+            "name": "createGoalsMetric",
+            "arguments": "startOn, endOn"
+          }
+        }
+      ]
+    }
+  },
+  "createGoalsMetric_input": {
+    "status": 422,
+    "message": "Field 'createGoalsMetric' is missing required arguments: title, startOn, endOn",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'createGoalsMetric' is missing required arguments: title, startOn, endOn",
+          "locations": [
+            {
+              "line": 4,
+              "column": 9
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric"
+          ],
+          "extensions": {
+            "code": "missingRequiredArguments",
+            "className": "Field",
+            "name": "createGoalsMetric",
+            "arguments": "title, startOn, endOn"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'input'",
+          "locations": [
+            {
+              "line": 4,
+              "column": 27
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "input"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "input"
+          }
+        }
+      ]
+    }
+  },
+  "list_goalsMutations_via_wrong": {
+    "status": 422,
+    "message": "Field 'createGoalsMetricXXXX' doesn't exist on type 'goalsMutations' (Did you mean `createGoalsMetric` or `createGoalsMetricGroup`?)",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'createGoalsMetricXXXX' doesn't exist on type 'goalsMutations' (Did you mean `createGoalsMetric` or `createGoalsMetricGroup`?)",
+          "locations": [
+            {
+              "line": 4,
+              "column": 9
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetricXXXX"
+          ],
+          "extensions": {
+            "code": "undefinedField",
+            "typeName": "goalsMutations",
+            "fieldName": "createGoalsMetricXXXX"
+          }
+        }
+      ]
+    }
+  },
+  "updateGoalsMetric_wrong": {
+    "status": 422,
+    "message": "Field must have selections (field 'updateGoalsMetric' returns UpdateGoalsMetricPayload but has no selections. Did you mean 'updateGoalsMetric { ... }'?)",
+    "body": {
+      "errors": [
+        {
+          "message": "Field must have selections (field 'updateGoalsMetric' returns UpdateGoalsMetricPayload but has no selections. Did you mean 'updateGoalsMetric { ... }'?)",
+          "locations": [
+            {
+              "line": 4,
+              "column": 9
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "updateGoalsMetric"
+          ],
+          "extensions": {
+            "code": "selectionMismatch",
+            "nodeName": "field 'updateGoalsMetric'",
+            "typeName": "UpdateGoalsMetricPayload"
+          }
+        }
+      ]
+    }
+  },
+  "linkParent_wrong": {
+    "status": 422,
+    "message": "Field 'addParentGoal' doesn't exist on type 'goalsMutations'",
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'addParentGoal' doesn't exist on type 'goalsMutations'",
+          "locations": [
+            {
+              "line": 4,
+              "column": 9
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "addParentGoal"
+          ],
+          "extensions": {
+            "code": "undefinedField",
+            "typeName": "goalsMutations",
+            "fieldName": "addParentGoal"
+          }
+        }
+      ]
+    }
+  }
+}

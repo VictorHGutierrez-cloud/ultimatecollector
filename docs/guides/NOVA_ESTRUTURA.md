@@ -1,3 +1,7 @@
+> **LEGADO (desatualizado).** Esta página descreve uma estrutura antiga (`src/`, etc.).  
+> Preferir: [DEMO_PERSONALIZATION_PLAYBOOK.md](DEMO_PERSONALIZATION_PLAYBOOK.md) · [docs/ESTRUTURA.md](../ESTRUTURA.md) · [docs/CLIENTS.md](../CLIENTS.md).  
+> Mantido só como histórico — não apagar.
+
 # 🏗️ NOVA ESTRUTURA DO ULTIMATE COLLECTOR
 
 ## 📋 VISÃO GERAL

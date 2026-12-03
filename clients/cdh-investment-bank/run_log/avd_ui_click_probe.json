@@ -1,0 +1,185 @@
+[
+  {
+    "name": "dash",
+    "url": "https://app.eu2.demo.factorial.dev/dashboard?switchToCompanyId=203284",
+    "snip": "You are seeing Factorial's company view.\nSkip to content\nC\nCDH Malawi\nMenu\nChat\nSearch...\nShortcut\nCtrl\nK\nHome\nInbox\nCalendar\nDiscover Factorial\nPersonal\nProfile\nMy documents\nMy training\nTasks\nCompany\nOrganization\nDocuments\nHandbook\nNew\nTickets\nOperations\nPayroll\nTalent\nTalent analytics\nPerformance\nRecruitment\nEngagement\nTraining\nFinance\nFinancial planning\nMore\nAnalytics\nBilling\nWorkflows\nSettings\nThandiwe Phiri\nNotifications\nGood morning, Thandiwe!\nWhat can I do for you?\n\nAsk ONE anything. Example: \"Show me yesterday's missing clock-ins.\"\n\nDrag and drop or click here.\nChat\nAnalytics\nFind\nCreate\nSend message\nNeeds you\n\nSomething went wrong\n\nThis widget couldn't load — refresh to try again\n\nCommunity posts\nWrite post\nAll communities\nActions\n🕷️ Halloween Event 🎃\n\nWe'll be waiting for you on ",
+    "hrefs": [
+      {
+        "t": "",
+        "h": "/professionals"
+      },
+      {
+        "t": "Skip to content",
+        "h": "#content"
+      },
+      {
+        "t": "Menu",
+        "h": "/dashboard"
+      },
+      {
+        "t": "Chat",
+        "h": "/communications"
+      },
+      {
+        "t": "Home",
+        "h": "/dashboard"
+      },
+      {
+        "t": "Inbox",
+        "h": "/inbox"
+      },
+      {
+        "t": "Calendar",
+        "h": "/calendar"
+      },
+      {
+        "t": "Discover Factorial",
+        "h": "/discover?upsell_origin=sidebar"
+      },
+      {
+        "t": "Profile",
+        "h": "/profile"
+      },
+      {
+        "t": "My documents",
+        "h": "/my-documents"
+      },
+      {
+        "t": "My training",
+        "h": "/my-trainings/course-list/overview"
+      },
+      {
+        "t": "Tasks",
+        "h": "/tasks"
+      },
+      {
+        "t": "Organization",
+        "h": "/employees"
+      },
+      {
+        "t": "Documents",
+        "h": "/files"
+      },
+      {
+        "t": "Handbook\nNew",
+        "h": "/handbook"
+      },
+      {
+        "t": "Tickets",
+        "h": "/ticketing"
+      },
+      {
+        "t": "Payroll",
+        "h": "/payroll-management"
+      },
+      {
+        "t": "Talent analytics",
+        "h": "/talent_analytics"
+      },
+      {
+        "t": "Performance",
+        "h": "/performance_process"
+      },
+      {
+        "t": "Recruitment",
+        "h": "/recruitment"
+      },
+      {
+        "t": "Engagement",
+        "h": "/engagement"
+      },
+      {
+        "t": "Training",
+        "h": "/trainings"
+      },
+      {
+        "t": "Financial planning",
+        "h": "/finance/financial-workspace"
+      },
+      {
+        "t": "Analytics",
+        "h": "/analytics"
+      },
+      {
+        "t": "Billing",
+        "h": "https://app.eu2.demo.factorial.dev/customer-portal"
+      },
+      {
+        "t": "Workflows",
+        "h": "/workflows"
+      },
+      {
+        "t": "Settings",
+        "h": "/settings"
+      },
+      {
+        "t": "Community posts",
+        "h": "/communities"
+      },
+      {
+        "t": "Write post",
+        "h": "/dashboard/post/new"
+      },
+      {
+        "t": "Team status",
+        "h": "#core.dashboardTeamStatus/eyJzdGF0dXMiOiJtaXNzaW5nX2Nsb2NrX2luIn0="
+      },
+      {
+        "t": "Missing clock in\n21 people\n+18",
+        "h": "#core.dashboardTeamStatus/eyJzdGF0dXMiOiJtaXNzaW5nX2Nsb2NrX2luIn0="
+      },
+      {
+        "t": "Not in office\n19 people\nP\nG\n+16",
+        "h": "#core.dashboardTeamStatus/eyJzdGF0dXMiOiJzaG91bGRfbm90X2JlX3dvcmtpbmcifQ=="
+      },
+      {
+        "t": "Events",
+        "h": "/calendar"
+      },
+      {
+        "t": "Celebrations",
+        "h": "/communities"
+      },
+      {
+        "t": "Megan Moore\n🎉 Work anniversary · 1 year · Today",
+        "h": "/employees/7016564"
+      },
+      {
+        "t": "Michael Carter\n👋 First day · Today",
+        "h": "/employees/7017105"
+      },
+      {
+        "t": "RR\nRhys Rowntree\n👋 First day · Today",
+        "h": "/employees/7017721"
+      },
+      {
+        "t": "Samantha Stevens\n🎂 Birthday · 13 Oct",
+        "h": "/employees/7016942"
+      },
+      {
+        "t": "DD\nDermot Doyle\n🎉 Work anniversary · 2 years · 24 Oct",
+        "h": "/employees/7017674"
+      },
+      {
+        "t": "Amelia Adams\n👋 First day · 30 Oct",
+        "h": "/employees/7016500"
+      }
+    ]
+  },
+  {
+    "click_fail": "Performance",
+    "err": "Locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"link\", name=re.compile(r\"^Performance$\", re.IGNORECASE)).first\n    - locator resolved to <a priority=\"high\" category=\"tal"
+  },
+  {
+    "click_fail": "Tasks",
+    "err": "Locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"link\", name=re.compile(r\"^Tasks$\", re.IGNORECASE)).first\n    - locator resolved to <a href=\"/tasks\" priority=\"medium\" cat"
+  },
+  {
+    "click_fail": "Inbox",
+    "err": "Locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"link\", name=re.compile(r\"^Inbox$\", re.IGNORECASE)).first\n    - locator resolved to <a href=\"/inbox\" priority=\"high\" categ"
+  },
+  {
+    "click_fail": "Talent",
+    "err": "Locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"Talent\", exact=True).first\n    - locator resolved to <span class=\"transition-colors py-0.5\">Talent</span>\n  - attempting "
+  }
+]

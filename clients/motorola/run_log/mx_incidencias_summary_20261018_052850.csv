@@ -1,0 +1,9 @@
+company_id,legal_entity_id,location_id,employee_id,employee_code,full_name,jornada_diaria_ref,jornada_source,schedule_name,working_week_days,total_worked,total_horas_extras,horas_extras_dobles_2x,horas_extras_triples_3x,dias_horas_dobles,dias_horas_triples,semanas_con_dobles,dias_prima_dominical_25,horas_festivo_laborado
+213007,475912,771153,7629144,13004783,Luis Miguel Llamas Bugarin,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",104.0,16.0,16.0,0.0,2,0,2,2,0.0
+213007,475912,771153,7629142,13019424,Oscar Rutiaga Uribe,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",91.0,3.0,1.0,2.0,1,1,1,0,0.0
+213007,475912,771153,7629137,13020981,Victoria Yulissa De la Cruz Vazquez,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",100.0,12.0,9.0,3.0,1,1,1,1,0.0
+213007,475912,771153,7629148,13021892,Esequiel Isai Molina Castillo,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",100.0,0.0,0.0,0.0,0,0,0,0,12.0
+213007,475912,771153,7629139,13022755,Anallancy Olivos Quiroz,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",106.0,18.0,18.0,0.0,7,0,3,0,0.0
+213007,475912,771153,7629141,13024765,Marlene Reyes Ramirez,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",148.0,60.0,27.0,33.0,3,5,3,0,0.0
+213007,475912,771153,7629150,13028172,Rosa Jenifer Cruz Padilla,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",96.0,0.0,0.0,0.0,0,0,0,0,8.0
+213007,475912,771153,7629146,13030723,Armando Lopez Borrego,8.0,contract,Office fixed with lunch break,"monday,tuesday,wednesday,thursday,friday",96.0,8.0,8.0,0.0,1,0,1,1,0.0

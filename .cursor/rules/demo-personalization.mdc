@@ -1,0 +1,36 @@
+---
+description: Use when the user asks to create, personalize, seed, or polish a Factorial demo/sandbox client (Wave 1 front-facing, catalog, announcements, photos, DEMO_SCRIPT). Do not apply for unrelated coding-only tasks or pure Factorial product Help questions (use factorial-help instead).
+alwaysApply: false
+---
+
+# Demo personalization (Collector)
+
+When this rule applies, treat `docs/guides/DEMO_PERSONALIZATION_PLAYBOOK.md` as the process source of truth.
+
+## Required workflow
+
+0. **Briefing primeiro (obrigatório).** Antes de inventário, catalog, seed ou fotos:
+   - Lê `clients/{id}/BRIEFING.md` e/ou `clients/{id}/run_log/briefing_latest.json` se existirem.
+   - Se **não** existirem respostas suficientes, **para e pergunta** o questionário Wave 1 (não inventes país, protagonista, locais ou tom).
+   - O utilizador pode preencher na **Briefing UI React (English)** (`python -m ultimate_collector.services.briefing_server` + `cd web && npm run dev`) e colar o prompt no chat.
+   - Campos mínimos: nome da demo, país/idioma, indústria/história, protagonista, localizações, equipas, tom dos announcements, fotos (sim/nao/parcial), docs (sim/nao/gerar), login UI (sim/nao/depois), profundidade (wave1 / wave1+docs / profundo).
+1. Read `docs/guides/DEMO_PERSONALIZATION_PLAYBOOK.md` before inventing a new flow.
+2. Prefer gold templates: `clients/sng-grant-thornton/` and `clients/glovo-sibasi/` (Kibanda). Skeleton for new Wave 1 clients: `clients/_template_wave1/`.
+3. Prefer CLI Wave 1: `python uc.py --client {id} demo inventory|front|check|photos`. Order: inventory → front --dry-run → front --apply → check → optional photos. App/`uc.py seed` is SZV-deep only.
+4. Treat `scripts/clients/*/_probes/` and `_probe_*.py` as debug only.
+5. Put secrets only in `clients/{id}/secrets/` or env vars; never commit UI passwords or browser storage state. The briefing form must never store passwords.
+6. For SQL / re-simulation gaps, use MCP `estudo-sql-resim` as documented in the playbook (analyze → scan → gap → propose inject; do not claim it runs SQL inside Factorial).
+7. For product UI wording and client-facing demo narrative style, also use `docs/factorial-help/` (especially `how-to-write-client-guides.md`).
+8. Alias: folder `glovo-sibasi` = Kibanda demo (`kibanda_*` scripts).
+
+## Answer style
+
+- Clear Portuguese, step-by-step, non-IT-friendly.
+- Keep official Factorial UI terms in English when that is the product label.
+- Distinguish Wave 1 (front-facing) vs deep seed (timeoff/attendance/SQL).
+- Call out known API limits from the playbook (avatars, legal entity contract moves, posts group fields).
+
+## Out of scope for this rule
+
+- Do not paste API tokens or `secrets/` contents.
+- Do not treat `_probe_*.py` scripts as the official client flow unless debugging.

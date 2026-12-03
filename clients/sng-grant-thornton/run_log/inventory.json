@@ -1,0 +1,623 @@
+{
+  "generated_at": "2026-10-04T20:32:50.384689+00:00",
+  "company_id": "202659",
+  "probes": {
+    "api_public/credentials": {
+      "path": "api_public/credentials",
+      "status": 200,
+      "ok": true,
+      "sample_count": 1,
+      "error": null
+    },
+    "employees/employees": {
+      "path": "employees/employees",
+      "status": 200,
+      "ok": true,
+      "sample_count": 5,
+      "error": null
+    },
+    "teams/teams": {
+      "path": "teams/teams",
+      "status": 200,
+      "ok": true,
+      "sample_count": 5,
+      "error": null
+    },
+    "locations/locations": {
+      "path": "locations/locations",
+      "status": 200,
+      "ok": true,
+      "sample_count": 5,
+      "error": null
+    },
+    "companies/legal_entities": {
+      "path": "companies/legal_entities",
+      "status": 200,
+      "ok": true,
+      "sample_count": 5,
+      "error": null
+    },
+    "posts/groups": {
+      "path": "posts/groups",
+      "status": 200,
+      "ok": true,
+      "sample_count": 3,
+      "error": null
+    },
+    "documents/documents": {
+      "path": "documents/documents",
+      "status": 200,
+      "ok": true,
+      "sample_count": 5,
+      "error": null
+    },
+    "documents/folders": {
+      "path": "documents/folders",
+      "status": 200,
+      "ok": true,
+      "sample_count": 5,
+      "error": null
+    }
+  },
+  "counts": {
+    "employees": 62,
+    "active_employees": 48,
+    "teams": 8,
+    "locations": 8,
+    "legal_entities": 6,
+    "post_groups": 3,
+    "documents": 388,
+    "sng_locations": 8,
+    "sng_teams": 5
+  },
+  "active_employees": [
+    {
+      "id": "6986098",
+      "name": "Neridha Moodley",
+      "email": "maria.lopez@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6986097",
+      "name": "Aaron Mthimunye",
+      "email": "adan.garcia@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6984781",
+      "name": "Priya Naidoo",
+      "email": "nadia.backfield.504b8ea1@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981912",
+      "name": "Alex Philippou",
+      "email": "rhys.rowntree@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981910",
+      "name": "Oupa Mbokodo",
+      "email": "liam.lockhart@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981908",
+      "name": "Khanyisa Cingo-Ngandu",
+      "email": "priya.patel@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981906",
+      "name": "Thabo Molefe",
+      "email": "dermot.doyle@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981904",
+      "name": "Lerato Dlamini",
+      "email": "gemma.grant@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981903",
+      "name": "Sipho Nkosi",
+      "email": "warren.whitfield@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981860",
+      "name": "Fatima Hendricks",
+      "email": "marla.mercer@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981859",
+      "name": "Pieter van Niekerk",
+      "email": "preston.pike@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981787",
+      "name": "Nomsa Khumalo",
+      "email": "jessica.rivera@demo8ff4d231.com",
+      "location_id": "721317"
+    },
+    {
+      "id": "6981781",
+      "name": "Johan van der Berg",
+      "email": "david.thompson@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981776",
+      "name": "Precious Mabena",
+      "email": "ashley.nguyen@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981770",
+      "name": "Mandla Zulu",
+      "email": "michael.carter@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981762",
+      "name": "Ayanda Mthembu",
+      "email": "samuel.stone@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981759",
+      "name": "Kabelo Motsepe",
+      "email": "stephanie.sullivan@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981757",
+      "name": "Natasha Jacobs",
+      "email": "susan.stanley@demo8ff4d231.com",
+      "location_id": "721317"
+    },
+    {
+      "id": "6981755",
+      "name": "Vusi Mahlangu",
+      "email": "noah.norris@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981753",
+      "name": "Michelle Botha",
+      "email": "nora.nelson@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981746",
+      "name": "Anisha Pillay",
+      "email": "natalie.norton@demo8ff4d231.com",
+      "location_id": "721274"
+    },
+    {
+      "id": "6981709",
+      "name": "Katlego Sephuma",
+      "email": "nicholas.newton@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981697",
+      "name": "Simone Abrahams",
+      "email": "sophie.simmons@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981696",
+      "name": "Thulani Mabaso",
+      "email": "nathan.nichols@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981695",
+      "name": "Carla van Wyk",
+      "email": "samantha.stevens@demo8ff4d231.com",
+      "location_id": "721274"
+    },
+    {
+      "id": "6981694",
+      "name": "Tshepo Mokoena",
+      "email": "charlie.cooper@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981692",
+      "name": "Jacques du Toit",
+      "email": "simon.sanders@demo8ff4d231.com",
+      "location_id": "721317"
+    },
+    {
+      "id": "6981689",
+      "name": "Karabo Radebe",
+      "email": "hannah.harris@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981686",
+      "name": "Lindiwe Ngwenya",
+      "email": "isabel.ingram@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981684",
+      "name": "Lwazi Mthembu",
+      "email": "ian.irving@demo8ff4d231.com",
+      "location_id": "721274"
+    },
+    {
+      "id": "6981682",
+      "name": "Farhaan Khan",
+      "email": "steven.scott@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981680",
+      "name": "Elmarie du Plessis",
+      "email": "sarah.smith@demo8ff4d231.com",
+      "location_id": "721317"
+    },
+    {
+      "id": "6981678",
+      "name": "Ayesha Patel",
+      "email": "megan.moore@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981676",
+      "name": "Riaan Botha",
+      "email": "peter.price@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981674",
+      "name": "Nthabiseng Mokoena",
+      "email": "diana.davis@demo8ff4d231.com",
+      "location_id": "721274"
+    },
+    {
+      "id": "6981672",
+      "name": "Sibusiso Dlamini",
+      "email": "calvin.collins@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981671",
+      "name": "Zanele Khumalo",
+      "email": "amelia.adams@demo8ff4d231.com",
+      "location_id": "721317"
+    },
+    {
+      "id": "6981668",
+      "name": "Thandiwe Ndlovu",
+      "email": "alice.anderson@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981666",
+      "name": "Naledi Molefe",
+      "email": "bernarda.baker@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981664",
+      "name": "Kagiso Modise",
+      "email": "cristopher.clarke@demo8ff4d231.com",
+      "location_id": "721274"
+    },
+    {
+      "id": "6981660",
+      "name": "Refilwe Mahlangu",
+      "email": "felicity.ford@demo8ff4d231.com",
+      "location_id": "721317"
+    },
+    {
+      "id": "6981657",
+      "name": "Yamikani Phiri",
+      "email": "james.jones@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981654",
+      "name": "Palesa Dube",
+      "email": "clara.cooper@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981650",
+      "name": "Andile Ntuli",
+      "email": "jack.johnson@demo8ff4d231.com",
+      "location_id": "721318"
+    },
+    {
+      "id": "6981648",
+      "name": "Nqabile Medi",
+      "email": "laura.lewis@demo8ff4d231.com",
+      "location_id": "721317"
+    },
+    {
+      "id": "6981645",
+      "name": "Kondwani Chirwa",
+      "email": "daisy.dawson@demo8ff4d231.com",
+      "location_id": "721316"
+    },
+    {
+      "id": "6981626",
+      "name": "Chisomo Banda",
+      "email": "charles.carter@demo8ff4d231.com",
+      "location_id": "721315"
+    },
+    {
+      "id": "6981605",
+      "name": "Agnes Dire",
+      "email": "hellen@demo8ff4d231.com",
+      "location_id": "721318"
+    }
+  ],
+  "locations": [
+    {
+      "id": "739399",
+      "name": "SNG Thohoyandou"
+    },
+    {
+      "id": "739398",
+      "name": "SNG Rustenburg"
+    },
+    {
+      "id": "739397",
+      "name": "SNG Polokwane"
+    },
+    {
+      "id": "721318",
+      "name": "SNG Midrand National HQ"
+    },
+    {
+      "id": "721317",
+      "name": "SNG Cape Town"
+    },
+    {
+      "id": "721316",
+      "name": "SNG Durban"
+    },
+    {
+      "id": "721315",
+      "name": "SNG Bloemfontein"
+    },
+    {
+      "id": "721274",
+      "name": "SNG East London"
+    }
+  ],
+  "teams": [
+    {
+      "id": "2189668",
+      "name": "CDH Finance & Treasury"
+    },
+    {
+      "id": "2189667",
+      "name": "CDH Human Capital Development"
+    },
+    {
+      "id": "2189666",
+      "name": "CDH Executive Leadership"
+    },
+    {
+      "id": "2173970",
+      "name": "SNG People & Culture"
+    },
+    {
+      "id": "2173969",
+      "name": "SNG Advisory"
+    },
+    {
+      "id": "2173968",
+      "name": "SNG Tax Services"
+    },
+    {
+      "id": "2173967",
+      "name": "SNG General Assurance"
+    },
+    {
+      "id": "2173966",
+      "name": "SNG Executive Leadership"
+    }
+  ],
+  "legal_entities": [
+    {
+      "id": "450389",
+      "legal_name": "France Entity",
+      "currency": "EUR"
+    },
+    {
+      "id": "450228",
+      "legal_name": "Barcelona Legal entity",
+      "currency": "GBP"
+    },
+    {
+      "id": "460541",
+      "legal_name": "Grant Thornton Nigeria",
+      "currency": "NGN"
+    },
+    {
+      "id": "450229",
+      "legal_name": "Valencia Legal entity",
+      "currency": "USD"
+    },
+    {
+      "id": "459104",
+      "legal_name": "SNG Grant Thornton Advisory",
+      "currency": "ZAR"
+    },
+    {
+      "id": "459103",
+      "legal_name": "SNG Grant Thornton Inc.",
+      "currency": "ZAR"
+    }
+  ],
+  "post_groups": [
+    {
+      "id": "443914",
+      "title": "Compliance & Legal Updates"
+    },
+    {
+      "id": "443851",
+      "title": "Celebrations"
+    },
+    {
+      "id": "443850",
+      "title": "Company announcements"
+    }
+  ],
+  "cast_resolution": [
+    {
+      "full_name": "Agnes Dire",
+      "group": "leadership",
+      "role_title": "Chief Executive Officer",
+      "found": true,
+      "rename_from": "Hellen Howard",
+      "rename_from_found": false,
+      "employee_id": "6981605"
+    },
+    {
+      "full_name": "Neridha Moodley",
+      "group": "leadership",
+      "role_title": "Director & Leader, People & Culture",
+      "found": true,
+      "rename_from": "Maria Lopez",
+      "rename_from_found": false,
+      "employee_id": "6986098"
+    },
+    {
+      "full_name": "Aaron Mthimunye",
+      "group": "leadership",
+      "role_title": "Managing Director — General Assurance",
+      "found": true,
+      "rename_from": "Adan Garcia",
+      "rename_from_found": false,
+      "employee_id": "6986097"
+    },
+    {
+      "full_name": "Alex Philippou",
+      "group": "leadership",
+      "role_title": "CFO & Head of International Business Centre",
+      "found": true,
+      "rename_from": "Rhys Rowntree",
+      "rename_from_found": false,
+      "employee_id": "6981912"
+    },
+    {
+      "full_name": "Oupa Mbokodo",
+      "group": "leadership",
+      "role_title": "Managing Director — Advisory",
+      "found": true,
+      "rename_from": "Liam Lockhart",
+      "rename_from_found": false,
+      "employee_id": "6981910"
+    },
+    {
+      "full_name": "Khanyisa Cingo-Ngandu",
+      "group": "leadership",
+      "role_title": "Director & Head of Tax",
+      "found": true,
+      "rename_from": "Priya Patel",
+      "rename_from_found": false,
+      "employee_id": "6981908"
+    },
+    {
+      "full_name": "Thabo Molefe",
+      "group": "manager",
+      "role_title": "Audit Manager — Midrand",
+      "found": true,
+      "rename_from": "Dermot Doyle",
+      "rename_from_found": false,
+      "employee_id": "6981906"
+    },
+    {
+      "full_name": "Lerato Dlamini",
+      "group": "trainee",
+      "role_title": "First-Year Trainee Accountant (SAICA)",
+      "found": true,
+      "rename_from": "Gemma Grant",
+      "rename_from_found": false,
+      "employee_id": "6981904"
+    },
+    {
+      "full_name": "Sipho Nkosi",
+      "group": "professional",
+      "role_title": "Tax Senior Specialist",
+      "found": true,
+      "rename_from": "Warren Whitfield",
+      "rename_from_found": false,
+      "employee_id": "6981903"
+    },
+    {
+      "full_name": "Fatima Hendricks",
+      "group": "staff",
+      "role_title": "People & Culture HRBP",
+      "found": true,
+      "rename_from": "Marla Mercer",
+      "rename_from_found": false,
+      "employee_id": "6981860"
+    },
+    {
+      "full_name": "Nomsa Khumalo",
+      "group": "manager",
+      "role_title": "Senior Manager — Cape Town",
+      "found": true,
+      "rename_from": "Jessica Rivera",
+      "rename_from_found": false,
+      "employee_id": "6981787"
+    },
+    {
+      "full_name": "Johan van der Berg",
+      "group": "professional",
+      "role_title": "Advisory Consultant",
+      "found": true,
+      "rename_from": "David Thompson",
+      "rename_from_found": false,
+      "employee_id": "6981781"
+    },
+    {
+      "full_name": "Precious Mabena",
+      "group": "trainee",
+      "role_title": "Second-Year Trainee — Durban",
+      "found": true,
+      "rename_from": "Ashley Nguyen",
+      "rename_from_found": false,
+      "employee_id": "6981776"
+    },
+    {
+      "full_name": "Mandla Zulu",
+      "group": "professional",
+      "role_title": "Assurance Senior — Midrand",
+      "found": true,
+      "rename_from": "Michael Carter",
+      "rename_from_found": false,
+      "employee_id": "6981770"
+    },
+    {
+      "full_name": "Ayanda Mthembu",
+      "group": "staff",
+      "role_title": "People Operations Coordinator",
+      "found": true,
+      "rename_from": "Samuel Stone",
+      "rename_from_found": false,
+      "employee_id": "6981762"
+    },
+    {
+      "full_name": "Kabelo Motsepe",
+      "group": "staff",
+      "role_title": "Finance Analyst — IBC",
+      "found": true,
+      "rename_from": "Stephanie Sullivan",
+      "rename_from_found": false,
+      "employee_id": "6981759"
+    }
+  ]
+}

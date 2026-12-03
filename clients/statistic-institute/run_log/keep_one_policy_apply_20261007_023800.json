@@ -1,0 +1,1790 @@
+{
+  "assignments_total": 98,
+  "employees_total": 56,
+  "delete": [
+    {
+      "employee_id": "6375925",
+      "employee_name": "Hellen Howard",
+      "assignment_id": "6278908",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-08-02",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2024-08-03",
+      "skip": "already starts before SIJ"
+    },
+    {
+      "employee_id": "6375931",
+      "employee_name": "Charles Carter",
+      "assignment_id": "6278914",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2017-09-06",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2017-09-06",
+      "new_effective_at": "2017-09-05"
+    },
+    {
+      "employee_id": "6375934",
+      "employee_name": "Daisy Dawson",
+      "assignment_id": "6278918",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2017-12-22",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2017-12-22",
+      "new_effective_at": "2017-12-21"
+    },
+    {
+      "employee_id": "6375938",
+      "employee_name": "Laura Lewis",
+      "assignment_id": "6278923",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2020-03-08",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2020-03-08",
+      "new_effective_at": "2020-03-07"
+    },
+    {
+      "employee_id": "6375942",
+      "employee_name": "Jack Johnson",
+      "assignment_id": "6278928",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2025-11-30",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2025-11-30",
+      "new_effective_at": "2025-11-29"
+    },
+    {
+      "employee_id": "6375951",
+      "employee_name": "Clara Cooper",
+      "assignment_id": "6278935",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2018-01-30",
+      "kept_policy": "SIJ Vacation Worked Time",
+      "kept_effective_at": "2026-01-01",
+      "skip": "already starts before SIJ"
+    },
+    {
+      "employee_id": "6375954",
+      "employee_name": "James Jones",
+      "assignment_id": "6278939",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2026-02-04",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2026-02-04",
+      "new_effective_at": "2026-02-03"
+    },
+    {
+      "employee_id": "6375958",
+      "employee_name": "Felicity Ford",
+      "assignment_id": "6278942",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2024-03-08",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2024-03-08",
+      "new_effective_at": "2024-03-07"
+    },
+    {
+      "employee_id": "6375967",
+      "employee_name": "Cristopher Clarke",
+      "assignment_id": "6278951",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2018-02-28",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2018-02-28",
+      "new_effective_at": "2018-02-27"
+    },
+    {
+      "employee_id": "6375969",
+      "employee_name": "Bernarda Baker",
+      "assignment_id": "6278953",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2022-12-30",
+      "kept_policy": "SIJ Vacation Worked Time",
+      "kept_effective_at": "2026-01-01",
+      "skip": "already starts before SIJ"
+    },
+    {
+      "employee_id": "6375972",
+      "employee_name": "Alice Anderson",
+      "assignment_id": "6278956",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-05-07",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-05-07",
+      "new_effective_at": "2023-05-06"
+    },
+    {
+      "employee_id": "6375978",
+      "employee_name": "Amelia Adams",
+      "assignment_id": "6278962",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-10-11",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-10-11",
+      "new_effective_at": "2026-10-10"
+    },
+    {
+      "employee_id": "6375983",
+      "employee_name": "Calvin Collins",
+      "assignment_id": "6278967",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2018-03-09",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2018-03-09",
+      "new_effective_at": "2018-03-08"
+    },
+    {
+      "employee_id": "6375987",
+      "employee_name": "Diana Davis",
+      "assignment_id": "6278971",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2022-07-05",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2022-07-05",
+      "new_effective_at": "2022-07-04"
+    },
+    {
+      "employee_id": "6375991",
+      "employee_name": "Peter Price",
+      "assignment_id": "6278975",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-03-04",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-03-04",
+      "new_effective_at": "2023-03-03"
+    },
+    {
+      "employee_id": "6375995",
+      "employee_name": "Megan Moore",
+      "assignment_id": "6278979",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2025-10-16",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2025-10-16",
+      "new_effective_at": "2025-10-15"
+    },
+    {
+      "employee_id": "6376003",
+      "employee_name": "Sarah Smith",
+      "assignment_id": "6279025",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-07-23",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2023-07-23",
+      "new_effective_at": "2023-07-22"
+    },
+    {
+      "employee_id": "6376052",
+      "employee_name": "Steven Scott",
+      "assignment_id": "6279035",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-10-02",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-10-02",
+      "new_effective_at": "2023-10-01"
+    },
+    {
+      "employee_id": "6376058",
+      "employee_name": "Ian Irving",
+      "assignment_id": "6279041",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-09-02",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-09-02",
+      "new_effective_at": "2021-09-01"
+    },
+    {
+      "employee_id": "6376063",
+      "employee_name": "Isabel Ingram",
+      "assignment_id": "6279046",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-05-26",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2024-05-26",
+      "new_effective_at": "2024-05-25"
+    },
+    {
+      "employee_id": "6376070",
+      "employee_name": "Hannah Harris",
+      "assignment_id": "6279053",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-24",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-01-24",
+      "new_effective_at": "2026-01-23"
+    },
+    {
+      "employee_id": "6376075",
+      "employee_name": "Simon Sanders",
+      "assignment_id": "6279059",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2018-04-28",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2018-04-28",
+      "new_effective_at": "2018-04-27"
+    },
+    {
+      "employee_id": "6376081",
+      "employee_name": "Charlie Cooper",
+      "assignment_id": "6279063",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2025-01-28",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2025-01-28",
+      "new_effective_at": "2025-01-27"
+    },
+    {
+      "employee_id": "6376087",
+      "employee_name": "Samantha Stevens",
+      "assignment_id": "6279069",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2021-01-10",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2021-01-10",
+      "new_effective_at": "2021-01-09"
+    },
+    {
+      "employee_id": "6376091",
+      "employee_name": "Nathan Nichols",
+      "assignment_id": "6279073",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2022-02-14",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2022-02-14",
+      "new_effective_at": "2022-02-13"
+    },
+    {
+      "employee_id": "6376096",
+      "employee_name": "Sophie Simmons",
+      "assignment_id": "6279078",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2024-11-19",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2024-11-19",
+      "new_effective_at": "2024-11-18"
+    },
+    {
+      "employee_id": "6376106",
+      "employee_name": "Nicholas Newton",
+      "assignment_id": "6279088",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-03-08",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-03-08",
+      "new_effective_at": "2021-03-07"
+    },
+    {
+      "employee_id": "6376112",
+      "employee_name": "Natalie Norton",
+      "assignment_id": "6279095",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-05-22",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-05-22",
+      "new_effective_at": "2023-05-21"
+    },
+    {
+      "employee_id": "6376125",
+      "employee_name": "Nora Nelson",
+      "assignment_id": "6279107",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2024-09-01",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2024-09-01",
+      "new_effective_at": "2024-08-31"
+    },
+    {
+      "employee_id": "6376133",
+      "employee_name": "Noah Norris",
+      "assignment_id": "6279113",
+      "policy_id": "366458",
+      "policy_name": "Trainees - Time off policy",
+      "effective_at": "2026-03-03",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-03-03",
+      "new_effective_at": "2026-03-02"
+    },
+    {
+      "employee_id": "6376137",
+      "employee_name": "Susan Stanley",
+      "assignment_id": "6279128",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-05-02",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-05-02",
+      "new_effective_at": "2021-05-01"
+    },
+    {
+      "employee_id": "6376200",
+      "employee_name": "Stephanie Sullivan",
+      "assignment_id": "6279190",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-11-06",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-11-06",
+      "new_effective_at": "2023-11-05"
+    },
+    {
+      "employee_id": "6376217",
+      "employee_name": "Samuel Stone",
+      "assignment_id": "6279197",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2025-12-08",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2025-12-08",
+      "new_effective_at": "2025-12-07"
+    },
+    {
+      "employee_id": "6376224",
+      "employee_name": "Michael Carter",
+      "assignment_id": "6279205",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2026-09-16",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-09-16",
+      "new_effective_at": "2026-09-15"
+    },
+    {
+      "employee_id": "6376230",
+      "employee_name": "Ashley Nguyen",
+      "assignment_id": "6279208",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-09-09",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2026-09-09",
+      "new_effective_at": "2026-09-08"
+    },
+    {
+      "employee_id": "6376234",
+      "employee_name": "David Thompson",
+      "assignment_id": "6279212",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-08-14",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-08-14",
+      "new_effective_at": "2026-08-13"
+    },
+    {
+      "employee_id": "6376239",
+      "employee_name": "Jessica Rivera",
+      "assignment_id": "6279214",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-06-16",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-06-16",
+      "new_effective_at": "2026-06-15"
+    },
+    {
+      "employee_id": "6376261",
+      "employee_name": "Preston Pike",
+      "assignment_id": "6279237",
+      "policy_id": "366458",
+      "policy_name": "Trainees - Time off policy",
+      "effective_at": "2024-03-08",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2024-03-08",
+      "new_effective_at": "2024-03-07"
+    },
+    {
+      "employee_id": "6376262",
+      "employee_name": "Marla Mercer",
+      "assignment_id": "6279239",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2023-01-25",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-01-25",
+      "new_effective_at": "2023-01-24"
+    },
+    {
+      "employee_id": "6376602",
+      "employee_name": "Nadia Backfield",
+      "assignment_id": "6279451",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-09-11",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-09-11",
+      "new_effective_at": "2026-09-10"
+    },
+    {
+      "employee_id": "6376909",
+      "employee_name": "Adan Garcia",
+      "assignment_id": "6279726",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-11",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-01-11",
+      "new_effective_at": "2026-01-10"
+    },
+    {
+      "employee_id": "6376910",
+      "employee_name": "Maria Lopez",
+      "assignment_id": "6279727",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-11",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-01-11",
+      "new_effective_at": "2026-01-10"
+    }
+  ],
+  "keep": [
+    {
+      "employee_id": "6375925",
+      "employee_name": "Hellen Howard",
+      "assignment_id": "6289318",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2024-08-03"
+    },
+    {
+      "employee_id": "6375931",
+      "employee_name": "Charles Carter",
+      "assignment_id": "6289319",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2017-09-06"
+    },
+    {
+      "employee_id": "6375934",
+      "employee_name": "Daisy Dawson",
+      "assignment_id": "6289320",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2017-12-22"
+    },
+    {
+      "employee_id": "6375938",
+      "employee_name": "Laura Lewis",
+      "assignment_id": "6289322",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2020-03-08"
+    },
+    {
+      "employee_id": "6375942",
+      "employee_name": "Jack Johnson",
+      "assignment_id": "6289324",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2025-11-30"
+    },
+    {
+      "employee_id": "6375951",
+      "employee_name": "Clara Cooper",
+      "assignment_id": "6969974",
+      "policy_name": "SIJ Vacation Worked Time",
+      "effective_at": "2026-01-01"
+    },
+    {
+      "employee_id": "6375954",
+      "employee_name": "James Jones",
+      "assignment_id": "6289326",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2026-02-04"
+    },
+    {
+      "employee_id": "6375958",
+      "employee_name": "Felicity Ford",
+      "assignment_id": "6289327",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2024-03-08"
+    },
+    {
+      "employee_id": "6375967",
+      "employee_name": "Cristopher Clarke",
+      "assignment_id": "6289328",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2018-02-28"
+    },
+    {
+      "employee_id": "6375969",
+      "employee_name": "Bernarda Baker",
+      "assignment_id": "6947944",
+      "policy_name": "SIJ Vacation Worked Time",
+      "effective_at": "2026-01-01"
+    },
+    {
+      "employee_id": "6375972",
+      "employee_name": "Alice Anderson",
+      "assignment_id": "6289330",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2023-05-07"
+    },
+    {
+      "employee_id": "6375978",
+      "employee_name": "Amelia Adams",
+      "assignment_id": "6289331",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2026-10-11"
+    },
+    {
+      "employee_id": "6375983",
+      "employee_name": "Calvin Collins",
+      "assignment_id": "6289332",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2018-03-09"
+    },
+    {
+      "employee_id": "6375987",
+      "employee_name": "Diana Davis",
+      "assignment_id": "6289333",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2022-07-05"
+    },
+    {
+      "employee_id": "6375991",
+      "employee_name": "Peter Price",
+      "assignment_id": "6289334",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2023-03-04"
+    },
+    {
+      "employee_id": "6375995",
+      "employee_name": "Megan Moore",
+      "assignment_id": "6289335",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2025-10-16"
+    },
+    {
+      "employee_id": "6376003",
+      "employee_name": "Sarah Smith",
+      "assignment_id": "6289336",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2023-07-23"
+    },
+    {
+      "employee_id": "6376052",
+      "employee_name": "Steven Scott",
+      "assignment_id": "6975161",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2023-10-02"
+    },
+    {
+      "employee_id": "6376058",
+      "employee_name": "Ian Irving",
+      "assignment_id": "6289338",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2021-09-02"
+    },
+    {
+      "employee_id": "6376063",
+      "employee_name": "Isabel Ingram",
+      "assignment_id": "6289339",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2024-05-26"
+    },
+    {
+      "employee_id": "6376070",
+      "employee_name": "Hannah Harris",
+      "assignment_id": "6289340",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2026-01-24"
+    },
+    {
+      "employee_id": "6376075",
+      "employee_name": "Simon Sanders",
+      "assignment_id": "6289341",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2018-04-28"
+    },
+    {
+      "employee_id": "6376081",
+      "employee_name": "Charlie Cooper",
+      "assignment_id": "6289342",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2025-01-28"
+    },
+    {
+      "employee_id": "6376087",
+      "employee_name": "Samantha Stevens",
+      "assignment_id": "6289343",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2021-01-10"
+    },
+    {
+      "employee_id": "6376091",
+      "employee_name": "Nathan Nichols",
+      "assignment_id": "6289344",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2022-02-14"
+    },
+    {
+      "employee_id": "6376096",
+      "employee_name": "Sophie Simmons",
+      "assignment_id": "6289345",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2024-11-19"
+    },
+    {
+      "employee_id": "6376106",
+      "employee_name": "Nicholas Newton",
+      "assignment_id": "6289346",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2021-03-08"
+    },
+    {
+      "employee_id": "6376112",
+      "employee_name": "Natalie Norton",
+      "assignment_id": "6289347",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2023-05-22"
+    },
+    {
+      "employee_id": "6376125",
+      "employee_name": "Nora Nelson",
+      "assignment_id": "6289348",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2024-09-01"
+    },
+    {
+      "employee_id": "6376133",
+      "employee_name": "Noah Norris",
+      "assignment_id": "6289349",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2026-03-03"
+    },
+    {
+      "employee_id": "6376137",
+      "employee_name": "Susan Stanley",
+      "assignment_id": "6289350",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2021-05-02"
+    },
+    {
+      "employee_id": "6376200",
+      "employee_name": "Stephanie Sullivan",
+      "assignment_id": "6289351",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2023-11-06"
+    },
+    {
+      "employee_id": "6376217",
+      "employee_name": "Samuel Stone",
+      "assignment_id": "6289352",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2025-12-08"
+    },
+    {
+      "employee_id": "6376224",
+      "employee_name": "Michael Carter",
+      "assignment_id": "6289353",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2026-09-16"
+    },
+    {
+      "employee_id": "6376230",
+      "employee_name": "Ashley Nguyen",
+      "assignment_id": "6289354",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2026-09-09"
+    },
+    {
+      "employee_id": "6376234",
+      "employee_name": "David Thompson",
+      "assignment_id": "6289355",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2026-08-14"
+    },
+    {
+      "employee_id": "6376239",
+      "employee_name": "Jessica Rivera",
+      "assignment_id": "6289356",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2026-06-16"
+    },
+    {
+      "employee_id": "6376261",
+      "employee_name": "Preston Pike",
+      "assignment_id": "6289357",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2024-03-08"
+    },
+    {
+      "employee_id": "6376262",
+      "employee_name": "Marla Mercer",
+      "assignment_id": "6289358",
+      "policy_name": "SIJ Vacation 21 days (15-25y)",
+      "effective_at": "2023-01-25"
+    },
+    {
+      "employee_id": "6376602",
+      "employee_name": "Nadia Backfield",
+      "assignment_id": "6289359",
+      "policy_name": "SIJ Vacation 25 days",
+      "effective_at": "2026-09-11"
+    },
+    {
+      "employee_id": "6376909",
+      "employee_name": "Adan Garcia",
+      "assignment_id": "6289360",
+      "policy_name": "SIJ Vacation 15 days",
+      "effective_at": "2026-01-11"
+    },
+    {
+      "employee_id": "6376910",
+      "employee_name": "Maria Lopez",
+      "assignment_id": "6289361",
+      "policy_name": "SIJ Vacation 20 days",
+      "effective_at": "2026-01-11"
+    }
+  ],
+  "already_one": [
+    {
+      "employee_id": "6375946",
+      "employee_name": "Fiona Fletcher",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-11-15"
+    },
+    {
+      "employee_id": "6375962",
+      "employee_name": "Matt Spencer",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2020-09-27"
+    },
+    {
+      "employee_id": "6376102",
+      "employee_name": "Emily Edwards",
+      "policy_name": "Time off policy",
+      "effective_at": "2022-05-24"
+    },
+    {
+      "employee_id": "6376221",
+      "employee_name": "Scott Spencer",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2022-09-06"
+    },
+    {
+      "employee_id": "6376241",
+      "employee_name": "Nolan Norris",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-01-30"
+    },
+    {
+      "employee_id": "6376243",
+      "employee_name": "Nina Nash",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-11-05"
+    },
+    {
+      "employee_id": "6376247",
+      "employee_name": "Sabrina Sawyer",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-07-20"
+    },
+    {
+      "employee_id": "6376252",
+      "employee_name": "Silas Sutton",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-05-02"
+    },
+    {
+      "employee_id": "6376256",
+      "employee_name": "Sonia Sharpe",
+      "policy_name": "Time off policy",
+      "effective_at": "2025-03-25"
+    },
+    {
+      "employee_id": "6376266",
+      "employee_name": "Elena Egan",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-11-03"
+    },
+    {
+      "employee_id": "6376271",
+      "employee_name": "Edward Ellis",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-09-30"
+    },
+    {
+      "employee_id": "6376275",
+      "employee_name": "Ivan Ingram",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-05-19"
+    },
+    {
+      "employee_id": "6376279",
+      "employee_name": "Owen Oakley",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-11-06"
+    },
+    {
+      "employee_id": "6376282",
+      "employee_name": "Tessa Todd",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-07-28"
+    }
+  ],
+  "no_sij_but_several": [],
+  "no_policy": [],
+  "dry_run": false,
+  "started_at": "2026-10-07T00:37:53.183807+00:00",
+  "shift": [
+    {
+      "employee_id": "6375931",
+      "employee_name": "Charles Carter",
+      "assignment_id": "6278914",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2017-09-06",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2017-09-06",
+      "new_effective_at": "2017-09-05"
+    },
+    {
+      "employee_id": "6375934",
+      "employee_name": "Daisy Dawson",
+      "assignment_id": "6278918",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2017-12-22",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2017-12-22",
+      "new_effective_at": "2017-12-21"
+    },
+    {
+      "employee_id": "6375938",
+      "employee_name": "Laura Lewis",
+      "assignment_id": "6278923",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2020-03-08",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2020-03-08",
+      "new_effective_at": "2020-03-07"
+    },
+    {
+      "employee_id": "6375942",
+      "employee_name": "Jack Johnson",
+      "assignment_id": "6278928",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2025-11-30",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2025-11-30",
+      "new_effective_at": "2025-11-29"
+    },
+    {
+      "employee_id": "6375954",
+      "employee_name": "James Jones",
+      "assignment_id": "6278939",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2026-02-04",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2026-02-04",
+      "new_effective_at": "2026-02-03"
+    },
+    {
+      "employee_id": "6375958",
+      "employee_name": "Felicity Ford",
+      "assignment_id": "6278942",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2024-03-08",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2024-03-08",
+      "new_effective_at": "2024-03-07"
+    },
+    {
+      "employee_id": "6375967",
+      "employee_name": "Cristopher Clarke",
+      "assignment_id": "6278951",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2018-02-28",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2018-02-28",
+      "new_effective_at": "2018-02-27"
+    },
+    {
+      "employee_id": "6375972",
+      "employee_name": "Alice Anderson",
+      "assignment_id": "6278956",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-05-07",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-05-07",
+      "new_effective_at": "2023-05-06"
+    },
+    {
+      "employee_id": "6375978",
+      "employee_name": "Amelia Adams",
+      "assignment_id": "6278962",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-10-11",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-10-11",
+      "new_effective_at": "2026-10-10"
+    },
+    {
+      "employee_id": "6375983",
+      "employee_name": "Calvin Collins",
+      "assignment_id": "6278967",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2018-03-09",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2018-03-09",
+      "new_effective_at": "2018-03-08"
+    },
+    {
+      "employee_id": "6375987",
+      "employee_name": "Diana Davis",
+      "assignment_id": "6278971",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2022-07-05",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2022-07-05",
+      "new_effective_at": "2022-07-04"
+    },
+    {
+      "employee_id": "6375991",
+      "employee_name": "Peter Price",
+      "assignment_id": "6278975",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-03-04",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-03-04",
+      "new_effective_at": "2023-03-03"
+    },
+    {
+      "employee_id": "6375995",
+      "employee_name": "Megan Moore",
+      "assignment_id": "6278979",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2025-10-16",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2025-10-16",
+      "new_effective_at": "2025-10-15"
+    },
+    {
+      "employee_id": "6376003",
+      "employee_name": "Sarah Smith",
+      "assignment_id": "6279025",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-07-23",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2023-07-23",
+      "new_effective_at": "2023-07-22"
+    },
+    {
+      "employee_id": "6376052",
+      "employee_name": "Steven Scott",
+      "assignment_id": "6279035",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-10-02",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-10-02",
+      "new_effective_at": "2023-10-01"
+    },
+    {
+      "employee_id": "6376058",
+      "employee_name": "Ian Irving",
+      "assignment_id": "6279041",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-09-02",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-09-02",
+      "new_effective_at": "2021-09-01"
+    },
+    {
+      "employee_id": "6376063",
+      "employee_name": "Isabel Ingram",
+      "assignment_id": "6279046",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-05-26",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2024-05-26",
+      "new_effective_at": "2024-05-25"
+    },
+    {
+      "employee_id": "6376070",
+      "employee_name": "Hannah Harris",
+      "assignment_id": "6279053",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-24",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-01-24",
+      "new_effective_at": "2026-01-23"
+    },
+    {
+      "employee_id": "6376075",
+      "employee_name": "Simon Sanders",
+      "assignment_id": "6279059",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2018-04-28",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2018-04-28",
+      "new_effective_at": "2018-04-27"
+    },
+    {
+      "employee_id": "6376081",
+      "employee_name": "Charlie Cooper",
+      "assignment_id": "6279063",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2025-01-28",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2025-01-28",
+      "new_effective_at": "2025-01-27"
+    },
+    {
+      "employee_id": "6376087",
+      "employee_name": "Samantha Stevens",
+      "assignment_id": "6279069",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2021-01-10",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2021-01-10",
+      "new_effective_at": "2021-01-09"
+    },
+    {
+      "employee_id": "6376091",
+      "employee_name": "Nathan Nichols",
+      "assignment_id": "6279073",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2022-02-14",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2022-02-14",
+      "new_effective_at": "2022-02-13"
+    },
+    {
+      "employee_id": "6376096",
+      "employee_name": "Sophie Simmons",
+      "assignment_id": "6279078",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2024-11-19",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2024-11-19",
+      "new_effective_at": "2024-11-18"
+    },
+    {
+      "employee_id": "6376106",
+      "employee_name": "Nicholas Newton",
+      "assignment_id": "6279088",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-03-08",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-03-08",
+      "new_effective_at": "2021-03-07"
+    },
+    {
+      "employee_id": "6376112",
+      "employee_name": "Natalie Norton",
+      "assignment_id": "6279095",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-05-22",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-05-22",
+      "new_effective_at": "2023-05-21"
+    },
+    {
+      "employee_id": "6376125",
+      "employee_name": "Nora Nelson",
+      "assignment_id": "6279107",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2024-09-01",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2024-09-01",
+      "new_effective_at": "2024-08-31"
+    },
+    {
+      "employee_id": "6376133",
+      "employee_name": "Noah Norris",
+      "assignment_id": "6279113",
+      "policy_id": "366458",
+      "policy_name": "Trainees - Time off policy",
+      "effective_at": "2026-03-03",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-03-03",
+      "new_effective_at": "2026-03-02"
+    },
+    {
+      "employee_id": "6376137",
+      "employee_name": "Susan Stanley",
+      "assignment_id": "6279128",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-05-02",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-05-02",
+      "new_effective_at": "2021-05-01"
+    },
+    {
+      "employee_id": "6376200",
+      "employee_name": "Stephanie Sullivan",
+      "assignment_id": "6279190",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-11-06",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-11-06",
+      "new_effective_at": "2023-11-05"
+    },
+    {
+      "employee_id": "6376217",
+      "employee_name": "Samuel Stone",
+      "assignment_id": "6279197",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2025-12-08",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2025-12-08",
+      "new_effective_at": "2025-12-07"
+    },
+    {
+      "employee_id": "6376224",
+      "employee_name": "Michael Carter",
+      "assignment_id": "6279205",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2026-09-16",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-09-16",
+      "new_effective_at": "2026-09-15"
+    },
+    {
+      "employee_id": "6376230",
+      "employee_name": "Ashley Nguyen",
+      "assignment_id": "6279208",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-09-09",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2026-09-09",
+      "new_effective_at": "2026-09-08"
+    },
+    {
+      "employee_id": "6376234",
+      "employee_name": "David Thompson",
+      "assignment_id": "6279212",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-08-14",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-08-14",
+      "new_effective_at": "2026-08-13"
+    },
+    {
+      "employee_id": "6376239",
+      "employee_name": "Jessica Rivera",
+      "assignment_id": "6279214",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-06-16",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-06-16",
+      "new_effective_at": "2026-06-15"
+    },
+    {
+      "employee_id": "6376261",
+      "employee_name": "Preston Pike",
+      "assignment_id": "6279237",
+      "policy_id": "366458",
+      "policy_name": "Trainees - Time off policy",
+      "effective_at": "2024-03-08",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2024-03-08",
+      "new_effective_at": "2024-03-07"
+    },
+    {
+      "employee_id": "6376262",
+      "employee_name": "Marla Mercer",
+      "assignment_id": "6279239",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2023-01-25",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-01-25",
+      "new_effective_at": "2023-01-24"
+    },
+    {
+      "employee_id": "6376602",
+      "employee_name": "Nadia Backfield",
+      "assignment_id": "6279451",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-09-11",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-09-11",
+      "new_effective_at": "2026-09-10"
+    },
+    {
+      "employee_id": "6376909",
+      "employee_name": "Adan Garcia",
+      "assignment_id": "6279726",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-11",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-01-11",
+      "new_effective_at": "2026-01-10"
+    },
+    {
+      "employee_id": "6376910",
+      "employee_name": "Maria Lopez",
+      "assignment_id": "6279727",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-11",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-01-11",
+      "new_effective_at": "2026-01-10"
+    }
+  ],
+  "already_before_sij": [
+    {
+      "employee_id": "6375925",
+      "employee_name": "Hellen Howard",
+      "assignment_id": "6278908",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-08-02",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2024-08-03",
+      "skip": "already starts before SIJ"
+    },
+    {
+      "employee_id": "6375951",
+      "employee_name": "Clara Cooper",
+      "assignment_id": "6278935",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2018-01-30",
+      "kept_policy": "SIJ Vacation Worked Time",
+      "kept_effective_at": "2026-01-01",
+      "skip": "already starts before SIJ"
+    },
+    {
+      "employee_id": "6375969",
+      "employee_name": "Bernarda Baker",
+      "assignment_id": "6278953",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2022-12-30",
+      "kept_policy": "SIJ Vacation Worked Time",
+      "kept_effective_at": "2026-01-01",
+      "skip": "already starts before SIJ"
+    }
+  ],
+  "shifted": [
+    {
+      "employee_id": "6375931",
+      "employee_name": "Charles Carter",
+      "assignment_id": "6278914",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2017-09-06",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2017-09-06",
+      "new_effective_at": "2017-09-05",
+      "status": 200
+    },
+    {
+      "employee_id": "6375934",
+      "employee_name": "Daisy Dawson",
+      "assignment_id": "6278918",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2017-12-22",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2017-12-22",
+      "new_effective_at": "2017-12-21",
+      "status": 200
+    },
+    {
+      "employee_id": "6375938",
+      "employee_name": "Laura Lewis",
+      "assignment_id": "6278923",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2020-03-08",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2020-03-08",
+      "new_effective_at": "2020-03-07",
+      "status": 200
+    },
+    {
+      "employee_id": "6375942",
+      "employee_name": "Jack Johnson",
+      "assignment_id": "6278928",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2025-11-30",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2025-11-30",
+      "new_effective_at": "2025-11-29",
+      "status": 200
+    },
+    {
+      "employee_id": "6375954",
+      "employee_name": "James Jones",
+      "assignment_id": "6278939",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2026-02-04",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2026-02-04",
+      "new_effective_at": "2026-02-03",
+      "status": 200
+    },
+    {
+      "employee_id": "6375958",
+      "employee_name": "Felicity Ford",
+      "assignment_id": "6278942",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2024-03-08",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2024-03-08",
+      "new_effective_at": "2024-03-07",
+      "status": 200
+    },
+    {
+      "employee_id": "6375967",
+      "employee_name": "Cristopher Clarke",
+      "assignment_id": "6278951",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2018-02-28",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2018-02-28",
+      "new_effective_at": "2018-02-27",
+      "status": 200
+    },
+    {
+      "employee_id": "6375972",
+      "employee_name": "Alice Anderson",
+      "assignment_id": "6278956",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-05-07",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-05-07",
+      "new_effective_at": "2023-05-06",
+      "status": 200
+    },
+    {
+      "employee_id": "6375978",
+      "employee_name": "Amelia Adams",
+      "assignment_id": "6278962",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-10-11",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-10-11",
+      "new_effective_at": "2026-10-10",
+      "status": 200
+    },
+    {
+      "employee_id": "6375983",
+      "employee_name": "Calvin Collins",
+      "assignment_id": "6278967",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2018-03-09",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2018-03-09",
+      "new_effective_at": "2018-03-08",
+      "status": 200
+    },
+    {
+      "employee_id": "6375987",
+      "employee_name": "Diana Davis",
+      "assignment_id": "6278971",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2022-07-05",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2022-07-05",
+      "new_effective_at": "2022-07-04",
+      "status": 200
+    },
+    {
+      "employee_id": "6375991",
+      "employee_name": "Peter Price",
+      "assignment_id": "6278975",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-03-04",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-03-04",
+      "new_effective_at": "2023-03-03",
+      "status": 200
+    },
+    {
+      "employee_id": "6375995",
+      "employee_name": "Megan Moore",
+      "assignment_id": "6278979",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2025-10-16",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2025-10-16",
+      "new_effective_at": "2025-10-15",
+      "status": 200
+    },
+    {
+      "employee_id": "6376003",
+      "employee_name": "Sarah Smith",
+      "assignment_id": "6279025",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-07-23",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2023-07-23",
+      "new_effective_at": "2023-07-22",
+      "status": 200
+    },
+    {
+      "employee_id": "6376052",
+      "employee_name": "Steven Scott",
+      "assignment_id": "6279035",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-10-02",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-10-02",
+      "new_effective_at": "2023-10-01",
+      "status": 200
+    },
+    {
+      "employee_id": "6376058",
+      "employee_name": "Ian Irving",
+      "assignment_id": "6279041",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-09-02",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-09-02",
+      "new_effective_at": "2021-09-01",
+      "status": 200
+    },
+    {
+      "employee_id": "6376063",
+      "employee_name": "Isabel Ingram",
+      "assignment_id": "6279046",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2024-05-26",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2024-05-26",
+      "new_effective_at": "2024-05-25",
+      "status": 200
+    },
+    {
+      "employee_id": "6376070",
+      "employee_name": "Hannah Harris",
+      "assignment_id": "6279053",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-24",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-01-24",
+      "new_effective_at": "2026-01-23",
+      "status": 200
+    },
+    {
+      "employee_id": "6376075",
+      "employee_name": "Simon Sanders",
+      "assignment_id": "6279059",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2018-04-28",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2018-04-28",
+      "new_effective_at": "2018-04-27",
+      "status": 200
+    },
+    {
+      "employee_id": "6376081",
+      "employee_name": "Charlie Cooper",
+      "assignment_id": "6279063",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2025-01-28",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2025-01-28",
+      "new_effective_at": "2025-01-27",
+      "status": 200
+    },
+    {
+      "employee_id": "6376087",
+      "employee_name": "Samantha Stevens",
+      "assignment_id": "6279069",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2021-01-10",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2021-01-10",
+      "new_effective_at": "2021-01-09",
+      "status": 200
+    },
+    {
+      "employee_id": "6376091",
+      "employee_name": "Nathan Nichols",
+      "assignment_id": "6279073",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2022-02-14",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2022-02-14",
+      "new_effective_at": "2022-02-13",
+      "status": 200
+    },
+    {
+      "employee_id": "6376096",
+      "employee_name": "Sophie Simmons",
+      "assignment_id": "6279078",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2024-11-19",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2024-11-19",
+      "new_effective_at": "2024-11-18",
+      "status": 200
+    },
+    {
+      "employee_id": "6376106",
+      "employee_name": "Nicholas Newton",
+      "assignment_id": "6279088",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-03-08",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-03-08",
+      "new_effective_at": "2021-03-07",
+      "status": 200
+    },
+    {
+      "employee_id": "6376112",
+      "employee_name": "Natalie Norton",
+      "assignment_id": "6279095",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2023-05-22",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-05-22",
+      "new_effective_at": "2023-05-21",
+      "status": 200
+    },
+    {
+      "employee_id": "6376125",
+      "employee_name": "Nora Nelson",
+      "assignment_id": "6279107",
+      "policy_id": "366459",
+      "policy_name": "Hybrid - Time off policy",
+      "effective_at": "2024-09-01",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2024-09-01",
+      "new_effective_at": "2024-08-31",
+      "status": 200
+    },
+    {
+      "employee_id": "6376133",
+      "employee_name": "Noah Norris",
+      "assignment_id": "6279113",
+      "policy_id": "366458",
+      "policy_name": "Trainees - Time off policy",
+      "effective_at": "2026-03-03",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-03-03",
+      "new_effective_at": "2026-03-02",
+      "status": 200
+    },
+    {
+      "employee_id": "6376137",
+      "employee_name": "Susan Stanley",
+      "assignment_id": "6279128",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2021-05-02",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2021-05-02",
+      "new_effective_at": "2021-05-01",
+      "status": 200
+    },
+    {
+      "employee_id": "6376200",
+      "employee_name": "Stephanie Sullivan",
+      "assignment_id": "6279190",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2023-11-06",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2023-11-06",
+      "new_effective_at": "2023-11-05",
+      "status": 200
+    },
+    {
+      "employee_id": "6376217",
+      "employee_name": "Samuel Stone",
+      "assignment_id": "6279197",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2025-12-08",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2025-12-08",
+      "new_effective_at": "2025-12-07",
+      "status": 200
+    },
+    {
+      "employee_id": "6376224",
+      "employee_name": "Michael Carter",
+      "assignment_id": "6279205",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2026-09-16",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-09-16",
+      "new_effective_at": "2026-09-15",
+      "status": 200
+    },
+    {
+      "employee_id": "6376230",
+      "employee_name": "Ashley Nguyen",
+      "assignment_id": "6279208",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-09-09",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2026-09-09",
+      "new_effective_at": "2026-09-08",
+      "status": 200
+    },
+    {
+      "employee_id": "6376234",
+      "employee_name": "David Thompson",
+      "assignment_id": "6279212",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-08-14",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-08-14",
+      "new_effective_at": "2026-08-13",
+      "status": 200
+    },
+    {
+      "employee_id": "6376239",
+      "employee_name": "Jessica Rivera",
+      "assignment_id": "6279214",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-06-16",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-06-16",
+      "new_effective_at": "2026-06-15",
+      "status": 200
+    },
+    {
+      "employee_id": "6376261",
+      "employee_name": "Preston Pike",
+      "assignment_id": "6279237",
+      "policy_id": "366458",
+      "policy_name": "Trainees - Time off policy",
+      "effective_at": "2024-03-08",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2024-03-08",
+      "new_effective_at": "2024-03-07",
+      "status": 200
+    },
+    {
+      "employee_id": "6376262",
+      "employee_name": "Marla Mercer",
+      "assignment_id": "6279239",
+      "policy_id": "366457",
+      "policy_name": "Representatives - Time off policy",
+      "effective_at": "2023-01-25",
+      "kept_policy": "SIJ Vacation 21 days (15-25y)",
+      "kept_effective_at": "2023-01-25",
+      "new_effective_at": "2023-01-24",
+      "status": 200
+    },
+    {
+      "employee_id": "6376602",
+      "employee_name": "Nadia Backfield",
+      "assignment_id": "6279451",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-09-11",
+      "kept_policy": "SIJ Vacation 25 days",
+      "kept_effective_at": "2026-09-11",
+      "new_effective_at": "2026-09-10",
+      "status": 200
+    },
+    {
+      "employee_id": "6376909",
+      "employee_name": "Adan Garcia",
+      "assignment_id": "6279726",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-11",
+      "kept_policy": "SIJ Vacation 15 days",
+      "kept_effective_at": "2026-01-11",
+      "new_effective_at": "2026-01-10",
+      "status": 200
+    },
+    {
+      "employee_id": "6376910",
+      "employee_name": "Maria Lopez",
+      "assignment_id": "6279727",
+      "policy_id": "366447",
+      "policy_name": "Time off policy",
+      "effective_at": "2026-01-11",
+      "kept_policy": "SIJ Vacation 20 days",
+      "kept_effective_at": "2026-01-11",
+      "new_effective_at": "2026-01-10",
+      "status": 200
+    }
+  ]
+}

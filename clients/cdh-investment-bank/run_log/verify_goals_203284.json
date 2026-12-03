@@ -1,0 +1,220 @@
+[
+  {
+    "id": "3365256",
+    "title": "[Bank / Financial] Sustain effective financial performance 2026",
+    "parentId": null,
+    "peopleGroupDefinition": {
+      "companyId": "203284",
+      "employeeIds": null,
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365257",
+    "title": "[Bank / Financial] Grow deposits 2026",
+    "parentId": null,
+    "peopleGroupDefinition": {
+      "companyId": "203284",
+      "employeeIds": null,
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365258",
+    "title": "[Bank / Customer] Stakeholder satisfaction 2026",
+    "parentId": null,
+    "peopleGroupDefinition": {
+      "companyId": "203284",
+      "employeeIds": null,
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365259",
+    "title": "[Bank / Internal] Operational excellence, compliance and risk 2026",
+    "parentId": null,
+    "peopleGroupDefinition": {
+      "companyId": "203284",
+      "employeeIds": null,
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365260",
+    "title": "[Bank / Learning] High-performance culture and values 2026",
+    "parentId": null,
+    "peopleGroupDefinition": {
+      "companyId": "203284",
+      "employeeIds": null,
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365261",
+    "title": "[HCD / Customer] HCD stakeholder satisfaction at 90%",
+    "parentId": "3365258",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": null,
+      "teamIds": [
+        "2189280"
+      ]
+    }
+  },
+  {
+    "id": "3365262",
+    "title": "[HCD / Internal] Staff retention at 90%",
+    "parentId": "3365259",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": null,
+      "teamIds": [
+        "2189280"
+      ]
+    }
+  },
+  {
+    "id": "3365263",
+    "title": "[HCD / Learning] Staff welfare programme",
+    "parentId": "3365260",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": null,
+      "teamIds": [
+        "2189280"
+      ]
+    }
+  },
+  {
+    "id": "3365264",
+    "title": "[HCD / Learning] Cascade BSC scorecards across business units",
+    "parentId": "3365260",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": null,
+      "teamIds": [
+        "2189280"
+      ]
+    }
+  },
+  {
+    "id": "3365265",
+    "title": "[Individual / Financial] Reduce admin cost by 10%",
+    "parentId": "3365256",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016345"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365266",
+    "title": "[Individual / Customer] Facilities milestones (LBC / CCBC / CDH House)",
+    "parentId": "3365261",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016345"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365267",
+    "title": "[Individual / Internal] Regulatory, insurance and audit readiness 100%",
+    "parentId": "3365259",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016345"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365268",
+    "title": "[Individual / Internal] Supplier prequalification list renewal",
+    "parentId": "3365259",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016345"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365269",
+    "title": "[Individual / Learning] Appraisals on time (self + reportees) 100%",
+    "parentId": "3365263",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016345"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365270",
+    "title": "[Individual / Learning] Leadership training and job evaluation support",
+    "parentId": "3365264",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016345"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365271",
+    "title": "[Individual / Financial] Deposit and NPAT contribution (Finance)",
+    "parentId": "3365257",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016304"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365272",
+    "title": "[Individual / Learning] Deliver staff welfare activities",
+    "parentId": "3365269",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016393"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365273",
+    "title": "[Individual / Learning] Appraisal admin support 100%",
+    "parentId": "3365269",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016393"
+      ],
+      "teamIds": null
+    }
+  },
+  {
+    "id": "3365274",
+    "title": "[Individual / Internal] Compliance checklist support 100%",
+    "parentId": "3365267",
+    "peopleGroupDefinition": {
+      "companyId": null,
+      "employeeIds": [
+        "7016393"
+      ],
+      "teamIds": null
+    }
+  }
+]

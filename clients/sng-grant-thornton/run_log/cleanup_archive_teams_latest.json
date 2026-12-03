@@ -1,0 +1,1198 @@
+{
+  "started_at": "2026-10-04T03:10:30.882846+00:00",
+  "actions": [
+    {
+      "action": "added_to_sng",
+      "employee_id": "6984781",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981859",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981757",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981755",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981753",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981746",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981709",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981697",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981696",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981695",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981694",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981692",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981689",
+      "team_id": "2173970",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981686",
+      "team_id": "2173970",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981684",
+      "team_id": "2173970",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981682",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981680",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981678",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981676",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981674",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981672",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981671",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981668",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981666",
+      "team_id": "2173967",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981664",
+      "team_id": "2173966",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981660",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981657",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981654",
+      "team_id": "2173966",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981650",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981648",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981645",
+      "team_id": "2173969",
+      "status": 201
+    },
+    {
+      "action": "added_to_sng",
+      "employee_id": "6981626",
+      "team_id": "2173966",
+      "status": 201
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17708143",
+      "employee_id": "6984781",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17704846",
+      "employee_id": "6984781",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695320",
+      "employee_id": "6981855",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695319",
+      "employee_id": "6981897",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695318",
+      "employee_id": "6981885",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695317",
+      "employee_id": "6981857",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695315",
+      "employee_id": "6981853",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695314",
+      "employee_id": "6981899",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695270",
+      "employee_id": "6981672",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695269",
+      "employee_id": "6981700",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695268",
+      "employee_id": "6981626",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695266",
+      "employee_id": "6981654",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695265",
+      "employee_id": "6981766",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17695264",
+      "employee_id": "6981757",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692557",
+      "employee_id": "6981689",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692555",
+      "employee_id": "6981686",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692554",
+      "employee_id": "6981684",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692538",
+      "employee_id": "6981664",
+      "team_id": "2119331",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692537",
+      "employee_id": "6981662",
+      "team_id": "2119330",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692536",
+      "employee_id": "6981660",
+      "team_id": "2119330",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692535",
+      "employee_id": "6981657",
+      "team_id": "2119330",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692534",
+      "employee_id": "6981654",
+      "team_id": "2119330",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692533",
+      "employee_id": "6981680",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692532",
+      "employee_id": "6981678",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692531",
+      "employee_id": "6981674",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692530",
+      "employee_id": "6981682",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692529",
+      "employee_id": "6981676",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692528",
+      "employee_id": "6981652",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692527",
+      "employee_id": "6981648",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692526",
+      "employee_id": "6981645",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692525",
+      "employee_id": "6981650",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692524",
+      "employee_id": "6981672",
+      "team_id": "2119329",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692514",
+      "employee_id": "6981697",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692513",
+      "employee_id": "6981696",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692512",
+      "employee_id": "6981695",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692511",
+      "employee_id": "6981694",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692510",
+      "employee_id": "6981700",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692509",
+      "employee_id": "6981757",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692508",
+      "employee_id": "6981859",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692507",
+      "employee_id": "6981755",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692506",
+      "employee_id": "6981746",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692505",
+      "employee_id": "6981893",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692504",
+      "employee_id": "6981887",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692503",
+      "employee_id": "6981849",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692502",
+      "employee_id": "6981845",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692500",
+      "employee_id": "6981753",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692499",
+      "employee_id": "6981709",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692497",
+      "employee_id": "6981766",
+      "team_id": "2119328",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692496",
+      "employee_id": "6981859",
+      "team_id": "2119343",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692495",
+      "employee_id": "6981755",
+      "team_id": "2119343",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692494",
+      "employee_id": "6981746",
+      "team_id": "2119343",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692487",
+      "employee_id": "6981757",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692486",
+      "employee_id": "6981899",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692485",
+      "employee_id": "6981897",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692484",
+      "employee_id": "6981885",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692483",
+      "employee_id": "6981857",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692482",
+      "employee_id": "6981855",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692481",
+      "employee_id": "6981853",
+      "team_id": "2119341",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692477",
+      "employee_id": "6981766",
+      "team_id": "2119340",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692475",
+      "employee_id": "6981697",
+      "team_id": "2119340",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692474",
+      "employee_id": "6981696",
+      "team_id": "2119340",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692473",
+      "employee_id": "6981695",
+      "team_id": "2119340",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692472",
+      "employee_id": "6981694",
+      "team_id": "2119340",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692471",
+      "employee_id": "6981700",
+      "team_id": "2119339",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692470",
+      "employee_id": "6981757",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692469",
+      "employee_id": "6981859",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692468",
+      "employee_id": "6981755",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692467",
+      "employee_id": "6981746",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692466",
+      "employee_id": "6981893",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692465",
+      "employee_id": "6981887",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692464",
+      "employee_id": "6981849",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692463",
+      "employee_id": "6981845",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692461",
+      "employee_id": "6981753",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692460",
+      "employee_id": "6981709",
+      "team_id": "2119338",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692457",
+      "employee_id": "6981689",
+      "team_id": "2119337",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692455",
+      "employee_id": "6981686",
+      "team_id": "2119337",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692454",
+      "employee_id": "6981684",
+      "team_id": "2119337",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692453",
+      "employee_id": "6981672",
+      "team_id": "2119336",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692452",
+      "employee_id": "6981680",
+      "team_id": "2119336",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692451",
+      "employee_id": "6981678",
+      "team_id": "2119336",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692450",
+      "employee_id": "6981674",
+      "team_id": "2119336",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692449",
+      "employee_id": "6981682",
+      "team_id": "2119336",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692448",
+      "employee_id": "6981676",
+      "team_id": "2119336",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692433",
+      "employee_id": "6981626",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692432",
+      "employee_id": "6981757",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692431",
+      "employee_id": "6981700",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692429",
+      "employee_id": "6981766",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692427",
+      "employee_id": "6981672",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692426",
+      "employee_id": "6981664",
+      "team_id": "2119335",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692425",
+      "employee_id": "6981654",
+      "team_id": "2119335",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692420",
+      "employee_id": "6981654",
+      "team_id": "2119333",
+      "status": 200
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692419",
+      "employee_id": "6981662",
+      "team_id": "2119333",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692418",
+      "employee_id": "6981660",
+      "team_id": "2119333",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692417",
+      "employee_id": "6981657",
+      "team_id": "2119333",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692402",
+      "employee_id": "6981652",
+      "team_id": "2119332",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692401",
+      "employee_id": "6981648",
+      "team_id": "2119332",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692400",
+      "employee_id": "6981645",
+      "team_id": "2119332",
+      "status": 400
+    },
+    {
+      "action": "removed_archive_membership",
+      "membership_id": "17692399",
+      "employee_id": "6981650",
+      "team_id": "2119332",
+      "status": 400
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119343",
+      "name": "(Archive) Trainees",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119341",
+      "name": "(Archive) Sales Bristol",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119340",
+      "name": "(Archive) Sales Representatives",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119339",
+      "name": "(Archive) Sales Online",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119338",
+      "name": "(Archive) Sales Edinburgh",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119337",
+      "name": "(Archive) People",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119336",
+      "name": "(Archive) Marketing",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119335",
+      "name": "(Archive) Managers",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119333",
+      "name": "(Archive) Development",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119332",
+      "name": "(Archive) Design",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119331",
+      "name": "(Archive) Corporate",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119330",
+      "name": "(Archive) Technology",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119329",
+      "name": "(Archive) Marketing & Design",
+      "status": 200
+    },
+    {
+      "action": "deleted_archive_team",
+      "id": "2119328",
+      "name": "(Archive) Retail & Sales",
+      "status": 200
+    }
+  ],
+  "errors": [
+    {
+      "remove_membership": "17704846",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692496",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692495",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692494",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692487",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692486",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692485",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692484",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692483",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692482",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692481",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692475",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692474",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692473",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692472",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692471",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692470",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692469",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692468",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692467",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692466",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692465",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692464",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692463",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692461",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692460",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692457",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692455",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692454",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692452",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692451",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692450",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692449",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692448",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692433",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692432",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692431",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692429",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692427",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692425",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692419",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692418",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692417",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692402",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692401",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692400",
+      "status": 400
+    },
+    {
+      "remove_membership": "17692399",
+      "status": 400
+    }
+  ],
+  "removed_memberships": 51,
+  "deleted_teams": 14,
+  "remaining_archive": [],
+  "sng_teams": [
+    {
+      "name": "SNG People & Culture",
+      "members": 6,
+      "leads": [
+        "6986098"
+      ]
+    },
+    {
+      "name": "SNG Advisory",
+      "members": 13,
+      "leads": [
+        "6981910"
+      ]
+    },
+    {
+      "name": "SNG Tax Services",
+      "members": 2,
+      "leads": [
+        "6981908"
+      ]
+    },
+    {
+      "name": "SNG General Assurance",
+      "members": 21,
+      "leads": [
+        "6986097"
+      ]
+    },
+    {
+      "name": "SNG Executive Leadership",
+      "members": 6,
+      "leads": [
+        "6981605"
+      ]
+    }
+  ],
+  "finished_at": "2026-10-04T03:11:33.973624+00:00"
+}

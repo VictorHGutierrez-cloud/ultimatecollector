@@ -1,0 +1,278 @@
+{
+  "started_at": "2026-10-09T09:53:26.881685+00:00",
+  "mode": "dry-run",
+  "company_id": "209664",
+  "scope": "kingston + divisions + announcements; no cast rename",
+  "actions": [
+    {
+      "action": "dry_update_location",
+      "detail": {
+        "key": "kingston",
+        "reuse_id": "754560",
+        "reuse_current_name": "New York - Office",
+        "name": "SMA Kingston",
+        "country": "jm",
+        "timezone": "America/Jamaica",
+        "company_id": "209664",
+        "city": "Kingston",
+        "state": "Kingston",
+        "postal_code": null,
+        "address_line_one": "13-19 Harbour Street",
+        "phone_number": "+18769487800",
+        "main": true
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754580",
+        "name": "Croydon - Warehouse",
+        "city": "Croydon",
+        "country": "gb"
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754579",
+        "name": "Downtown Store",
+        "city": "New York",
+        "country": "us"
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754578",
+        "name": "Los Angeles - Shop",
+        "city": "Los Angeles",
+        "country": "us"
+      }
+    },
+    {
+      "action": "location_left_unchanged",
+      "detail": {
+        "id": "754577",
+        "name": "Chicago - Shop",
+        "city": "Chicago",
+        "country": "us"
+      }
+    },
+    {
+      "action": "dry_create_legal_entity",
+      "detail": {
+        "company_id": "209664",
+        "country": "jm",
+        "legal_name": "Spectrum Management Authority",
+        "currency": "JMD",
+        "city": "Kingston",
+        "state": "Kingston",
+        "address_line_1": "13-19 Harbour Street",
+        "note": "A API muitas vezes recusa mudar a legal entity de um contrato. Na gravação tentamos criar; se falhar, France / Barcelona / Valencia ficam como estão.",
+        "existing_now": [
+          "France Entity",
+          "Barcelona Legal entity",
+          "Valencia Legal entity"
+        ]
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "key": "hr",
+        "name": "Human Resources",
+        "description": "Welfare, benefits, training, recruitment and onboarding. HR Officer reports to the Manager, Human Resources."
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "key": "legal",
+        "name": "Legal Affairs",
+        "description": "Legal affairs, including the Data Protection Officer under the Director, Legal Affairs."
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "key": "finance_admin",
+        "name": "Finance & Administration",
+        "description": "Finance and administration. Administrative Clerk, Maintenance Officer and Driver/Messenger report to the Manager, Administration."
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "key": "engineering",
+        "name": "Spectrum Engineering",
+        "description": "Spectrum engineering division from the SMA orientation programme."
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "key": "policy",
+        "name": "Policy and Strategic Planning",
+        "description": "Policy and strategic planning division from the SMA orientation programme."
+      }
+    },
+    {
+      "action": "teams_left_unchanged",
+      "detail": {
+        "count": 16,
+        "names": [
+          "Trainees",
+          "Warehouse Operations",
+          "Sales Bristol",
+          "Sales Representatives",
+          "Sales Online",
+          "Sales Edinburgh",
+          "People",
+          "Marketing",
+          "Managers",
+          "Finance",
+          "Development",
+          "Design",
+          "Corporate",
+          "Technology",
+          "Marketing & Design",
+          "Retail & Sales"
+        ],
+        "why": "As equipas de loja ficam. Ainda não há elenco para mover as 49 pessoas."
+      }
+    },
+    {
+      "action": "post_group_exists",
+      "detail": {
+        "id": "463350",
+        "title": "Company announcements"
+      }
+    },
+    {
+      "action": "dry_create_post",
+      "detail": {
+        "title": "Shaping Your Future With Wireless",
+        "description": "The Spectrum Management Authority manages Jamaica's radio frequency spectrum, including licensing spectrum users and regulating their use of the spectrum. Vision: the radio frequency spectrum becomes the preferred medium of communication. Mission: efficient management of Jamaica's spectrum in keeping with international best practices, in the interest of social, economic and technological development.",
+        "post_group_id": "463350",
+        "allow_comments_and_reactions": true,
+        "cover_image": null,
+        "note": "Sem imagem de capa nesta volta. A capa pede um JPG em smaasset/announcements/."
+      }
+    },
+    {
+      "action": "dry_create_post",
+      "detail": {
+        "title": "Vacancy announcements — August 2026",
+        "description": "The SMA is hiring: Data Protection Officer (Director, Legal Affairs); Human Resources Officer (Manager, Human Resources); Administrative Clerk, Maintenance Officer and Driver/Messenger (Manager, Administration). Apply by 11 September 2026 to jobs@sma.gov.jm. Details at www.sma.gov.jm. Only short-listed candidates will be contacted.",
+        "post_group_id": "463350",
+        "allow_comments_and_reactions": true,
+        "cover_image": null,
+        "note": "Sem imagem de capa nesta volta. A capa pede um JPG em smaasset/announcements/."
+      }
+    },
+    {
+      "action": "cast_not_in_this_simulation",
+      "detail": "No protagonist chosen yet. PDFs mention Dawn Staple (Human Resources Manager) and a sample name Pamella Goulbourne on the job letter. Do not invent a cast."
+    }
+  ],
+  "errors": [],
+  "ids": {
+    "location_id": "754560",
+    "post_group_id": "463350"
+  },
+  "left_unchanged": {
+    "locations": [
+      {
+        "id": "754580",
+        "name": "Croydon - Warehouse",
+        "city": "Croydon",
+        "country": "gb"
+      },
+      {
+        "id": "754579",
+        "name": "Downtown Store",
+        "city": "New York",
+        "country": "us"
+      },
+      {
+        "id": "754578",
+        "name": "Los Angeles - Shop",
+        "city": "Los Angeles",
+        "country": "us"
+      },
+      {
+        "id": "754577",
+        "name": "Chicago - Shop",
+        "city": "Chicago",
+        "country": "us"
+      }
+    ],
+    "teams": [
+      {
+        "id": "2220921",
+        "name": "Trainees"
+      },
+      {
+        "id": "2220917",
+        "name": "Warehouse Operations"
+      },
+      {
+        "id": "2220911",
+        "name": "Sales Bristol"
+      },
+      {
+        "id": "2220908",
+        "name": "Sales Representatives"
+      },
+      {
+        "id": "2220903",
+        "name": "Sales Online"
+      },
+      {
+        "id": "2220901",
+        "name": "Sales Edinburgh"
+      },
+      {
+        "id": "2220899",
+        "name": "People"
+      },
+      {
+        "id": "2220891",
+        "name": "Marketing"
+      },
+      {
+        "id": "2220890",
+        "name": "Managers"
+      },
+      {
+        "id": "2220889",
+        "name": "Finance"
+      },
+      {
+        "id": "2220888",
+        "name": "Development"
+      },
+      {
+        "id": "2220887",
+        "name": "Design"
+      },
+      {
+        "id": "2220886",
+        "name": "Corporate"
+      },
+      {
+        "id": "2220885",
+        "name": "Technology"
+      },
+      {
+        "id": "2220848",
+        "name": "Marketing & Design"
+      },
+      {
+        "id": "2220812",
+        "name": "Retail & Sales"
+      }
+    ]
+  },
+  "finished_at": "2026-10-09T09:53:28.168683+00:00"
+}

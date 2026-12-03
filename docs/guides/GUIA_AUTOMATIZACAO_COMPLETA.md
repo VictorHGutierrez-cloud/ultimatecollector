@@ -1,3 +1,7 @@
+> **LEGADO (usar com cuidado).** Fluxo antigo de `.env` / coletores; validar sempre contra `uc.py`, `config/` e o [playbook](DEMO_PERSONALIZATION_PLAYBOOK.md).  
+> Preferir: [docs/ESTRUTURA.md](../ESTRUTURA.md) · [docs/CLIENTS.md](../CLIENTS.md) · [README.md](../../README.md).  
+> Mantido só como histórico — não apagar.
+
 # 🚀 GUIA COMPLETO - AUTOMATIZAÇÃO TOTAL DOS COLETORES
 
 ## 📋 SITUAÇÃO ATUAL

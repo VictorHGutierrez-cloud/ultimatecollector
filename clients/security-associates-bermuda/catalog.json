@@ -1,0 +1,67 @@
+{
+  "company_id": "0",
+  "api_version": "2026-07-01",
+  "prefix": "DEMO",
+  "year": 2026,
+  "display_name": "Security Associates Bermuda",
+  "scope": "front_facing",
+  "story": "REPLACE one-line story for the demo.",
+  "location": {
+    "name": "REPLACE Main HQ",
+    "country": "bm",
+    "country_fallback": "us",
+    "timezone": "Atlantic/Bermuda",
+    "city": "Hamilton",
+    "state": "Bermuda",
+    "postal_code": "HM 11",
+    "address_line_one": "REPLACE",
+    "phone_number": "+14410000000",
+    "main": true
+  },
+  "locations": [
+    {
+      "key": "hq",
+      "name": "REPLACE Main HQ",
+      "country": "bm",
+      "country_fallback": "us",
+      "timezone": "Atlantic/Bermuda",
+      "city": "Hamilton",
+      "state": "Bermuda",
+      "postal_code": "HM 11",
+      "address_line_one": "REPLACE",
+      "phone_number": "+14410000000",
+      "main": true
+    }
+  ],
+  "legal_entities": [],
+  "teams": [
+    {
+      "key": "leadership",
+      "name": "REPLACE Leadership",
+      "lead_key": "ceo"
+    }
+  ],
+  "cast": [
+    {
+      "key": "ceo",
+      "full_name": "REPLACE Ceo Name",
+      "first_name": "REPLACE",
+      "last_name": "Ceo",
+      "email": "ceo@demo.example.com",
+      "gender": "female",
+      "location_key": "hq",
+      "team_key": "leadership",
+      "job_title": "Chief Executive Officer",
+      "rename_from": []
+    }
+  ],
+  "announcements": [
+    {
+      "key": "welcome",
+      "title": "REPLACE announcement title",
+      "body": "REPLACE short body for Company announcements.",
+      "cover_file": "announcements/01_cover.jpg"
+    }
+  ],
+  "documents": []
+}

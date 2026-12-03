@@ -1,0 +1,242 @@
+{
+  "renames": [
+    {
+      "email": "hellen@demo8ff4d231.com",
+      "to": "Thandiwe Phiri",
+      "status": 200,
+      "id": "6981605"
+    },
+    {
+      "email": "charles.carter@demo8ff4d231.com",
+      "to": "Chisomo Banda",
+      "status": 200,
+      "id": "6981626"
+    },
+    {
+      "email": "daisy.dawson@demo8ff4d231.com",
+      "to": "Kondwani Chirwa",
+      "status": 200,
+      "id": "6981645"
+    },
+    {
+      "email": "laura.lewis@demo8ff4d231.com",
+      "to": "Nqabile Medi",
+      "status": 200,
+      "id": "6981648"
+    },
+    {
+      "email": "james.jones@demo8ff4d231.com",
+      "to": "Yamikani Phiri",
+      "status": 200,
+      "id": "6981657"
+    }
+  ],
+  "teams": [
+    {
+      "name": "CDH Executive Leadership",
+      "status": 201,
+      "id": "2189666",
+      "body": {
+        "id": "2189666",
+        "name": "CDH Executive Leadership",
+        "description": "CDH cascading goals (executive)",
+        "avatar": null,
+        "employee_ids": [],
+        "lead_ids": [],
+        "company_id": "202659"
+      }
+    },
+    {
+      "name": "CDH Human Capital Development",
+      "status": 201,
+      "id": "2189667",
+      "body": {
+        "id": "2189667",
+        "name": "CDH Human Capital Development",
+        "description": "CDH cascading goals (hcd)",
+        "avatar": null,
+        "employee_ids": [],
+        "lead_ids": [],
+        "company_id": "202659"
+      }
+    },
+    {
+      "name": "CDH Finance & Treasury",
+      "status": 201,
+      "id": "2189668",
+      "body": {
+        "id": "2189668",
+        "name": "CDH Finance & Treasury",
+        "description": "CDH cascading goals (finance)",
+        "avatar": null,
+        "employee_ids": [],
+        "lead_ids": [],
+        "company_id": "202659"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "key": "bank_financial",
+      "id": "3365150",
+      "pgd": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_deposits",
+      "id": "3365151",
+      "pgd": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_stakeholder",
+      "id": "3365153",
+      "pgd": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_ops",
+      "id": "3365155",
+      "pgd": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "bank_culture",
+      "id": "3365157",
+      "pgd": {
+        "companyId": "202659"
+      }
+    },
+    {
+      "key": "hcd_stakeholder",
+      "id": "3365158",
+      "pgd": {
+        "teamIds": [
+          "2189667"
+        ]
+      }
+    },
+    {
+      "key": "hcd_retention",
+      "id": "3365159",
+      "pgd": {
+        "teamIds": [
+          "2189667"
+        ]
+      }
+    },
+    {
+      "key": "hcd_welfare",
+      "id": "3365160",
+      "pgd": {
+        "teamIds": [
+          "2189667"
+        ]
+      }
+    },
+    {
+      "key": "hcd_cascade_bsc",
+      "id": "3365161",
+      "pgd": {
+        "teamIds": [
+          "2189667"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_cost",
+      "id": "3365162",
+      "pgd": {
+        "employeeIds": [
+          "6981648"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_facilities",
+      "id": "3365163",
+      "pgd": {
+        "employeeIds": [
+          "6981648"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_compliance",
+      "id": "3365164",
+      "pgd": {
+        "employeeIds": [
+          "6981648"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_suppliers",
+      "id": "3365165",
+      "pgd": {
+        "employeeIds": [
+          "6981648"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_appraisals",
+      "id": "3365166",
+      "pgd": {
+        "employeeIds": [
+          "6981648"
+        ]
+      }
+    },
+    {
+      "key": "nqabile_leadership",
+      "id": "3365167",
+      "pgd": {
+        "employeeIds": [
+          "6981648"
+        ]
+      }
+    },
+    {
+      "key": "kondwani_deposits",
+      "id": "3365168",
+      "pgd": {
+        "employeeIds": [
+          "6981645"
+        ]
+      }
+    },
+    {
+      "key": "yamikani_welfare",
+      "id": "3365169",
+      "pgd": {
+        "employeeIds": [
+          "6981657"
+        ]
+      }
+    },
+    {
+      "key": "yamikani_appraisal_admin",
+      "id": "3365170",
+      "pgd": {
+        "employeeIds": [
+          "6981657"
+        ]
+      }
+    },
+    {
+      "key": "yamikani_compliance",
+      "id": "3365171",
+      "pgd": {
+        "employeeIds": [
+          "6981657"
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "uploads": [
+    {
+      "file": "SNG_People_Culture_Welcome_Demo.pdf",
+      "status": 201,
+      "ok": true,
+      "id": "16918755",
+      "body": {
+        "id": "16918755"
+      }
+    },
+    {
+      "file": "SNG_Discover_Your_Purple_OnePager.pdf",
+      "status": 201,
+      "ok": true,
+      "id": "16918756",
+      "body": {
+        "id": "16918756"
+      }
+    },
+    {
+      "file": "SNG_SAICA_Trainee_Onboarding_Checklist.pdf",
+      "status": 201,
+      "ok": true,
+      "id": "16918757",
+      "body": {
+        "id": "16918757"
+      }
+    }
+  ]
+}

@@ -1,6 +1,15 @@
 # Ultimate Collector
 
-Sistema para **coletar, enviar e popular** ambientes sandbox da **Factorial** — com CLI, menu e **app desktop (.exe)**.
+**Fábrica interna de demos Factorial** — coletar dados, enviar presença e **personalizar sandboxes** (história, org, docs, fotos), com CLI, menu e **app desktop (.exe)**.
+
+| Queres… | Abre… |
+|---------|--------|
+| **Demos** (personalizar sandbox) | [docs/guides/DEMO_PERSONALIZATION_PLAYBOOK.md](docs/guides/DEMO_PERSONALIZATION_PLAYBOOK.md) · [docs/CLIENTS.md](docs/CLIENTS.md) |
+| **Integrações** (ex. Ontop) | [integrations/ontop/Ontop/](integrations/ontop/Ontop/) |
+| **Propostas** (kit comercial) | [sales/kit_proposta_killer/00_README.md](sales/kit_proposta_killer/00_README.md) |
+| Mapa do repositório | [docs/ESTRUTURA.md](docs/ESTRUTURA.md) |
+| Templates ouro | `clients/sng-grant-thornton/` · `clients/glovo-sibasi/` (Kibanda) |
+| Novo cliente Wave 1 (esqueleto) | `clients/_template_wave1/` |
 
 ## App Desktop (recomendado)
 
@@ -25,11 +34,51 @@ Guia completo: [`build/README_BUILD.md`](build/README_BUILD.md)
 2. Cole a API key (o Company ID e lido automaticamente)
 3. (Opcional) digite um nome tipo `Acme Demo`
 4. Clique **Criar cliente**
-5. Clique **Testar conexao**
-6. Use as abas:
+5. Abra a aba **Briefing** → **Start briefing server** → **Open Briefing UI** (React, English)
+6. No browser: responde ao wizard → **Save briefing** → **Copy Cursor prompt**
+7. Clique **Testar conexao**
+8. Use as outras abas:
    - **Coletar** — baixa dados da API
    - **Enviar** — clock in/out
    - **Demo** — seed SZV + botão **Editar Demo** (catalog.json)
+
+### Briefing UI (React)
+
+```bash
+# Terminal 1 — API (salva BRIEFING.md)
+python -m ultimate_collector.services.briefing_server --open
+
+# Terminal 2 — UI em desenvolvimento
+cd web
+npm install
+npm run dev
+```
+
+Abre `http://127.0.0.1:5173/`. Depois do build (`npm run build`), a API também serve a UI em `http://127.0.0.1:5179/`.
+
+Wave 1 (SNG / Kibanda) depois do briefing: CLI `demo inventory` → `demo front` → `demo check` (ver playbook).
+
+---
+
+## Personalizar demo Factorial
+
+Playbook: **[docs/guides/DEMO_PERSONALIZATION_PLAYBOOK.md](docs/guides/DEMO_PERSONALIZATION_PLAYBOOK.md)**
+
+### CLI Wave 1 (recomendado)
+
+```bash
+python uc.py demo list
+python uc.py --client sng-grant-thornton demo inventory
+python uc.py --client sng-grant-thornton demo front --dry-run
+python uc.py --client sng-grant-thornton demo front --apply
+python uc.py --client sng-grant-thornton demo check
+python uc.py --client sng-grant-thornton demo photos --apply
+```
+
+Fotos: define `UC_UI_EMAIL` e `UC_UI_PASSWORD` (login da conta demo).  
+Script partilhado: `scripts/shared/upload_avatars_session.py`
+
+Seed **profundo SZV** (aba Demo do app) continua: `python uc.py --client szv seed --dry-run`
 
 ---
 
@@ -43,6 +92,7 @@ python uc.py clients list
 python uc.py --client africa verify-token
 python uc.py --client africa collect employees
 python uc.py --client szv seed --dry-run
+python uc.py --client sng-grant-thornton demo check
 ```
 
 ---
@@ -72,6 +122,13 @@ Exemplo para Statistic Institute:
 `clients/statistic-institute/statistic-instituteasset/`
 
 Coloque aí PDFs, Excel e docs do demo (Time Off, etc.).
+
+SQL e referências partilhadas (não na raiz):
+
+- `queries/shared/` — SQL genérico
+- `queries/clients/statistic-institute/jamaica-vacation/` — relatórios Jamaica (STATIN)
+- `references/factorial/` — PDFs ANSA / Feature Map
+- Ver [`queries/README.md`](queries/README.md)
 
 ## Credenciais por cliente
 
@@ -103,11 +160,16 @@ Ultimate_Collector_Limpo/
 │   ├── cli.py
 │   ├── services/sandbox_runner.py
 │   └── core/client_config.py
-├── clients/                   ← perfis sandbox
-├── scripts/
+├── clients/                   ← perfis sandbox / demos
+├── scripts/clients/           ← seed / inventory por cliente
+├── queries/                   ← SQL (shared + por cliente)
+├── references/                ← PDFs produto, templates, imagens
 ├── config/
 ├── assets/oas/
-└── docs/ESTRUTURA.md
+└── docs/
+    ├── ESTRUTURA.md
+    ├── guides/                ← playbook de demos + ops
+    └── factorial-help/        ← pack produto Factorial
 ```
 
 ---

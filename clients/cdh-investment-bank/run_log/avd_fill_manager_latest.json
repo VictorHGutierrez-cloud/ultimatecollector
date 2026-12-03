@@ -1,0 +1,297 @@
+{
+  "started_at": "2026-10-05T08:05:42.381113+00:00",
+  "click_err": [
+    "Locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"Manager review\").first\n    - locator resolved to <span class=\"_1jh4l1p2\" title=\"M"
+  ],
+  "clicks": [
+    {
+      "i": 1,
+      "url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/my_reviews/13021674"
+    }
+  ],
+  "opened": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/my_reviews/13021674",
+  "passes": [
+    {
+      "i": 0,
+      "delta": 53,
+      "total": 53
+    },
+    {
+      "i": 1,
+      "delta": 21,
+      "total": 74
+    },
+    {
+      "i": 2,
+      "delta": 3,
+      "total": 77
+    },
+    {
+      "i": 3,
+      "delta": 4,
+      "total": 81
+    },
+    {
+      "i": 4,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 5,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 6,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 7,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 8,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 9,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 10,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 11,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 12,
+      "delta": 0,
+      "total": 81
+    },
+    {
+      "i": 13,
+      "delta": 0,
+      "total": 81
+    }
+  ],
+  "filled": 81,
+  "submit": null,
+  "submit_err": [
+    "Submit:Locator.click: Timeout 2000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^Submit$\", re.IGNORECASE)).first\n    - locator resolved to <button type=\"button\" class=\"_1hbdt9x3 _1hbdt9x4\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div aria-modal=\"true\" class=\"_6fzkyj0 _6fzkyj1\">…</div> from <div>…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div aria-modal=\"true\" class=\"_6fzkyj0 _6fzkyj1\">…</div> from <div>…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div aria-modal=\"true\" class=\"_6fzkyj0 _6fzkyj1\">…</div> from <div>…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n"
+  ],
+  "final_url": "https://app.eu2.demo.factorial.dev/performance_process/reviews/349637/my_reviews/13021674",
+  "gql": [
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"InAppCommunication\",\"variables\":{\"preview\":false,\"locale\":\"en\"},\"query\":\"query InAppCommunication($locale: String!, $preview: Boolean!) {\\n  inAppComms {\\n    communicationsConnection(locale: $locale, preview: $preview) {\\n      nodes {\\n        id\\n        content {\\n          banner {\\n            ...BannerWidget\\n            __typename\\n          }\\n          form {\\n            ...FormWidget\\n            __typename\\n          }\\n          modal {\\n            ...ModalWidget\\n            __typename\\n          }\\n          newsCard {\\n            ...NewsCardWidget\\n            __typename\\n          }\\n          oneAnnouncement {\\n            ...OneAnnouncementWidget\\n            __typename\\n          }\\n          sidebarCard {\\n            ...SidebarCardWidget\\n            __typename\\n          }\\n          pageCard {\\n            ...PageCardWidget\\n            __type"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"GetNpsVisibility\",\"variables\":{\"id\":\"review_process\"},\"query\":\"query GetNpsVisibility($id: String!) {\\n  nps {\\n    widgetVisibility(id: $id) {\\n      id\\n      shouldSee\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceV2Tabs\",\"variables\":{},\"query\":\"query PerformanceV2Tabs {\\n  competencies {\\n    ...CompetencesSidebarVisibility\\n    __typename\\n  }\\n  feedbacks {\\n    _policies {\\n      sidebarSeePerformanceFeedbacksSubLevelItem {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  goals {\\n    _policies {\\n      sidebarSeePerformanceGoalsV2SubLevelItem {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  oneOnOnes {\\n    _policies {\\n      sidebarSeePerformanceOneOnOnesSubLevelItem {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  performance {\\n    _policies {\\n      sidebarSeeAnalyticsSubLevelItem {\\n        can\\n        __typename\\n      }\\n      sidebarSeePerformanceReviewProcessSubLevelItem {\\n        can\\n        __typename\\n      }\\n      __typ"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"AllProductUpdates\",\"variables\":{\"moduleIdentifier\":\"all\",\"alreadyReleased\":true,\"preview\":false,\"locale\":\"en\",\"after\":null,\"__paginationKind\":\"cursor\",\"__paginationInfiniteScroll\":true},\"query\":\"query AllProductUpdates($after: String, $alreadyReleased: Boolean, $featuredIn: String, $ids: [String!], $locale: String!, $moduleIdentifier: String, $moduleNumericalIdentifier: String, $preview: Boolean!, $releasedAfter: Int, $releasedToday: Boolean, $slug: String) {\\n  productUpdates {\\n    updatesConnection(\\n      after: $after\\n      alreadyReleased: $alreadyReleased\\n      featuredIn: $featuredIn\\n      first: 50\\n      ids: $ids\\n      locale: $locale\\n      moduleIdentifier: $moduleIdentifier\\n      moduleNumericalIdentifier: $moduleNumericalIdentifier\\n      preview: $preview\\n      releasedAfter: $releasedAfter\\n      releasedToday: $releasedToday\\n      slug: $slug\\n "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"AllProductUpdates\",\"variables\":{\"moduleIdentifier\":\"performance\",\"alreadyReleased\":true,\"preview\":false,\"locale\":\"en\",\"after\":null,\"__paginationKind\":\"cursor\",\"__paginationInfiniteScroll\":true},\"query\":\"query AllProductUpdates($after: String, $alreadyReleased: Boolean, $featuredIn: String, $ids: [String!], $locale: String!, $moduleIdentifier: String, $moduleNumericalIdentifier: String, $preview: Boolean!, $releasedAfter: Int, $releasedToday: Boolean, $slug: String) {\\n  productUpdates {\\n    updatesConnection(\\n      after: $after\\n      alreadyReleased: $alreadyReleased\\n      featuredIn: $featuredIn\\n      first: 50\\n      ids: $ids\\n      locale: $locale\\n      moduleIdentifier: $moduleIdentifier\\n      moduleNumericalIdentifier: $moduleNumericalIdentifier\\n      preview: $preview\\n      releasedAfter: $releasedAfter\\n      releasedToday: $releasedToday\\n      slug: "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"AllProductUpdates\",\"variables\":{\"releasedAfter\":10,\"preview\":false,\"locale\":\"en\",\"after\":null,\"__paginationKind\":\"cursor\",\"__paginationInfiniteScroll\":true},\"query\":\"query AllProductUpdates($after: String, $alreadyReleased: Boolean, $featuredIn: String, $ids: [String!], $locale: String!, $moduleIdentifier: String, $moduleNumericalIdentifier: String, $preview: Boolean!, $releasedAfter: Int, $releasedToday: Boolean, $slug: String) {\\n  productUpdates {\\n    updatesConnection(\\n      after: $after\\n      alreadyReleased: $alreadyReleased\\n      featuredIn: $featuredIn\\n      first: 50\\n      ids: $ids\\n      locale: $locale\\n      moduleIdentifier: $moduleIdentifier\\n      moduleNumericalIdentifier: $moduleNumericalIdentifier\\n      preview: $preview\\n      releasedAfter: $releasedAfter\\n      releasedToday: $releasedToday\\n      slug: $slug\\n    ) {\\n      edges {\\n      "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewHeader\",\"variables\":{\"id\":\"349637\",\"companyId\":\"203284\",\"currentAccessId\":\"7487594\",\"managedByCurrentEmployeeFilter\":{\"managerEmployeeId\":\"7015673\",\"onlyDirectReports\":false}},\"query\":\"query PerformanceReviewOverviewHeader($id: ID!, $companyId: ID!, $currentAccessId: ID!, $managedByCurrentEmployeeFilter: ReviewProcessTargetsManagedByFilterInput) {\\n  features {\\n    featuresConnection(\\n      companyIds: [$companyId]\\n      enabled: true\\n      names: [\\\"legacy_job_catalog\\\"]\\n    ) {\\n      edges {\\n        node {\\n          id\\n          enabled\\n          name\\n          __typename\\n        }\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  performance {\\n    reportsTargets: reviewProcessTargetsConnection(\\n      managedByFilter: $managedByCurrentEmployeeFilter\\n      performanceReviewProcessIds: [$id]\\n    ) {\\n "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceProcessReviewsRootPage\",\"variables\":{\"companyId\":\"203284\"},\"query\":\"query PerformanceProcessReviewsRootPage($companyId: ID!) {\\n  companies {\\n    featureAvailabilitiesConnection(\\n      companyId: $companyId\\n      modules: [\\\"review_process\\\", \\\"goals\\\"]\\n    ) {\\n      nodes {\\n        ...FeatureAvailability\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n}\\n\\nfragment FeatureAvailability on CompaniesFeatureAvailability {\\n  id\\n  additionalUnitPrice\\n  available\\n  companyId\\n  currencyCode\\n  description\\n  externalProductIds\\n  humanName\\n  module\\n  name\\n  type\\n  usage\\n  usageLimit\\n  __typename\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"GetDatoModules\",\"variables\":{\"includeV3Sections\":false,\"slugs\":[\"benefits\",\"reviews\",\"trainings\"],\"locale\":\"en\",\"countryCode\":\"global\",\"preview\":false},\"query\":\"query GetDatoModules($chargebeeModuleName: String, $countryCode: String, $includeV3Sections: Boolean! = false, $locale: String, $preview: Boolean, $showHiddenModules: Boolean, $slug: String, $slugs: [String!]) {\\n  modules {\\n    datoModulesConnection(\\n      chargebeeModuleName: $chargebeeModuleName\\n      countryCode: $countryCode\\n      locale: $locale\\n      preview: $preview\\n      showHiddenModules: $showHiddenModules\\n      slug: $slug\\n      slugs: $slugs\\n    ) {\\n      nodes {\\n        installedVariant\\n        alreadyPurchased\\n        installedAddonInternalId\\n        id\\n        countries {\\n          countryCode\\n          name\\n          __typename\\n        }\\n        crossSellingModules {\\n      "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"GetNpsVisibility\",\"variables\":{\"id\":\"review_process\"},\"query\":\"query GetNpsVisibility($id: String!) {\\n  nps {\\n    widgetVisibility(id: $id) {\\n      id\\n      shouldSee\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"AllProductUpdates\",\"variables\":{\"moduleIdentifier\":\"core\",\"alreadyReleased\":true,\"preview\":false,\"locale\":\"en\",\"after\":null,\"__paginationKind\":\"cursor\",\"__paginationInfiniteScroll\":true},\"query\":\"query AllProductUpdates($after: String, $alreadyReleased: Boolean, $featuredIn: String, $ids: [String!], $locale: String!, $moduleIdentifier: String, $moduleNumericalIdentifier: String, $preview: Boolean!, $releasedAfter: Int, $releasedToday: Boolean, $slug: String) {\\n  productUpdates {\\n    updatesConnection(\\n      after: $after\\n      alreadyReleased: $alreadyReleased\\n      featuredIn: $featuredIn\\n      first: 50\\n      ids: $ids\\n      locale: $locale\\n      moduleIdentifier: $moduleIdentifier\\n      moduleNumericalIdentifier: $moduleNumericalIdentifier\\n      preview: $preview\\n      releasedAfter: $releasedAfter\\n      releasedToday: $releasedToday\\n      slug: $slug\\n"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"AnalyticsHeaderDashboards\",\"variables\":{\"companyIds\":[\"203284\"],\"cubes\":[\"performance_reviews\",\"performance_review_participants\",\"performance_review_evaluations\",\"performance_review_evaluation_answers\",\"competency_assessments\",\"feedbacks\"]},\"query\":\"query AnalyticsHeaderDashboards($companyIds: [ID!], $cubes: [String!]) {\\n  oneAnalytics {\\n    dashboardsConnection(\\n      companyIds: $companyIds\\n      cubes: $cubes\\n      first: 5\\n      sortOrder: {field: \\\"updatedAt\\\", order: \\\"desc\\\"}\\n    ) {\\n      nodes {\\n        id\\n        title\\n        updatedAt\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewPage\",\"variables\":{\"id\":\"349637\",\"managedByCurrentEmployeeFilter\":{\"managerEmployeeId\":\"7015673\",\"onlyDirectReports\":false}},\"query\":\"query PerformanceReviewOverviewPage($id: ID!, $managedByCurrentEmployeeFilter: ReviewProcessTargetsManagedByFilterInput) {\\n  companies {\\n    legalEntities {\\n      ...PerformanceReviewOverviewPageCompaniesLegalEntity\\n      __typename\\n    }\\n    __typename\\n  }\\n  locations {\\n    locations {\\n      ...PerformanceReviewOverviewPageLocations\\n      __typename\\n    }\\n    __typename\\n  }\\n  performance {\\n    reportsTargets: reviewProcessTargetsConnection(\\n      managedByFilter: $managedByCurrentEmployeeFilter\\n      performanceReviewProcessIds: [$id]\\n    ) {\\n      totalCount\\n      __typename\\n    }\\n    reviewProcess(id: $id) {\\n      ...PerformanceReviewOverviewPageReviewProcess\\n      __typename\\n    }\\n  "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceV2RootPage\",\"variables\":{},\"query\":\"query PerformanceV2RootPage {\\n  competencies {\\n    ...CompetencesSidebarVisibility\\n    __typename\\n  }\\n  feedbacks {\\n    _policies {\\n      sidebarSeePerformanceFeedbacksSubLevelItem {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  goals {\\n    _policies {\\n      sidebarSeePerformanceGoalsV2SubLevelItem {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  oneOnOnes {\\n    _policies {\\n      sidebarSeePerformanceOneOnOnesSubLevelItem {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  performance {\\n    _policies {\\n      sidebarSeeAnalyticsSubLevelItem {\\n        can\\n        __typename\\n      }\\n      sidebarSeePerformanceReviewProcessSubLevelItem {\\n        can\\n        __typename\\n      }\\n   "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewPageCurrentEmployee\",\"variables\":{\"id\":\"7015673\"},\"query\":\"query PerformanceReviewOverviewPageCurrentEmployee($id: ID!) {\\n  employees {\\n    employeeNamesConnection(ids: [$id], onlyActive: true) {\\n      nodes {\\n        ...EmployeeForSelect\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n}\\n\\nfragment EmployeeForSelect on EmployeesEmployeeName {\\n  id\\n  access {\\n    id\\n    avatar\\n    __typename\\n  }\\n  firstName\\n  fullName\\n  lastName\\n  preferredName\\n  __typename\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewEmployeeScoreChart\",\"variables\":{\"reviewProcessId\":\"349637\",\"managedByFilter\":{\"managerEmployeeId\":\"7015673\",\"onlyDirectReports\":true},\"search\":\"\"},\"query\":\"query PerformanceReviewOverviewEmployeeScoreChart($agreementStatus: PerformanceDtosReviewProcessTargetAgreementCompletionStatusEnum, $employeeIds: [ID!], $evaluationsStatus: PerformanceReviewEvaluationStatusEnum, $legalEntityIds: [ID!], $managedByFilter: ReviewFinalEmployeeScoresManagedByFilterInput, $reviewProcessId: ID!, $search: String, $teamIds: [ID!], $tenureDates: [String!], $workplaceIds: [ID!]) {\\n  performance {\\n    reviewFinalEmployeeScoresConnection(\\n      agreementCompletionStatus: $agreementStatus\\n      evaluationsCompletionStatus: $evaluationsStatus\\n      legalEntityIds: $legalEntityIds\\n      managedByFilter: $managedByFilter\\n      reviewProcessIds: [$reviewProcessId]\\n  "
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewPendingEvaluationsTask\",\"variables\":{\"id\":\"349637\",\"currentAccessId\":\"7487594\"},\"query\":\"query PerformanceReviewOverviewPendingEvaluationsTask($id: ID!, $currentAccessId: ID!) {\\n  performance {\\n    reviewProcess(id: $id) {\\n      id\\n      participation(reviewerIds: [$currentAccessId]) {\\n        id\\n        evaluationsCount\\n        publishedEvaluationsCount\\n        __typename\\n      }\\n      status\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewReporteesCount\",\"variables\":{\"managerId\":\"7015673\"},\"query\":\"query PerformanceReviewOverviewReporteesCount($managerId: ID!) {\\n  employees {\\n    directReportees: reporteesConnection(direct: true, employeeId: $managerId) {\\n      totalCount\\n      __typename\\n    }\\n    reportees: reporteesConnection(direct: false, employeeId: $managerId) {\\n      totalCount\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewPendingAgreementsTask\",\"variables\":{\"id\":\"349637\"},\"query\":\"query PerformanceReviewOverviewPendingAgreementsTask($id: ID!) {\\n  performance {\\n    reviewProcess(id: $id) {\\n      id\\n      agreementsConfiguration {\\n        enabled\\n        __typename\\n      }\\n      republishEvaluationsConfiguration {\\n        enabled\\n        __typename\\n      }\\n      reviewerStrategies\\n      __typename\\n    }\\n    targets: reviewProcessTargetsConnection(\\n      performanceReviewProcessIds: [$id]\\n      toConductAgreement: true\\n    ) {\\n      totalCount\\n      __typename\\n    }\\n    targetsWithEsignedAgreement: reviewProcessTargetsConnection(\\n      agreementCompletionStatus: hasesignedagreement\\n      performanceReviewProcessIds: [$id]\\n      toConductAgreement: true\\n    ) {\\n      totalCount\\n      __typename\\n    }\\n    targetsWithInitiableAgreement: re"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewPeerAssignmentTask\",\"variables\":{\"id\":\"349637\"},\"query\":\"query PerformanceReviewOverviewPeerAssignmentTask($id: ID!) {\\n  performance {\\n    targetsForPeersAssignment: reviewProcessTargetsConnection(\\n      onlyForPeerAssignment: true\\n      performanceReviewProcessIds: [$id]\\n    ) {\\n      totalCount\\n      __typename\\n    }\\n    targetsWithoutPeersAssigned: reviewProcessTargetsConnection(\\n      onlyForPeerAssignment: true\\n      pendingPeerEvaluations: true\\n      performanceReviewProcessIds: [$id]\\n    ) {\\n      totalCount\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewOverviewParticipationRateTask\",\"variables\":{\"id\":\"349637\",\"managedByFilter\":{\"managerEmployeeId\":\"7015673\",\"onlyDirectReports\":true}},\"query\":\"query PerformanceReviewOverviewParticipationRateTask($id: ID!, $agreementStatus: PerformanceDtosReviewProcessTargetAgreementCompletionStatusEnum, $employeeIds: [ID!], $legalEntityIds: [ID!], $managedByFilter: ReviewProcessParticipationRatesManagedByFilterInput, $scores: [Int!], $search: String, $teamIds: [ID!], $tenureDates: [String!], $workplaceIds: [ID!]) {\\n  performance {\\n    reviewProcess(id: $id) {\\n      id\\n      lastBulkReminder\\n      participation(\\n        agreementCompletionStatus: $agreementStatus\\n        finalScores: $scores\\n        legalEntityIds: $legalEntityIds\\n        managedByFilter: $managedByFilter\\n        search: $search\\n        targetEmployeeIds: $employeeIds\\n        teamIds: $teamI"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"ProcessTargetDataTable\",\"variables\":{\"__paginationKind\":\"offset\",\"__paginationInfiniteScroll\":false,\"first\":20,\"offsetPage\":1,\"sortOrder\":{\"field\":\"id\",\"order\":\"asc\"},\"filter\":{},\"managedByFilter\":{\"managerEmployeeId\":\"7015673\",\"onlyDirectReports\":true},\"performanceReviewProcessIds\":[\"349637\"],\"searchValue\":\"\"},\"query\":\"query ProcessTargetDataTable($agreementCompletionStatus: PerformanceDtosReviewProcessTargetAgreementCompletionStatusEnum, $employeeIds: [ID!], $evaluationsCompletionStatus: PerformanceReviewEvaluationStatusEnum, $finalScores: [Int!], $legalEntityIds: [ID!], $managedByFilter: ReviewProcessTargetsManagedByFilterInput, $performanceReviewProcessIds: [ID!]!, $searchValue: String, $teamIds: [ID!], $tenureDates: [String!], $workplaceIds: [ID!], $projections: [Projection!], $format: String, $fileName: String, $first: Int, $last: Int, $offsetPage: Int, $before: S"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewEvaluations\",\"variables\":{\"id\":\"349637\",\"currentUserAccessId\":\"7487594\"},\"query\":\"query PerformanceReviewEvaluations($id: ID!, $currentUserAccessId: ID!) {\\n  performance {\\n    reviewEvaluations(\\n      performanceReviewProcessIds: [$id]\\n      reviewerIds: [$currentUserAccessId]\\n    ) {\\n      ...PerformanceProcessTargetCard\\n      __typename\\n    }\\n    reviewProcess(id: $id) {\\n      id\\n      endsAt\\n      status\\n      __typename\\n    }\\n    __typename\\n  }\\n}\\n\\nfragment PerformanceProcessTargetCard on PerformanceReviewEvaluation {\\n  id\\n  _policies {\\n    delete {\\n      can\\n      __typename\\n    }\\n    replaceReviewer {\\n      id\\n      can\\n      __typename\\n    }\\n    __typename\\n  }\\n  answeredQuestionnaires {\\n    _policies {\\n      republish {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  ans"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewEvaluation\",\"variables\":{\"id\":\"13021674\",\"companyId\":\"203284\"},\"query\":\"query PerformanceReviewEvaluation($id: ID!, $companyId: ID!) {\\n  features {\\n    featuresConnection(\\n      companyIds: [$companyId]\\n      names: [\\\"performance_show_rating_average_in_evaluation\\\", \\\"dev_performance_hide_competencies_labels\\\"]\\n    ) {\\n      nodes {\\n        id\\n        enabled\\n        name\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  performance {\\n    reviewEvaluation(id: $id) {\\n      id\\n      evaluationScore {\\n        id\\n        scaleMax\\n        score\\n        __typename\\n      }\\n      performanceReviewProcess {\\n        id\\n        republishEvaluationsConfiguration {\\n          enabled\\n          __typename\\n        }\\n        __typename\\n      }\\n      ...ReviewAnswerEvaluation\\n      __typename\\n    }\\n    __typename\\"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceEvaluationAnswerHeader\",\"variables\":{\"id\":\"13021674\"},\"query\":\"query PerformanceEvaluationAnswerHeader($id: ID!) {\\n  performance {\\n    reviewEvaluation(id: $id) {\\n      ...PerformanceEvaluationAnswerHeader\\n      __typename\\n    }\\n    __typename\\n  }\\n}\\n\\nfragment PerformanceEvaluationAnswerHeader on PerformanceReviewEvaluation {\\n  id\\n  answeredQuestionnaires {\\n    _policies {\\n      republish {\\n        can\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  evaluationType\\n  performanceReviewProcess {\\n    id\\n    endsAt\\n    startsAt\\n    status\\n    __typename\\n  }\\n  reviewerAccess {\\n    id\\n    avatar\\n    firstName\\n    fullName\\n    lastName\\n    __typename\\n  }\\n  status\\n  targetAccess {\\n    id\\n    avatar\\n    employeeName {\\n      id\\n      __typename\\n    }\\n    firstName\\n    fullName\\n    lastName\\n    __type"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceEvaluationAnswerHeaderActions\",\"variables\":{},\"query\":\"query PerformanceEvaluationAnswerHeaderActions {\\n  companies {\\n    trainingsModuleAvailability: moduleAvailability(id: \\\"trainings\\\") {\\n      available\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"PerformanceReviewEvaluation\",\"variables\":{\"id\":\"13021674\",\"companyId\":\"203284\"},\"query\":\"query PerformanceReviewEvaluation($id: ID!, $companyId: ID!) {\\n  features {\\n    featuresConnection(\\n      companyIds: [$companyId]\\n      names: [\\\"performance_show_rating_average_in_evaluation\\\", \\\"dev_performance_hide_competencies_labels\\\"]\\n    ) {\\n      nodes {\\n        id\\n        enabled\\n        name\\n        __typename\\n      }\\n      __typename\\n    }\\n    __typename\\n  }\\n  performance {\\n    reviewEvaluation(id: $id) {\\n      id\\n      evaluationScore {\\n        id\\n        scaleMax\\n        score\\n        __typename\\n      }\\n      performanceReviewProcess {\\n        id\\n        republishEvaluationsConfiguration {\\n          enabled\\n          __typename\\n        }\\n        __typename\\n      }\\n      ...ReviewAnswerEvaluation\\n      __typename\\n    }\\n    __typename\\"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[]},\"query\":\"mutation DraftPerformanceReviewEvaluationAnswer($answers: [PerformanceAnswerInput!]!, $employeePotentialScoreAnswer: PerformanceAnswerInput, $employeeScoreAnswer: PerformanceAnswerInput, $estimateWeightedScore: Boolean = false, $performanceReviewEvaluationId: ID!) {\\n  performanceMutations {\\n    draftPerformanceReviewEvaluationAnswer(\\n      answers: $answers\\n      employeePotentialScoreAnswer: $employeePotentialScoreAnswer\\n      employeeScoreAnswer: $employeeScoreAnswer\\n      performanceReviewEvaluationId: $performanceReviewEvaluationId\\n    ) {\\n      errors {\\n        ...ErrorDetails\\n        __typename\\n      }\\n      reviewEvaluationAnswer {\\n        id\\n        answeredCompetenciesQuestionnaire {\\n          ...Per"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":null}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":null}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"529bd676-7a5f-44a7-821e-dd23d92"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":null}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":null}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"529bd676-7a5f-44a7-821e-dd23d92"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":null}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":null}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"529bd676-7a5f-44a7-821e-dd23d92"
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    },
+    {
+      "status": 200,
+      "snip": "{\"operationName\":\"DraftPerformanceReviewEvaluationAnswer\",\"variables\":{\"estimateWeightedScore\":false,\"performanceReviewEvaluationId\":\"13021674\",\"answers\":[{\"uuid\":\"d6fbd563-5522-4af2-8fb5-3f5837767d23\",\"answerInt\":4},{\"uuid\":\"9fd50abf-94d9-408b-9477-16ed0e76984c\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"c0aea5bf-42f5-4ed9-8918-0f0f82398f86\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"a8ca682d-0cef-4f0b-920d-f8c11b64f1de\",\"answerInt\":4},{\"uuid\":\"90b81321-e293-4f48-b98e-83810f123930\",\"answerText\":\"<p>FY2025 manager evidence: met expectations.</p>\"},{\"uuid\":\"a52b192d-5e3b-48f0-b857-1536ec95f044\",\"answerRating\":{\"value\":4,\"comment\":\"<p>FY2025 manager evidence: met expectations.</p>\"}},{\"uuid\":\"4b16e7c0-0522-4b34-afcf-56d3c504436a\",\"answerInt\":4},{\"uuid\":\"725c8d42-4bfa-44c1-9f92-8fe182fb0ee8\",\"answerText\""
+    }
+  ],
+  "evaluation_after": {
+    "id": "13021674",
+    "performance_review_process_id": "349637",
+    "target_access_id": "7488278",
+    "reviewer_access_id": "7487594",
+    "evaluation_type": "manager",
+    "published": false,
+    "status": "pending",
+    "review_process_target_id": "349637-7488278",
+    "published_at": null
+  },
+  "finished_at": "2026-10-05T08:21:10.043933+00:00"
+}

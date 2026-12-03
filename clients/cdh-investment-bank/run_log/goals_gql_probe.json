@@ -1,0 +1,25 @@
+{
+  "urls": [
+    {
+      "url": "https://api.eu2.demo.factorial.dev/graphql",
+      "status": 422,
+      "body": "{'errors': [{'message': \"Field '__schema' doesn't exist on type 'root_query'\", 'locations': [{'line': 3, 'column': 3}], 'path': ['query IntrospectGoals', '__schema'], 'extensions': {'code': 'undefinedField', 'typeName': 'root_query', 'fieldName': '__schema'}}]}"
+    },
+    {
+      "url": "https://api.eu2.demo.factorial.dev/graphql?",
+      "status": 422,
+      "body": "{'errors': [{'message': \"Field '__schema' doesn't exist on type 'root_query'\", 'locations': [{'line': 3, 'column': 3}], 'path': ['query IntrospectGoals', '__schema'], 'extensions': {'code': 'undefinedField', 'typeName': 'root_query', 'fieldName': '__schema'}}]}"
+    }
+  ],
+  "mutation_names_with_goal": [],
+  "type_hits": {
+    "https://api.eu2.demo.factorial.dev/graphql": {
+      "status": 422,
+      "data": null
+    },
+    "https://api.eu2.demo.factorial.dev/graphql?": {
+      "status": 422,
+      "data": null
+    }
+  }
+}

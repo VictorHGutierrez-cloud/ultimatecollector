@@ -1,0 +1,30 @@
+{
+  "id": "349637",
+  "company_id": "203284",
+  "name": "AVD 180 | HCD Scorecard closeout | FY 2025",
+  "description": "Retrospective 180° Performance Review for Nqabile Medi (Administration Manager, HCD). One weighted section per Full BSC indicator from the HCD scorecard (23 KPI measures + 5 core values = 100%). Self + Manager. Draft until validated — not Goal Setting for Dec 2026.",
+  "status": "draft",
+  "target_strategy": {
+    "strategy": "by_employees",
+    "arguments": [
+      "7016345"
+    ]
+  },
+  "reviewer_strategies": [
+    "self",
+    "manager"
+  ],
+  "starts_at": null,
+  "ends_at": "2026-12-31T00:00:00.000Z",
+  "start_validation_errors": [],
+  "archived": false,
+  "agreements_configuration": {
+    "enabled": true,
+    "esignature_enabled": false
+  },
+  "competencies_assessments_configuration": {
+    "enabled": false
+  },
+  "last_bulk_reminder": null,
+  "cycle_id": null
+}

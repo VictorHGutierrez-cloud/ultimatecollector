@@ -1,0 +1,388 @@
+{
+  "id": "342042",
+  "performance_review_process_id": "342042",
+  "default_rating_scale": [
+    {
+      "value": 1,
+      "text": "Poor"
+    },
+    {
+      "value": 2,
+      "text": "Inconsistent"
+    },
+    {
+      "value": 3,
+      "text": "Meets Expectations"
+    },
+    {
+      "value": 4,
+      "text": "Exceeds Expectations"
+    },
+    {
+      "value": 5,
+      "text": "Exceptional"
+    }
+  ],
+  "self_questionnaire": {
+    "reviewer_strategy": "self",
+    "content": [
+      {
+        "uuid": "q-self-accomplishments",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-accomplishments",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What are your key accomplishments over the past year?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-self-areas_for_improvement",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-areas_for_improvement",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What areas do you think you need to improve upon?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-self-challenges",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-challenges",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What challenges have you faced in your role, and how have you addressed them?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-self-future_goals",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-future_goals",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What are your professional goals for the next review period?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-self-goal_achievement",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-goal_achievement",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How well do you believe you've met your goals for this period?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-self-job_satisfaction",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-job_satisfaction",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How well do you think this employee's current role aligns with their skills and career aspirations?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-self-professional_development",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-professional_development",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What skills or competencies would you like to develop further?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-self-strengths",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-self-strengths",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What do you consider to be this employee's greatest strengths in their current role?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  },
+  "manager_questionnaire": {
+    "reviewer_strategy": "manager",
+    "content": [
+      {
+        "uuid": "q-manager-accomplishments",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-accomplishments",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What do you consider to be this employee's key accomplishments over the past year?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-manager-areas_for_improvement",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-areas_for_improvement",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What areas do you think this employee needs to improve upon?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-manager-challenges",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-challenges",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What challenges has this employee faced, and how have they addressed them?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-manager-future_goals",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-future_goals",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What goals would you recommend for this employee for the next review period?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-manager-goal_achievement",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-goal_achievement",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How well has this employee met their goals for this period?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-manager-job_satisfaction",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-job_satisfaction",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How well do you think this employee's current role aligns with their skills and career aspirations?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-manager-professional_development",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-professional_development",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What skills or competencies do you think this employee should develop further?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "q-manager-strengths",
+        "type": "question",
+        "questions": [
+          {
+            "uuid": "q-manager-strengths",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What do you consider to be this employee's greatest strengths in their current role?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  },
+  "direct_report_questionnaire": null,
+  "peers_questionnaire": null,
+  "employee_score_self_questionnaire": {
+    "reviewer_strategy": "self",
+    "content": [
+      {
+        "uuid": "0e915960-5a37-5fc2-8655-685837a3790e",
+        "type": "section",
+        "section_title": "Overall performance",
+        "questions": [
+          {
+            "uuid": "8109cc7c-37ee-5918-81d7-4026c02e9bea",
+            "mandatory": true,
+            "with_comment": true,
+            "title": "How would you evaluate your overall performance during this review period?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Needs improvement"
+              },
+              {
+                "value": 2,
+                "text": "Room for growth"
+              },
+              {
+                "value": 3,
+                "text": "Meets expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds expectations"
+              },
+              {
+                "value": 5,
+                "text": "Outstanding"
+              }
+            ],
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  },
+  "employee_score_manager_questionnaire": {
+    "reviewer_strategy": "manager",
+    "content": [
+      {
+        "uuid": "8498346c-65ae-5a88-892f-cf2e3706da2b",
+        "type": "section",
+        "section_title": "Overall performance",
+        "questions": [
+          {
+            "uuid": "a601dd6b-fae3-5430-bac2-719fbf019b4b",
+            "mandatory": true,
+            "with_comment": true,
+            "title": "How would you evaluate this person's performance during this review period?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Needs improvement"
+              },
+              {
+                "value": 2,
+                "text": "Room for growth"
+              },
+              {
+                "value": 3,
+                "text": "Meets expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds expectations"
+              },
+              {
+                "value": 5,
+                "text": "Outstanding"
+              }
+            ],
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  },
+  "employee_potential_score_manager_questionnaire": {
+    "reviewer_strategy": "manager",
+    "content": [
+      {
+        "uuid": "a98e3e6b-9dc2-4707-b96a-8d5040a7751a",
+        "type": "section",
+        "section_title": "Overall potential",
+        "questions": [
+          {
+            "uuid": "b1ba6d9e-7c26-464c-960a-3866696a10df",
+            "mandatory": true,
+            "with_comment": true,
+            "title": "How would you evaluate this person's potential?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Needs improvement"
+              },
+              {
+                "value": 2,
+                "text": "Room for growth"
+              },
+              {
+                "value": 3,
+                "text": "Meets expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds expectations"
+              },
+              {
+                "value": 5,
+                "text": "Outstanding"
+              }
+            ],
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  }
+}

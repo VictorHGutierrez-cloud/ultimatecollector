@@ -1,0 +1,10 @@
+{
+  "description": "Politica operacional MX para o relatorio de incidencias (nao e hardcode no SQL). A jornada e os feriados de calendario vêm da API; este ficheiro so completa o que a API ainda nao tem (ex. 16/Sep no calendario ES do sandbox) e o teto legal de dobles.",
+  "max_dobles_semana": 9,
+  "extra_holidays": [
+    {
+      "date": "2026-09-16",
+      "summary": "Dia de la Independencia (MX) — aplicado no relatorio ate existir no holidays/company_holidays da location"
+    }
+  ]
+}

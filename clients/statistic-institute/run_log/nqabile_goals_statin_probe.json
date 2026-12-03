@@ -1,0 +1,460 @@
+{
+  "metrics": [
+    {
+      "id": "3078661",
+      "title": "Close $80,000 in personal sales",
+      "assigneeId": 6375925,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078662",
+      "title": "Complete the leadership training program",
+      "assigneeId": 6375925,
+      "parentId": null,
+      "quantitativeValue": null,
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078663",
+      "title": "Onboard 200 new customers",
+      "assigneeId": 6375931,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078664",
+      "title": "Improve customer satisfaction by 15%",
+      "assigneeId": 6375951,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078665",
+      "title": "Reduce response time by 20%",
+      "assigneeId": 6375967,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078666",
+      "title": "Release the new brand identity",
+      "assigneeId": 6376063,
+      "parentId": null,
+      "quantitativeValue": null,
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078667",
+      "title": "Improve retention rate by 12%",
+      "assigneeId": 6376070,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078668",
+      "title": "Cut delivery time to 5 days",
+      "assigneeId": 6375931,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078669",
+      "title": "Raise quality score by 18%",
+      "assigneeId": 6375951,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078670",
+      "title": "Speed up onboarding by 30%",
+      "assigneeId": 6375967,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078671",
+      "title": "Reach $250,000 in annual revenue",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": "191864",
+        "employeeIds": null,
+        "teamIds": null
+      }
+    },
+    {
+      "id": "3078672",
+      "title": "Stay within a $50,000 budget",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": null,
+        "teamIds": [
+          "1968376"
+        ]
+      }
+    },
+    {
+      "id": "3078673",
+      "title": "Hire 40 new employees",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": null,
+        "teamIds": null
+      }
+    },
+    {
+      "id": "3078674",
+      "title": "Close 120 new deals",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": null,
+        "teamIds": [
+          "1968384"
+        ]
+      }
+    },
+    {
+      "id": "3078675",
+      "title": "Customer experience program",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078676",
+      "title": "Improve NPS by 20%",
+      "assigneeId": 6375967,
+      "parentId": "3078675",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078677",
+      "title": "Run 30 customer interviews",
+      "assigneeId": 6375967,
+      "parentId": "3078676",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078678",
+      "title": "Complete the support portal rollout",
+      "assigneeId": 6376070,
+      "parentId": "3078675",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078679",
+      "title": "Migrate 500 help articles",
+      "assigneeId": 6375969,
+      "parentId": "3078678",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078680",
+      "title": "Technology ARR",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": null,
+        "teamIds": [
+          "1968389"
+        ]
+      }
+    },
+    {
+      "id": "3078681",
+      "title": "Close $400,000 ARR from platform upsells",
+      "assigneeId": 6376058,
+      "parentId": "3078680",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078682",
+      "title": "Add $150,000 ARR from API usage",
+      "assigneeId": 6376063,
+      "parentId": "3078680",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078683",
+      "title": "Finance ARR",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": null,
+        "teamIds": [
+          "1968384"
+        ]
+      }
+    },
+    {
+      "id": "3078684",
+      "title": "Recover $180,000 ARR through billing improvements",
+      "assigneeId": 6375931,
+      "parentId": "3078683",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078685",
+      "title": "Add $220,000 ARR through pricing uplifts",
+      "assigneeId": 6375951,
+      "parentId": "3078683",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078686",
+      "title": "Retail & Sales ARR",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": null,
+        "teamIds": [
+          "1968376"
+        ]
+      }
+    },
+    {
+      "id": "3078687",
+      "title": "Close $600,000 ARR from new logos",
+      "assigneeId": 6375931,
+      "parentId": "3078686",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078688",
+      "title": "Close $250,000 ARR from account expansions",
+      "assigneeId": 6375951,
+      "parentId": "3078686",
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": null
+    },
+    {
+      "id": "3078727",
+      "title": "Company Revenue 2026",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": "191864",
+        "employeeIds": null,
+        "teamIds": null
+      }
+    },
+    {
+      "id": "3078728",
+      "title": "Company EBIT 2026",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": "191864",
+        "employeeIds": null,
+        "teamIds": null
+      }
+    },
+    {
+      "id": "3078729",
+      "title": "New Store Openings 2026",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": null,
+        "teamIds": [
+          "1968384"
+        ]
+      }
+    },
+    {
+      "id": "3078730",
+      "title": "Monthly Store Sales 2026",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": "191864",
+        "employeeIds": null,
+        "teamIds": null
+      }
+    },
+    {
+      "id": "3078731",
+      "title": "Customer Base Growth 2026",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": "191864",
+        "employeeIds": null,
+        "teamIds": null
+      }
+    },
+    {
+      "id": "3388904",
+      "title": "Sell 20000 USD",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": [
+          "6376058"
+        ],
+        "teamIds": null
+      }
+    },
+    {
+      "id": "3388905",
+      "title": "Training on Excel",
+      "assigneeId": null,
+      "parentId": null,
+      "quantitativeValue": {
+        "__typename": "GoalsQuantitativeValue"
+      },
+      "peopleGroupDefinition": {
+        "companyId": null,
+        "employeeIds": [
+          "6376058"
+        ],
+        "teamIds": null
+      }
+    }
+  ],
+  "by_assignee": [
+    [
+      "NONE",
+      15
+    ],
+    [
+      "Charles Carter",
+      4
+    ],
+    [
+      "Clara Cooper",
+      4
+    ],
+    [
+      "Cristopher Clarke",
+      4
+    ],
+    [
+      "Hellen Howard",
+      2
+    ],
+    [
+      "Isabel Ingram",
+      2
+    ],
+    [
+      "Hannah Harris",
+      2
+    ],
+    [
+      "Bernarda Baker",
+      1
+    ],
+    [
+      "Ian Irving",
+      1
+    ]
+  ]
+}

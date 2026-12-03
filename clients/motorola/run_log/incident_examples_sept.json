@@ -1,0 +1,153 @@
+{
+  "sheets": {
+    "27 Aug - 09 Sep 1q Sep 2026": [
+      {
+        "employee_id": 13021892,
+        "name": "Esequiel Isai Molina Castillo",
+        "location": "Reynosa",
+        "days": {}
+      },
+      {
+        "employee_id": 13020981,
+        "name": "Victoria Yulissa De la Cruz Vazquez",
+        "location": "Reynosa",
+        "days": {}
+      },
+      {
+        "employee_id": 13022755,
+        "name": "Anallancy Olivos Quiroz",
+        "location": "Reynosa",
+        "days": {
+          "2026-08-27": 4.0,
+          "2026-08-31": 2.0,
+          "2026-09-01": 5.0,
+          "2026-09-02": 5.0,
+          "2026-09-03": 2.0
+        }
+      },
+      {
+        "employee_id": 13019424,
+        "name": "Oscar Rutiaga Uribe",
+        "location": "Reynosa",
+        "days": {
+          "2026-08-27": 4.0,
+          "2026-08-28": 4.0,
+          "2026-09-08": 4.0,
+          "2026-09-09": 4.0
+        }
+      },
+      {
+        "employee_id": 13004783,
+        "name": "Luis Miguel Llamas Bugarin",
+        "location": "Reynosa",
+        "days": {
+          "2026-08-27": 2.0,
+          "2026-08-28": 3.0,
+          "2026-08-29": 6.0,
+          "2026-08-30": 5.0,
+          "2026-08-31": 2.0,
+          "2026-09-01": 3.0,
+          "2026-09-02": 3.0,
+          "2026-09-03": 3.0,
+          "2026-09-04": 3.0,
+          "2026-09-05": 5.0,
+          "2026-09-06": 5.0
+        }
+      },
+      {
+        "employee_id": 13028172,
+        "name": "Rosa Jenifer Crúz Padilla",
+        "location": "Reynosa",
+        "days": {}
+      },
+      {
+        "employee_id": 13030723,
+        "name": "Elvira Pérez Solis",
+        "location": "Reynosa",
+        "days": {}
+      },
+      {
+        "employee_id": 13024765,
+        "name": "Marlene Reyes Ramirez",
+        "location": "Reynosa",
+        "days": {
+          "2026-08-28": 12.0,
+          "2026-08-29": 12.0,
+          "2026-09-04": 12.0,
+          "2026-09-05": 12.0
+        }
+      }
+    ],
+    "10 Sep - 25 Sep 2q Sep 2026": []
+  },
+  "by_employee": {
+    "13019424": {
+      "name": "Oscar Rutiaga Uribe",
+      "days": {
+        "2026-08-27": 4.0,
+        "2026-08-28": 4.0,
+        "2026-09-08": 4.0,
+        "2026-09-09": 4.0
+      },
+      "location": "Reynosa"
+    },
+    "13030723": {
+      "name": "Elvira Pérez Solis",
+      "days": {},
+      "location": "Reynosa"
+    },
+    "13022755": {
+      "name": "Anallancy Olivos Quiroz",
+      "days": {
+        "2026-08-27": 4.0,
+        "2026-08-31": 2.0,
+        "2026-09-01": 5.0,
+        "2026-09-02": 5.0,
+        "2026-09-03": 2.0
+      },
+      "location": "Reynosa"
+    },
+    "13021892": {
+      "name": "Esequiel Isai Molina Castillo",
+      "days": {},
+      "location": "Reynosa"
+    },
+    "13028172": {
+      "name": "Rosa Jenifer Crúz Padilla",
+      "days": {},
+      "location": "Reynosa"
+    },
+    "13004783": {
+      "name": "Luis Miguel Llamas Bugarin",
+      "days": {
+        "2026-08-27": 2.0,
+        "2026-08-28": 3.0,
+        "2026-08-29": 6.0,
+        "2026-08-30": 5.0,
+        "2026-08-31": 2.0,
+        "2026-09-01": 3.0,
+        "2026-09-02": 3.0,
+        "2026-09-03": 3.0,
+        "2026-09-04": 3.0,
+        "2026-09-05": 5.0,
+        "2026-09-06": 5.0
+      },
+      "location": "Reynosa"
+    },
+    "13020981": {
+      "name": "Victoria Yulissa De la Cruz Vazquez",
+      "days": {},
+      "location": "Reynosa"
+    },
+    "13024765": {
+      "name": "Marlene Reyes Ramirez",
+      "days": {
+        "2026-08-28": 12.0,
+        "2026-08-29": 12.0,
+        "2026-09-04": 12.0,
+        "2026-09-05": 12.0
+      },
+      "location": "Reynosa"
+    }
+  }
+}

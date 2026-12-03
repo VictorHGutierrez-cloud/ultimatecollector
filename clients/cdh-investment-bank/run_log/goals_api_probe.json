@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-10-04T19:33:25.409634+00:00",
+  "company_id": 203284,
+  "note": "Public OAS has no Goals create resource; UI creates native Goals.",
+  "results": [
+    {
+      "path": "goals/goals",
+      "status": 404,
+      "snippet": "{'errors': ['Resource # not found']}"
+    },
+    {
+      "path": "goals/metrics",
+      "status": 404,
+      "snippet": "{'errors': ['Resource # not found']}"
+    },
+    {
+      "path": "goals/metric_groups",
+      "status": 404,
+      "snippet": "{'errors': ['Resource # not found']}"
+    },
+    {
+      "path": "goals_metrics",
+      "status": 404,
+      "snippet": "{'status': 404, 'error': 'Not Found'}"
+    },
+    {
+      "path": "goals_metric_groups",
+      "status": 404,
+      "snippet": "{'status': 404, 'error': 'Not Found'}"
+    },
+    {
+      "path": "goals/metric_values",
+      "status": 404,
+      "snippet": "{'errors': ['Resource # not found']}"
+    },
+    {
+      "path": "performance/goals",
+      "status": 404,
+      "snippet": "{'errors': ['Resource # not found']}"
+    },
+    {
+      "path": "performance/goals/goals",
+      "status": 404,
+      "snippet": "{'errors': ['Resource #goals not found']}"
+    },
+    {
+      "path": "performance/goals/metrics",
+      "status": 404,
+      "snippet": "{'errors': ['Resource #metrics not found']}"
+    },
+    {
+      "path": "performance/metric_groups",
+      "status": 404,
+      "snippet": "{'errors': ['Resource # not found']}"
+    },
+    {
+      "path": "performance/goals_metrics",
+      "status": 404,
+      "snippet": "{'errors': ['Resource # not found']}"
+    }
+  ],
+  "any_ok": false
+}

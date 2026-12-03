@@ -1,0 +1,992 @@
+{
+  "id": "342071",
+  "performance_review_process_id": "342071",
+  "default_rating_scale": [
+    {
+      "value": 1,
+      "text": "Poor"
+    },
+    {
+      "value": 2,
+      "text": "Inconsistent"
+    },
+    {
+      "value": 3,
+      "text": "Meets Expectations"
+    },
+    {
+      "value": 4,
+      "text": "Exceeds Expectations"
+    },
+    {
+      "value": 5,
+      "text": "Exceptional"
+    }
+  ],
+  "self_questionnaire": {
+    "reviewer_strategy": "self",
+    "content": [
+      {
+        "uuid": "s-self-collaboration_section",
+        "type": "section",
+        "section_title": "Collaboration & Influence",
+        "questions": [
+          {
+            "uuid": "q-self-collaboration_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "On a scale from 1 to 5, how effectively do you collaborate across different teams and roles?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-collaboration_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How consistently do you contribute positively to group efforts?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-collaboration_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What behaviors or attitudes do you think contribute most to your collaborative style?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-collaboration_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What could you improve in your work relationships?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-self-impact_section",
+        "type": "section",
+        "section_title": "Impact & Results",
+        "questions": [
+          {
+            "uuid": "q-self-impact_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How aligned do you feel your work has been with team or company goals?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-impact_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How often have you created tangible impact this cycle?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-impact_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What do you consider your main achievements this cycle?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-impact_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Where do you think you could have made more impact?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-self-strengths_section",
+        "type": "section",
+        "section_title": "Strengths",
+        "questions": [
+          {
+            "uuid": "q-self-strengths_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "On a scale from 1 to 5, how clear are your own key strengths?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-strengths_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What do you consider to be your standout strengths?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-strengths_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What competencies set you apart in the team?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-self-growth_areas_section",
+        "type": "section",
+        "section_title": "Growth Areas",
+        "questions": [
+          {
+            "uuid": "q-self-growth_areas_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How aware are you of your current development areas?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-growth_areas_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How frequently do you actively work on your professional growth?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-growth_areas_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What skills or behaviors do you need to develop to elevate your impact?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-self-growth_areas_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Is there anything currently holding you back that you want to work on?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  },
+  "manager_questionnaire": {
+    "reviewer_strategy": "manager",
+    "content": [
+      {
+        "uuid": "s-manager-collaboration_section",
+        "type": "section",
+        "section_title": "Collaboration & Influence",
+        "questions": [
+          {
+            "uuid": "q-manager-collaboration_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How effective is this person at collaborating with peers and cross-functional teams?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-collaboration_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What is their level of positive influence within the team or organization?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-collaboration_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What stands out about this person's ability to collaborate or align others?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-collaboration_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Is there anything they should work on to strengthen their influence?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-manager-impact_section",
+        "type": "section",
+        "section_title": "Impact & Results",
+        "questions": [
+          {
+            "uuid": "q-manager-impact_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How consistent has this person been in delivering high-impact results?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-impact_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What level of responsibility have they taken in key projects?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-impact_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What relevant results has this person achieved during this period?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-impact_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Where do you see opportunities to increase their impact?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-manager-strengths_section",
+        "type": "section",
+        "section_title": "Strengths",
+        "questions": [
+          {
+            "uuid": "q-manager-strengths_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "On a scale from 1 to 5, how clear are this person's key strengths?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-strengths_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What strengths would you highlight in this person and how do they impact the team?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-strengths_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "In what ways does this person stand out positively in their role?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-manager-growth_areas_section",
+        "type": "section",
+        "section_title": "Growth Areas",
+        "questions": [
+          {
+            "uuid": "q-manager-growth_areas_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How open is this person to receiving feedback?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-growth_areas_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How actively do they work on their development areas?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-growth_areas_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What development areas would you recommend this person focus on?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-manager-growth_areas_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What changes in mindset, skills, or behavior would help them evolve?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  },
+  "direct_report_questionnaire": null,
+  "peers_questionnaire": {
+    "reviewer_strategy": "peers",
+    "content": [
+      {
+        "uuid": "s-peers-collaboration_section",
+        "type": "section",
+        "section_title": "Collaboration & Influence",
+        "questions": [
+          {
+            "uuid": "q-peers-collaboration_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How easy is it to collaborate with this person on a daily basis?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-collaboration_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How effectively does this person influence others to achieve shared goals?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-collaboration_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How would you describe your experience working with this person?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-collaboration_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What does this person do well in collaboration? Anything they could improve?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-peers-impact_section",
+        "type": "section",
+        "section_title": "Impact & Results",
+        "questions": [
+          {
+            "uuid": "q-peers-impact_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "How clear is the impact this person has made on shared projects?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-impact_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Does this person contribute significantly to the team's success?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-impact_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What specific contributions from this person would you highlight?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-impact_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Where could they have added more value?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-peers-strengths_section",
+        "type": "section",
+        "section_title": "Strengths",
+        "questions": [
+          {
+            "uuid": "q-peers-strengths_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "On a scale from 1 to 5, how clear are this person's key strengths?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-strengths_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What does this person do particularly well?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-strengths_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What skills or traits would you highlight as their strengths?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      },
+      {
+        "uuid": "s-peers-growth_areas_section",
+        "type": "section",
+        "section_title": "Growth Areas",
+        "questions": [
+          {
+            "uuid": "q-peers-growth_areas_section-rating_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Is this person open to feedback and development?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-growth_areas_section-rating_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "Do you see clear areas where they could improve?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Poor"
+              },
+              {
+                "value": 2,
+                "text": "Inconsistent"
+              },
+              {
+                "value": 3,
+                "text": "Meets Expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds Expectations"
+              },
+              {
+                "value": 5,
+                "text": "Exceptional"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-growth_areas_section-text_questions-one",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What areas do you think this person could improve to grow professionally?",
+            "answer_type": "text",
+            "metadata": {}
+          },
+          {
+            "uuid": "q-peers-growth_areas_section-text_questions-two",
+            "mandatory": true,
+            "with_comment": false,
+            "title": "What habit or approach could they adjust to be more impactful?",
+            "answer_type": "text",
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  },
+  "employee_score_self_questionnaire": null,
+  "employee_score_manager_questionnaire": null,
+  "employee_potential_score_manager_questionnaire": {
+    "reviewer_strategy": "manager",
+    "content": [
+      {
+        "uuid": "9507b602-0648-4c62-998d-bb8336e398b9",
+        "type": "section",
+        "section_title": "Overall potential",
+        "questions": [
+          {
+            "uuid": "58eb3d8d-6cfb-4d0f-8b1a-da383cae2c4c",
+            "mandatory": true,
+            "with_comment": true,
+            "title": "How would you evaluate this person's potential?",
+            "answer_type": "rating",
+            "scale": [
+              {
+                "value": 1,
+                "text": "Needs improvement"
+              },
+              {
+                "value": 2,
+                "text": "Room for growth"
+              },
+              {
+                "value": 3,
+                "text": "Meets expectations"
+              },
+              {
+                "value": 4,
+                "text": "Exceeds expectations"
+              },
+              {
+                "value": 5,
+                "text": "Outstanding"
+              }
+            ],
+            "metadata": {}
+          }
+        ]
+      }
+    ]
+  }
+}

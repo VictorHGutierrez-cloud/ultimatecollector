@@ -81,27 +81,38 @@ This manual explains **what STATIN must do at the end of every month** so vacati
 2. Ensure late leave requests for that month are **approved or rejected** before you run reports.
 3. Do not include draft / pending leaves in the adjustment pack.
 
-### Step 2 — Run the **Summary** report (HR totals)
+### Step 1b — Refresh vacation tiers from Factorial (required for scale)
+Before the SQL, make sure each person’s **days/year** (15 / 20 / 21 / 25) come from Factorial — not a hand-typed list:
+
+```text
+python scripts/clients/statistic-institute/refresh_sij_vacation_tiers.py
+```
+
+This reads `timeoff/policy_assignments` + SIJ Vacation allowances and updates all `sqlexemplo*.txt` files under `queries/clients/statistic-institute/jamaica-vacation/`.  
+If someone is missing from the report, assign them a **SIJ Vacation** policy in Factorial, then re-run the script.
+
+### Step 2 — Run the **Monthly Close Summary** (action list)
 1. Open Factorial **Analytics / SQL** (or your saved report).
-2. Paste / run: `sqlexemplo_resumo.txt` (Employee summary).
+2. Paste / run: `queries/clients/statistic-institute/jamaica-vacation/sqlexemplo_elegibilidade_resumo.txt` (**Monthly Close Summary**) — re-paste after every tier refresh if the dashboard keeps an old copy.
 3. Set filters:
    - **Data_init** = month start  
    - **Data_end** = month end  
 4. Export to Excel/CSV.
 
-**Focus columns:**
+**Read left → right (you do not need “policy” jargon):**
 
-| Column | Use it for |
-|--------|------------|
-| `Pause_Absences_Count` | Who had at least one pause case |
-| `Sum_C_Total_Manual_Adjustment` | **Total days to remove** from vacation |
-| `Sum_C_Rounded_Jamaica_Half_Up` | Same total with Jamaica half-up rounding (≥ 0.50 up) |
-| `Annual_Entitlement_Days` | Confirm employee is on the correct SIJ tier (15 / 20 / 21 / 25) |
+| Column | Meaning |
+|--------|---------|
+| `Do_I_Need_To_Act` | **YES** = fix vacation balance now · **CHECK LOG** = catch-up only · **NO** = skip |
+| `What_To_Do_Now` | Step-by-step: open person → Time Off → subtract days |
+| `Days_To_Subtract_This_Month` | Exact number to remove |
+| `Why_In_Plain_English` | Why Jamaica requires the correction |
+| `Had_Leave_Longer_Than_14_Days` | Confirms the >14 calendar-day rule |
 
-**Rule of thumb:** If `Pause_Absences_Count` = 0 → no pause adjustment for that person this month.
+**Rule of thumb:** If `Do_I_Need_To_Act` = **NO** → do not change that person’s vacation for this close.
 
 ### Step 3 — Spot-check with the **Power** report (audit)
-1. Run `sqlexemplo_power.txt` with the **same** date filters.
+1. Run `queries/clients/statistic-institute/jamaica-vacation/sqlexemplo_power.txt` with the **same** date filters.
 2. For anyone with a material gap, open 1–2 absence rows and confirm:
    - Calendar days **> 14**
    - Leave family is an LOA type (sick, vacation, maternity, study, compassionate, special, etc.)
@@ -111,9 +122,9 @@ This manual explains **what STATIN must do at the end of every month** so vacati
 ### Step 4 — Prepare the adjustment pack
 Create a short table for sign-off:
 
-| Employee | Code | Tier (days/yr) | Pause absences | Days to adjust (Sum_C) | Rounded | Notes |
-|----------|------|----------------|----------------|------------------------|---------|-------|
-| Felicity Ford | EM-… | 25 | 1 | 1.10 | 1 | Sick 3–18 Aug |
+| Employee | Code | Days to subtract | Rounded | Do I act? | Notes |
+|----------|------|------------------|---------|-----------|-------|
+| Felicity Ford | EM-… | 1.10 | 1 | YES | Sick 3–18 Aug (>14 days) |
 
 Attach:
 - Summary export  
@@ -129,15 +140,15 @@ For each approved line:
 
 1. Open the employee → **Time Off**.
 2. Apply a **manual balance correction** on the **SIJ Vacation** allowance  
-   (Factorial: allowance **incidence** / adjustment — negative days equal to `Sum_C` or the rounded value your policy adopts).
+   (Factorial: allowance **incidence** / adjustment — negative days equal to `Days_To_Subtract_This_Month` or the rounded value your policy adopts).
 3. Description example:  
    `Month-end Jamaica pause adjustment — Aug 2026 — LOA >14 calendar days — see SQL summary`
 4. Save / confirm.
 
 **Policy choice (document once and keep stable):**
 
-- Use **exact** `Sum_C_Total_Manual_Adjustment`, **or**  
-- Use **rounded** `Sum_C_Rounded_Jamaica_Half_Up`  
+- Use **exact** `Days_To_Subtract_This_Month`, **or**  
+- Use **rounded** `Days_To_Subtract_Rounded`  
 
 STATIN should pick one method and apply it consistently.
 

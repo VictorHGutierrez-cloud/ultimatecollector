@@ -1,0 +1,718 @@
+{
+  "min": {
+    "status": 200,
+    "body": {
+      "data": {
+        "goalsMutations": {
+          "createGoalsMetric": {
+            "metric": null,
+            "errors": [
+              {
+                "__typename": "StructuredError",
+                "field": "errors",
+                "messages": [
+                  "A goal must have a target audience."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "with_desc_targets": {
+    "status": 200,
+    "body": {
+      "data": {
+        "goalsMutations": {
+          "createGoalsMetric": {
+            "metric": null,
+            "errors": [
+              {
+                "__typename": "StructuredError",
+                "field": "errors",
+                "messages": [
+                  "A goal must have a target audience."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "wrong_extra_args": {
+    "status": 422,
+    "body": {
+      "errors": [
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'measurement'",
+          "locations": [
+            {
+              "line": 8,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "measurement"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "measurement"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'measureType'",
+          "locations": [
+            {
+              "line": 9,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "measureType"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "measureType"
+          }
+        },
+        {
+          "message": "Argument 'metricType' on Field 'createGoalsMetric' has an invalid value (quantitative). Expected type 'GoalsValueObjectsMetricMetricTypeEnum'.",
+          "locations": [
+            {
+              "line": 4,
+              "column": 21
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "metricType"
+          ],
+          "extensions": {
+            "code": "argumentLiteralsIncompatible",
+            "typeName": "Field",
+            "argumentName": "metricType"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'type'",
+          "locations": [
+            {
+              "line": 11,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "type"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "type"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'visibility'",
+          "locations": [
+            {
+              "line": 12,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "visibility"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "visibility"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'accessType'",
+          "locations": [
+            {
+              "line": 13,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "accessType"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "accessType"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'assigneeType' (Did you mean `assigneeId`?)",
+          "locations": [
+            {
+              "line": 14,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "assigneeType"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "assigneeType"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'ownerId'",
+          "locations": [
+            {
+              "line": 15,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "ownerId"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "ownerId"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'teamId'",
+          "locations": [
+            {
+              "line": 16,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "teamId"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "teamId"
+          }
+        },
+        {
+          "message": "Field 'createGoalsMetric' doesn't accept argument 'companyWide'",
+          "locations": [
+            {
+              "line": 17,
+              "column": 23
+            }
+          ],
+          "path": [
+            "mutation",
+            "goalsMutations",
+            "createGoalsMetric",
+            "companyWide"
+          ],
+          "extensions": {
+            "code": "argumentNotAccepted",
+            "name": "createGoalsMetric",
+            "typeName": "Field",
+            "argumentName": "companyWide"
+          }
+        }
+      ]
+    }
+  },
+  "list_metric_detail": {
+    "status": 200,
+    "body": {
+      "data": {
+        "goals": {
+          "metrics": [
+            {
+              "id": "3305675",
+              "title": "Close £80,000 in personal sales",
+              "type": "quantitative",
+              "description": "Revenue I am personally driving this year, quarter by quarter.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 80000.0,
+                "currentValue": 47000.0
+              }
+            },
+            {
+              "id": "3305676",
+              "title": "Complete the leadership training program",
+              "type": "qualitative",
+              "description": "Grow as a people manager.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": null
+            },
+            {
+              "id": "3305677",
+              "title": "Onboard 200 new customers",
+              "type": "quantitative",
+              "description": "Bring new logos on board, quarter by quarter.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 200.0,
+                "currentValue": 108.0
+              }
+            },
+            {
+              "id": "3305678",
+              "title": "Improve customer satisfaction by 15%",
+              "type": "quantitative",
+              "description": "Keep customers happy.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 15.0,
+                "currentValue": 15.0
+              }
+            },
+            {
+              "id": "3305680",
+              "title": "Reduce response time by 20%",
+              "type": "quantitative",
+              "description": "Answer customers faster.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 20.0,
+                "currentValue": 9.0
+              }
+            },
+            {
+              "id": "3305681",
+              "title": "Release the new brand identity",
+              "type": "qualitative",
+              "description": "Ship our new visual identity.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": null
+            },
+            {
+              "id": "3305683",
+              "title": "Improve retention rate by 12%",
+              "type": "quantitative",
+              "description": "Keep more of the customers we win.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 12.0,
+                "currentValue": 9.0
+              }
+            },
+            {
+              "id": "3305684",
+              "title": "Close 120 new deals",
+              "type": "quantitative",
+              "description": "Half-yearly sales objective, tracked half-year by half-year.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 120.0,
+                "currentValue": 45.0
+              }
+            },
+            {
+              "id": "3305686",
+              "title": "Raise quality score by 18%",
+              "type": "quantitative",
+              "description": "Improve our quality benchmark.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 18.0,
+                "currentValue": 13.5
+              }
+            },
+            {
+              "id": "3305687",
+              "title": "Speed up onboarding by 30%",
+              "type": "quantitative",
+              "description": "Get new customers productive sooner.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 30.0,
+                "currentValue": 18.0
+              }
+            },
+            {
+              "id": "3305867",
+              "title": "Company Revenue 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 5000000.0,
+                "currentValue": 3275000.0
+              }
+            },
+            {
+              "id": "3305868",
+              "title": "Enterprise Revenue 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3305867",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 2800000.0,
+                "currentValue": 1995000.0
+              }
+            },
+            {
+              "id": "3305869",
+              "title": "SMB Revenue 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3305867",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 2200000.0,
+                "currentValue": 1232000.0
+              }
+            },
+            {
+              "id": "3305870",
+              "title": "Company EBIT 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 740000.0,
+                "currentValue": 493950.0
+              }
+            },
+            {
+              "id": "3305871",
+              "title": "New Store Openings 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 12.0,
+                "currentValue": 6.0
+              }
+            },
+            {
+              "id": "3305872",
+              "title": "Monthly Store Sales 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 5040000.0,
+                "currentValue": 3654000.0
+              }
+            },
+            {
+              "id": "3305873",
+              "title": "Customer Base Growth 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 5000.0,
+                "currentValue": 3291.0
+              }
+            },
+            {
+              "id": "3305874",
+              "title": "Partner Leads 2026",
+              "type": "quantitative",
+              "description": null,
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3305873",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 1200.0,
+                "currentValue": 556.0
+              }
+            },
+            {
+              "id": "3306081",
+              "title": "Technology ARR",
+              "type": "qualitative",
+              "description": "ARR contributed by the technology organisation, rolled up from individual targets.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 550000.0,
+                "currentValue": 285625.0
+              }
+            },
+            {
+              "id": "3306082",
+              "title": "Close £400,000 ARR from platform upsells",
+              "type": "quantitative",
+              "description": "Recurring revenue from platform tier upgrades.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3306081",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 400000.0,
+                "currentValue": 235000.0
+              }
+            },
+            {
+              "id": "3306092",
+              "title": "Add £150,000 ARR from API usage",
+              "type": "quantitative",
+              "description": "Recurring revenue from metered API consumption.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3306081",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 150000.0,
+                "currentValue": 50625.0
+              }
+            },
+            {
+              "id": "3306093",
+              "title": "Finance ARR",
+              "type": "qualitative",
+              "description": "ARR contributed by finance-led initiatives, rolled up from individual targets.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 400000.0,
+                "currentValue": 252000.0
+              }
+            },
+            {
+              "id": "3306094",
+              "title": "Recover £180,000 ARR through billing improvements",
+              "type": "quantitative",
+              "description": "Recurring revenue recovered through better billing and dunning.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3306093",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 180000.0,
+                "currentValue": 78750.0
+              }
+            },
+            {
+              "id": "3306095",
+              "title": "Add £220,000 ARR through pricing uplifts",
+              "type": "quantitative",
+              "description": "Recurring revenue gained from pricing and packaging changes.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3306093",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 220000.0,
+                "currentValue": 173250.0
+              }
+            },
+            {
+              "id": "3306096",
+              "title": "Retail & Sales ARR",
+              "type": "qualitative",
+              "description": "ARR contributed by the retail and sales organisation, rolled up from individual targets.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": null,
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 850000.0,
+                "currentValue": 546875.0
+              }
+            },
+            {
+              "id": "3306097",
+              "title": "Close £600,000 ARR from new logos",
+              "type": "quantitative",
+              "description": "Recurring revenue from newly acquired customers.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3306096",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 600000.0,
+                "currentValue": 412500.0
+              }
+            },
+            {
+              "id": "3306098",
+              "title": "Close £250,000 ARR from account expansions",
+              "type": "quantitative",
+              "description": "Recurring revenue from upsells to existing accounts.",
+              "startOn": "2026-01-01",
+              "endOn": "2026-12-31",
+              "assigneeId": null,
+              "parentId": "3306096",
+              "quantitativeValue": {
+                "__typename": "GoalsQuantitativeValue",
+                "startValue": 0.0,
+                "targetValue": 250000.0,
+                "currentValue": 134375.0
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "arg_discover": {
+    "errors": [
+      {
+        "message": "Field 'createGoalsMetric' doesn't accept argument 'fooBarBaz'",
+        "locations": [
+          {
+            "line": 8,
+            "column": 19
+          }
+        ],
+        "path": [
+          "mutation",
+          "goalsMutations",
+          "createGoalsMetric",
+          "fooBarBaz"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "createGoalsMetric",
+          "typeName": "Field",
+          "argumentName": "fooBarBaz"
+        }
+      }
+    ]
+  }
+}

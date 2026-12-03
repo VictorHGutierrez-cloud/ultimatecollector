@@ -1,0 +1,299 @@
+{
+  "url": "https://api.eu2.demo.factorial.dev/graphql",
+  "queries": {
+    "root_fields_via_error": {
+      "status": 200,
+      "message": "OK_DATA",
+      "body": {
+        "data": {
+          "__typename": "root_query"
+        }
+      }
+    },
+    "goals": {
+      "status": 422,
+      "message": "Field 'id' doesn't exist on type 'goals'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'id' doesn't exist on type 'goals'",
+            "locations": [
+              {
+                "line": 1,
+                "column": 11
+              }
+            ],
+            "path": [
+              "query",
+              "goals",
+              "id"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "goals",
+              "fieldName": "id"
+            }
+          },
+          {
+            "message": "Field 'title' doesn't exist on type 'goals'",
+            "locations": [
+              {
+                "line": 1,
+                "column": 14
+              }
+            ],
+            "path": [
+              "query",
+              "goals",
+              "title"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "goals",
+              "fieldName": "title"
+            }
+          }
+        ]
+      }
+    },
+    "goalMetrics": {
+      "status": 422,
+      "message": "Field 'goalMetrics' doesn't exist on type 'root_query'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'goalMetrics' doesn't exist on type 'root_query'",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "query",
+              "goalMetrics"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "root_query",
+              "fieldName": "goalMetrics"
+            }
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "status": 422,
+      "message": "Field 'metrics' doesn't exist on type 'root_query'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'metrics' doesn't exist on type 'root_query'",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "query",
+              "metrics"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "root_query",
+              "fieldName": "metrics"
+            }
+          }
+        ]
+      }
+    },
+    "apiCoreGoals": {
+      "status": 422,
+      "message": "Field 'apiCoreQueries' doesn't exist on type 'root_query'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'apiCoreQueries' doesn't exist on type 'root_query'",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "query",
+              "apiCoreQueries"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "root_query",
+              "fieldName": "apiCoreQueries"
+            }
+          }
+        ]
+      }
+    },
+    "performanceGoals": {
+      "status": 422,
+      "message": "Field 'performanceQueries' doesn't exist on type 'root_query' (Did you mean `performanceCycles`?)",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'performanceQueries' doesn't exist on type 'root_query' (Did you mean `performanceCycles`?)",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "query",
+              "performanceQueries"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "root_query",
+              "fieldName": "performanceQueries"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "mutations": {
+    "createGoal_min": {
+      "status": 422,
+      "message": "Field 'createGoal' doesn't exist on type 'root_mutation'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'createGoal' doesn't exist on type 'root_mutation'",
+            "locations": [
+              {
+                "line": 3,
+                "column": 3
+              }
+            ],
+            "path": [
+              "mutation",
+              "createGoal"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "root_mutation",
+              "fieldName": "createGoal"
+            }
+          }
+        ]
+      }
+    },
+    "goalsMutations_create": {
+      "status": 422,
+      "message": "Field 'createGoal' doesn't exist on type 'goalsMutations' (Did you mean `createGoalsMetric`?)",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'createGoal' doesn't exist on type 'goalsMutations' (Did you mean `createGoalsMetric`?)",
+            "locations": [
+              {
+                "line": 4,
+                "column": 5
+              }
+            ],
+            "path": [
+              "mutation",
+              "goalsMutations",
+              "createGoal"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "goalsMutations",
+              "fieldName": "createGoal"
+            }
+          }
+        ]
+      }
+    },
+    "apiCore_createGoal": {
+      "status": 422,
+      "message": "Field 'createGoal' doesn't exist on type 'apiCoreMutations'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'createGoal' doesn't exist on type 'apiCoreMutations'",
+            "locations": [
+              {
+                "line": 4,
+                "column": 5
+              }
+            ],
+            "path": [
+              "mutation",
+              "apiCoreMutations",
+              "createGoal"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "apiCoreMutations",
+              "fieldName": "createGoal"
+            }
+          }
+        ]
+      }
+    },
+    "performance_createGoal": {
+      "status": 422,
+      "message": "Field 'createGoal' doesn't exist on type 'performanceMutations'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'createGoal' doesn't exist on type 'performanceMutations'",
+            "locations": [
+              {
+                "line": 4,
+                "column": 5
+              }
+            ],
+            "path": [
+              "mutation",
+              "performanceMutations",
+              "createGoal"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "performanceMutations",
+              "fieldName": "createGoal"
+            }
+          }
+        ]
+      }
+    },
+    "createMetric": {
+      "status": 422,
+      "message": "Field 'createMetric' doesn't exist on type 'root_mutation'",
+      "body": {
+        "errors": [
+          {
+            "message": "Field 'createMetric' doesn't exist on type 'root_mutation'",
+            "locations": [
+              {
+                "line": 3,
+                "column": 3
+              }
+            ],
+            "path": [
+              "mutation",
+              "createMetric"
+            ],
+            "extensions": {
+              "code": "undefinedField",
+              "typeName": "root_mutation",
+              "fieldName": "createMetric"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

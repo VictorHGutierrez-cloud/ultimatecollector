@@ -1,0 +1,58 @@
+{
+  "client_id": "sng-grant-thornton",
+  "company_id": 202659,
+  "ok": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "catalog.json",
+      "ok": true,
+      "detail": "encontrado (SNG Grant Thornton)"
+    },
+    {
+      "name": "API employees",
+      "ok": true,
+      "detail": "62 employees"
+    },
+    {
+      "name": "Cast na API",
+      "ok": true,
+      "detail": "todos presentes"
+    },
+    {
+      "name": "access_id",
+      "ok": true,
+      "detail": "62/62 com access_id (preciso para fotos)"
+    },
+    {
+      "name": "Locations",
+      "ok": true,
+      "detail": "todas no catalog encontradas"
+    },
+    {
+      "name": "Teams",
+      "ok": true,
+      "detail": "todos no catalog encontrados"
+    },
+    {
+      "name": "Announcements/posts",
+      "ok": true,
+      "detail": "775 posts; ~13 com campo de capa"
+    },
+    {
+      "name": "Titles do catalog",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "Avatars (REST)",
+      "ok": true,
+      "detail": "campo de foto nao exposto no REST — usa: python uc.py --client ... demo photos --apply"
+    },
+    {
+      "name": "Wave1 registry",
+      "ok": true,
+      "detail": "SNG Grant Thornton South Africa"
+    }
+  ]
+}

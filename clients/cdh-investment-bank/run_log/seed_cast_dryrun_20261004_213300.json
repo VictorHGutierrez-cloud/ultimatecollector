@@ -1,0 +1,180 @@
+{
+  "generated_at": "2026-10-04T19:32:59.755473+00:00",
+  "mode": "dry-run",
+  "company_id": "203284",
+  "actions": [
+    {
+      "action": "location_reuse_named",
+      "detail": {
+        "id": "724101",
+        "name": "Croydon - Warehouse"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Hellen Howard",
+        "id": "7015673",
+        "first_name": "Thandiwe",
+        "last_name": "Phiri"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Charles Carter",
+        "id": "7015880",
+        "first_name": "Chisomo",
+        "last_name": "Banda"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Daisy Dawson",
+        "id": "7016304",
+        "first_name": "Kondwani",
+        "last_name": "Chirwa"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "Laura Lewis",
+        "id": "7016345",
+        "first_name": "Nqabile",
+        "last_name": "Medi"
+      }
+    },
+    {
+      "action": "dry_rename_employee",
+      "detail": {
+        "from": "James Jones",
+        "id": "7016393",
+        "first_name": "Yamikani",
+        "last_name": "Phiri"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "CDH Executive Leadership",
+        "description": "CDH cascading goals demo team (executive)"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "CDH Human Capital Development",
+        "description": "CDH cascading goals demo team (hcd)"
+      }
+    },
+    {
+      "action": "dry_create_team",
+      "detail": {
+        "name": "CDH Finance & Treasury",
+        "description": "CDH cascading goals demo team (finance)"
+      }
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Thandiwe Phiri"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Chisomo Banda"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Kondwani Chirwa"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Nqabile Medi"
+    },
+    {
+      "action": "dry_skip_membership",
+      "detail": "Yamikani Phiri"
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Thandiwe Phiri",
+        "id": "7015673",
+        "manager_id": null
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Chisomo Banda",
+        "id": "7015880",
+        "manager_id": "7015673"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Kondwani Chirwa",
+        "id": "7016304",
+        "manager_id": "7015673"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Nqabile Medi",
+        "id": "7016345",
+        "manager_id": "7015880"
+      }
+    },
+    {
+      "action": "dry_update_manager",
+      "detail": {
+        "employee": "Yamikani Phiri",
+        "id": "7016393",
+        "manager_id": "7016345"
+      }
+    }
+  ],
+  "errors": [],
+  "ids": {
+    "cast": {
+      "Thandiwe Phiri": {
+        "employee_id": "7015673",
+        "access_id": "7487594",
+        "team_key": "executive",
+        "star_scorecard": false
+      },
+      "Chisomo Banda": {
+        "employee_id": "7015880",
+        "access_id": "7487724",
+        "team_key": "hcd",
+        "star_scorecard": false
+      },
+      "Kondwani Chirwa": {
+        "employee_id": "7016304",
+        "access_id": "7488234",
+        "team_key": "finance",
+        "star_scorecard": false
+      },
+      "Nqabile Medi": {
+        "employee_id": "7016345",
+        "access_id": "7488278",
+        "team_key": "hcd",
+        "star_scorecard": true
+      },
+      "Yamikani Phiri": {
+        "employee_id": "7016393",
+        "access_id": "7488325",
+        "team_key": "hcd",
+        "star_scorecard": false
+      }
+    },
+    "teams": {
+      "executive": "dry-executive",
+      "hcd": "dry-hcd",
+      "finance": "dry-finance"
+    }
+  }
+}

@@ -2,6 +2,9 @@
 
 Personaliza o sandbox Factorial **company `191232`** (perfil local `glovo-sibasi`) com a história **Kibanda × Factorial — Brenda's story**.
 
+> **Alias:** a pasta chama-se `glovo-sibasi`, mas a demo é **Kibanda**. Scripts usam prefixo `kibanda_*`.  
+> **Template ouro Wave 1** (junto com SNG). Novo cliente: `clients/_template_wave1/`.
+
 Foco desta wave: **frente visual** (Directory, Locations, Teams, Announcements, Documents). Sem ciclo de avaliação de desempenho.
 
 ## Termos simples

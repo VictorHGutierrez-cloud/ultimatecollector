@@ -1,0 +1,878 @@
+{
+  "started_at": "2026-10-04T02:39:48.388713+00:00",
+  "mode": "apply",
+  "company_id": "202659",
+  "actions": [
+    {
+      "action": "updated_location",
+      "detail": {
+        "key": "midrand",
+        "id": "721318",
+        "name": "SNG Midrand National HQ"
+      }
+    },
+    {
+      "action": "updated_location",
+      "detail": {
+        "key": "cape_town",
+        "id": "721317",
+        "name": "SNG Cape Town"
+      }
+    },
+    {
+      "action": "updated_location",
+      "detail": {
+        "key": "durban",
+        "id": "721316",
+        "name": "SNG Durban"
+      }
+    },
+    {
+      "action": "updated_location",
+      "detail": {
+        "key": "bloemfontein",
+        "id": "721315",
+        "name": "SNG Bloemfontein"
+      }
+    },
+    {
+      "action": "updated_location",
+      "detail": {
+        "key": "east_london",
+        "id": "721274",
+        "name": "SNG East London"
+      }
+    },
+    {
+      "action": "created_location",
+      "detail": {
+        "key": "polokwane",
+        "id": "739397",
+        "name": "SNG Polokwane"
+      }
+    },
+    {
+      "action": "created_location",
+      "detail": {
+        "key": "rustenburg",
+        "id": "739398",
+        "name": "SNG Rustenburg"
+      }
+    },
+    {
+      "action": "created_location",
+      "detail": {
+        "key": "thohoyandou",
+        "id": "739399",
+        "name": "SNG Thohoyandou"
+      }
+    },
+    {
+      "action": "created_legal_entity",
+      "detail": {
+        "key": "inc",
+        "id": "459103",
+        "country": "za"
+      }
+    },
+    {
+      "action": "created_legal_entity",
+      "detail": {
+        "key": "advisory",
+        "id": "459104",
+        "country": "za"
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Hellen Howard",
+        "to": "Agnes Dire",
+        "id": "6981605"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Agnes Dire",
+        "status": 400,
+        "updates": {
+          "id": "6981605",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Maria Lopez",
+        "to": "Neridha Moodley",
+        "id": "6986098"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Neridha Moodley",
+        "status": 400,
+        "updates": {
+          "id": "6986098",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Adan Garcia",
+        "to": "Aaron Mthimunye",
+        "id": "6986097"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Aaron Mthimunye",
+        "status": 400,
+        "updates": {
+          "id": "6986097",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Rhys Rowntree",
+        "to": "Alex Philippou",
+        "id": "6981912"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Alex Philippou",
+        "status": 400,
+        "updates": {
+          "id": "6981912",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Liam Lockhart",
+        "to": "Oupa Mbokodo",
+        "id": "6981910"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Oupa Mbokodo",
+        "status": 400,
+        "updates": {
+          "id": "6981910",
+          "location_id": "721318",
+          "legal_entity_id": "459104"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Priya Patel",
+        "to": "Khanyisa Cingo-Ngandu",
+        "id": "6981908"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Khanyisa Cingo-Ngandu",
+        "status": 400,
+        "updates": {
+          "id": "6981908",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Dermot Doyle",
+        "to": "Thabo Molefe",
+        "id": "6981906"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Thabo Molefe",
+        "status": 400,
+        "updates": {
+          "id": "6981906",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Gemma Grant",
+        "to": "Lerato Dlamini",
+        "id": "6981904"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Lerato Dlamini",
+        "status": 400,
+        "updates": {
+          "id": "6981904",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Warren Whitfield",
+        "to": "Sipho Nkosi",
+        "id": "6981903"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Sipho Nkosi",
+        "status": 400,
+        "updates": {
+          "id": "6981903",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Marla Mercer",
+        "to": "Fatima Hendricks",
+        "id": "6981860"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Fatima Hendricks",
+        "status": 400,
+        "updates": {
+          "id": "6981860",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Jessica Rivera",
+        "to": "Nomsa Khumalo",
+        "id": "6981787"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Nomsa Khumalo",
+        "status": 400,
+        "updates": {
+          "id": "6981787",
+          "location_id": "721317",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "David Thompson",
+        "to": "Johan van der Berg",
+        "id": "6981781"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Johan van der Berg",
+        "status": 400,
+        "updates": {
+          "id": "6981781",
+          "legal_entity_id": "459104"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Ashley Nguyen",
+        "to": "Precious Mabena",
+        "id": "6981776"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Precious Mabena",
+        "status": 400,
+        "updates": {
+          "id": "6981776",
+          "location_id": "721316",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Michael Carter",
+        "to": "Mandla Zulu",
+        "id": "6981770"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Mandla Zulu",
+        "status": 400,
+        "updates": {
+          "id": "6981770",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Samuel Stone",
+        "to": "Ayanda Mthembu",
+        "id": "6981762"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Ayanda Mthembu",
+        "status": 400,
+        "updates": {
+          "id": "6981762",
+          "location_id": "721318",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "renamed_employee",
+      "detail": {
+        "from": "Stephanie Sullivan",
+        "to": "Kabelo Motsepe",
+        "id": "6981759"
+      }
+    },
+    {
+      "action": "aligned_employee_fields",
+      "detail": {
+        "name": "Kabelo Motsepe",
+        "status": 400,
+        "updates": {
+          "id": "6981759",
+          "legal_entity_id": "459103"
+        }
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2173966",
+        "name": "SNG Executive Leadership"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2173967",
+        "name": "SNG General Assurance"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2173968",
+        "name": "SNG Tax Services"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2173969",
+        "name": "SNG Advisory"
+      }
+    },
+    {
+      "action": "created_team",
+      "detail": {
+        "id": "2173970",
+        "name": "SNG People & Culture"
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Agnes Dire",
+        "team_id": "2173966",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Neridha Moodley",
+        "team_id": "2173970",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Aaron Mthimunye",
+        "team_id": "2173967",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Alex Philippou",
+        "team_id": "2173966",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Oupa Mbokodo",
+        "team_id": "2173969",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Khanyisa Cingo-Ngandu",
+        "team_id": "2173968",
+        "lead": true
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Thabo Molefe",
+        "team_id": "2173967",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Lerato Dlamini",
+        "team_id": "2173967",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Sipho Nkosi",
+        "team_id": "2173968",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Fatima Hendricks",
+        "team_id": "2173970",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Nomsa Khumalo",
+        "team_id": "2173967",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Johan van der Berg",
+        "team_id": "2173969",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Precious Mabena",
+        "team_id": "2173967",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Mandla Zulu",
+        "team_id": "2173967",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Ayanda Mthembu",
+        "team_id": "2173970",
+        "lead": false
+      }
+    },
+    {
+      "action": "created_membership",
+      "detail": {
+        "employee": "Kabelo Motsepe",
+        "team_id": "2173966",
+        "lead": false
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Agnes Dire",
+        "manager_id": null
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Neridha Moodley",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Aaron Mthimunye",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Alex Philippou",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Oupa Mbokodo",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Khanyisa Cingo-Ngandu",
+        "manager_id": "6981605"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Thabo Molefe",
+        "manager_id": "6986097"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Lerato Dlamini",
+        "manager_id": "6981906"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Sipho Nkosi",
+        "manager_id": "6981908"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Fatima Hendricks",
+        "manager_id": "6986098"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Nomsa Khumalo",
+        "manager_id": "6986097"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Johan van der Berg",
+        "manager_id": "6981910"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Precious Mabena",
+        "manager_id": "6981787"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Mandla Zulu",
+        "manager_id": "6981906"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Ayanda Mthembu",
+        "manager_id": "6986098"
+      }
+    },
+    {
+      "action": "updated_manager",
+      "detail": {
+        "employee": "Kabelo Motsepe",
+        "manager_id": "6981912"
+      }
+    },
+    {
+      "action": "post_group_exists",
+      "detail": {
+        "id": "443850",
+        "title": "Company announcements"
+      }
+    },
+    {
+      "action": "created_post",
+      "detail": {
+        "id": "32105055",
+        "title": "Welcome — Ubuntu Bethu on Factorial",
+        "has_cover": true
+      }
+    },
+    {
+      "action": "published_post",
+      "detail": {
+        "id": "32105055",
+        "title": "Welcome — Ubuntu Bethu on Factorial"
+      }
+    },
+    {
+      "action": "created_post",
+      "detail": {
+        "id": "32105056",
+        "title": "Discover Your Purple — graduate intake 2026",
+        "has_cover": true
+      }
+    },
+    {
+      "action": "published_post",
+      "detail": {
+        "id": "32105056",
+        "title": "Discover Your Purple — graduate intake 2026"
+      }
+    },
+    {
+      "action": "created_post",
+      "detail": {
+        "id": "32105057",
+        "title": "CARE values in action",
+        "has_cover": true
+      }
+    },
+    {
+      "action": "published_post",
+      "detail": {
+        "id": "32105057",
+        "title": "CARE values in action"
+      }
+    },
+    {
+      "action": "created_post",
+      "detail": {
+        "id": "32105058",
+        "title": "Agnes Dire — CEO from 1 July 2026",
+        "has_cover": true
+      }
+    },
+    {
+      "action": "published_post",
+      "detail": {
+        "id": "32105058",
+        "title": "Agnes Dire — CEO from 1 July 2026"
+      }
+    },
+    {
+      "action": "created_post",
+      "detail": {
+        "id": "32105059",
+        "title": "Level 1 B-BBEE — People & Culture pulse",
+        "has_cover": true
+      }
+    },
+    {
+      "action": "published_post",
+      "detail": {
+        "id": "32105059",
+        "title": "Level 1 B-BBEE — People & Culture pulse"
+      }
+    }
+  ],
+  "errors": [],
+  "ids": {
+    "locations": {
+      "midrand": "721318",
+      "cape_town": "721317",
+      "durban": "721316",
+      "bloemfontein": "721315",
+      "east_london": "721274",
+      "polokwane": "739397",
+      "rustenburg": "739398",
+      "thohoyandou": "739399"
+    },
+    "location_id": "721318",
+    "legal_entity_ids": {
+      "inc": "459103",
+      "advisory": "459104"
+    },
+    "legal_entity_id": "459103",
+    "cast": {
+      "Agnes Dire": {
+        "employee_id": "6981605",
+        "access_id": "7453522",
+        "group": "leadership"
+      },
+      "Neridha Moodley": {
+        "employee_id": "6986098",
+        "access_id": "7458015",
+        "group": "leadership"
+      },
+      "Aaron Mthimunye": {
+        "employee_id": "6986097",
+        "access_id": "7458014",
+        "group": "leadership"
+      },
+      "Alex Philippou": {
+        "employee_id": "6981912",
+        "access_id": "7453829",
+        "group": "leadership"
+      },
+      "Oupa Mbokodo": {
+        "employee_id": "6981910",
+        "access_id": "7453827",
+        "group": "leadership"
+      },
+      "Khanyisa Cingo-Ngandu": {
+        "employee_id": "6981908",
+        "access_id": "7453825",
+        "group": "leadership"
+      },
+      "Thabo Molefe": {
+        "employee_id": "6981906",
+        "access_id": "7453823",
+        "group": "manager"
+      },
+      "Lerato Dlamini": {
+        "employee_id": "6981904",
+        "access_id": "7453822",
+        "group": "trainee"
+      },
+      "Sipho Nkosi": {
+        "employee_id": "6981903",
+        "access_id": "7453820",
+        "group": "professional"
+      },
+      "Fatima Hendricks": {
+        "employee_id": "6981860",
+        "access_id": "7453778",
+        "group": "staff"
+      },
+      "Nomsa Khumalo": {
+        "employee_id": "6981787",
+        "access_id": "7453704",
+        "group": "manager"
+      },
+      "Johan van der Berg": {
+        "employee_id": "6981781",
+        "access_id": "7453698",
+        "group": "professional"
+      },
+      "Precious Mabena": {
+        "employee_id": "6981776",
+        "access_id": "7453693",
+        "group": "trainee"
+      },
+      "Mandla Zulu": {
+        "employee_id": "6981770",
+        "access_id": "7453687",
+        "group": "professional"
+      },
+      "Ayanda Mthembu": {
+        "employee_id": "6981762",
+        "access_id": "7453680",
+        "group": "staff"
+      },
+      "Kabelo Motsepe": {
+        "employee_id": "6981759",
+        "access_id": "7453678",
+        "group": "staff"
+      }
+    },
+    "teams": {
+      "executive": "2173966",
+      "assurance": "2173967",
+      "tax": "2173968",
+      "advisory": "2173969",
+      "people": "2173970"
+    },
+    "post_group_id": "443850",
+    "posts": [
+      "32105055",
+      "32105056",
+      "32105057",
+      "32105058",
+      "32105059"
+    ]
+  },
+  "finished_at": "2026-10-04T02:40:21.271201+00:00"
+}

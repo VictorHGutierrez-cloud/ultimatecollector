@@ -1,0 +1,137 @@
+{
+  "started_at": "2026-10-09T11:16:51.609545+00:00",
+  "actions": [
+    {
+      "action": "created_leave_type",
+      "detail": {
+        "name": "Vacation",
+        "id": "2705189"
+      }
+    },
+    {
+      "action": "leave_type_exists",
+      "detail": {
+        "name": "Sick",
+        "id": "2691417"
+      }
+    },
+    {
+      "action": "created_leave_type",
+      "detail": {
+        "name": "Departmental",
+        "id": "2705190"
+      }
+    },
+    {
+      "action": "created_leave_type",
+      "detail": {
+        "name": "No Pay",
+        "id": "2705191"
+      }
+    },
+    {
+      "action": "created_leave_type",
+      "detail": {
+        "name": "Special Sick",
+        "id": "2705192"
+      }
+    },
+    {
+      "action": "created_leave_type",
+      "detail": {
+        "name": "Maternity",
+        "id": "2705193"
+      }
+    },
+    {
+      "action": "created_leave_type",
+      "detail": {
+        "name": "Study Leave",
+        "id": "2705194"
+      }
+    },
+    {
+      "action": "created_policy",
+      "detail": {
+        "id": "429427"
+      }
+    },
+    {
+      "action": "created_allowance",
+      "detail": {
+        "name": "Vacation",
+        "id": "786491",
+        "cycle_start": "apr",
+        "days": 15.0,
+        "unlimited": false
+      }
+    },
+    {
+      "action": "created_allowance",
+      "detail": {
+        "name": "Departmental",
+        "id": "786492",
+        "cycle_start": "jan",
+        "days": 10.0,
+        "unlimited": false
+      }
+    },
+    {
+      "action": "created_allowance",
+      "detail": {
+        "name": "No Pay",
+        "id": "786493",
+        "cycle_start": "jan",
+        "days": 0.0,
+        "unlimited": true
+      }
+    },
+    {
+      "action": "created_allowance",
+      "detail": {
+        "name": "Maternity",
+        "id": "786494",
+        "cycle_start": "jan",
+        "days": 40.0,
+        "unlimited": false
+      }
+    },
+    {
+      "action": "created_allowance",
+      "detail": {
+        "name": "Study Leave",
+        "id": "786495",
+        "cycle_start": "jan",
+        "days": 0.0,
+        "unlimited": true
+      }
+    },
+    {
+      "action": "policy_assigned",
+      "detail": {
+        "new": 49,
+        "already": 0,
+        "active": 49
+      }
+    }
+  ],
+  "errors": [
+    {
+      "action": "allowance_failed",
+      "detail": {
+        "name": "Sick",
+        "status": 400,
+        "body": "{'errors': {'error': [\"Can't contain leave types which are already assigned to another allowance\"]}}"
+      }
+    },
+    {
+      "action": "allowance_failed",
+      "detail": {
+        "name": "Special Sick",
+        "status": 422,
+        "body": "{'errors': {'maximum_amount_in_cents': ['must be greater than or equal to 1']}}"
+      }
+    }
+  ],
+  "finished_at": "2026-10-09T11:17:11.492230+00:00"
+}
